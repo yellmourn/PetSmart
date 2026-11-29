@@ -125,7 +125,7 @@ ns.TAMEABLE_CREATURES = {
         { name = "Stormpike Owl", level = "53-54", zone = "Alterac Valley (Battleground)", npc = 14283, horde = true },
         { name = "Winterspring Owl", level = "54-56", zone = "Winterspring", npc = 7455, knows = "Claw 7, Dive 3, Mine! 4" },
         { name = "Tainted Hyjal Owl", level = "55", zone = "Mount Hyjal", npc = 261914 },
-        { name = "Hyjal Owl", level = "55-57", zone = "Mount Hyjal", npc = 249053, knows = "Mine! 5" },
+        { name = "Hyjal Owl", level = "56-57", zone = "Mount Hyjal", npc = 249053, knows = "Mine! 5" },
         { name = "Winterspring Screecher", level = "57-59", zone = "Winterspring", npc = 7456, knows = "Claw 8, Dive 3, Mine! 5" },
     },
     ["Boar"] = { -- 35 creatures
@@ -357,7 +357,7 @@ ns.TAMEABLE_CREATURES = {
         { name = "Vulgara the Insatiable", level = "8", zone = "Shen'dar Highlands, Zephras Isle", npc = 254589, knows = "Bite 2", speed = "1.5" },
         { name = "Vuldren Alpha", level = "10", zone = "Gustberry Lowlands, Zephras Isle", npc = 250874, knows = "Bite 2" },
         { name = "Gray Fox", level = "22-23", zone = "The Darkened Bank, Duskwood", npc = 277645, knows = "Trickster's Dance 1" },
-        { name = "Rustleaf Fox", level = "56-57", zone = "Mount Hyjal", npc = 249474, knows = "Trickster's Dance 1" },
+        { name = "Rustleaf Fox", level = "56-57", zone = "Mount Hyjal", npc = 249474, knows = "Trickster's Dance 1", speed = "2.5" },
     },
     ["Gorilla"] = { -- 18 creatures
         { name = "Mistvale Gorilla", level = "32-33", zone = "Stranglethorn Vale", npc = 1108, knows = "Thunderstomp 1" },

@@ -733,7 +733,7 @@ ns.PETOPIA_TAME_MOBS = {
             {"Winterspring Owl","Bird of Prey","54-56","Winterspring"},
         },
         [5] = {
-            {"Hyjal Owl","Bird of Prey","55-57","Mount Hyjal"},
+            {"Hyjal Owl","Bird of Prey","56-57","Mount Hyjal"},
             {"Winterspring Screecher","Bird of Prey","57-59","Winterspring"},
         },
     },

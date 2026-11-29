@@ -3,6 +3,9 @@ local ADDON_NAME, ns = ...
 -- corrections are welcome. Any line left out shows in English.
 local L = ns.NewLocale("koKR")
 if not L then return end
+L["Only appears when summoned during the quest Head Scratcher in Mount Hyjal."] = "하이잘 산의 Head Scratcher 퀘스트 도중 소환될 때만 나타납니다."
+L["Found stealthed around the Summit of Eternity."] = "영원의 정상 주변에서 은신한 채 발견됩니다."
+L["Much higher level than the other creatures around it."] = "주변의 다른 생물보다 레벨이 훨씬 높습니다."
 L["Summoned during a quest chain. It starts when a Primitive Drawing drops from one of the Badlands ogres, which begins Terror of the Desert Skies and sends you to Hemet Nesingwary in Stranglethorn Vale. His follow-up quest of the same name sends you back to the Badlands to summon Gharrik at a Large Nest north-east of Camp Cagg, around 22, 67. Taming her still completes the quest. If you can't get the quest, another player on it can summon her for you."] = "연계 퀘스트 도중 소환됩니다. 황야의 땅 오우거에게서 Primitive Drawing이 떨어지면 Terror of the Desert Skies가 시작되어 가시덤불 골짜기의 헤메트 네싱워리에게 가게 됩니다. 그의 같은 이름 후속 퀘스트를 받으면 황야의 땅으로 돌아가 캐그 야영지 북동쪽(22, 67 근처)의 Large Nest에서 Gharrik을 소환합니다. 길들여도 퀘스트는 완료됩니다. 퀘스트를 받을 수 없다면 퀘스트를 가진 다른 플레이어가 대신 소환해 줄 수 있습니다."
 L["Found in the east of Un'Goro Crater. It currently loses Savage Rend once dismissed, because its level is too low to keep it, but you can learn the ability from it before then."] = "운고로 분화구 동쪽에 있습니다. 현재는 레벨이 낮아 소환 해제하면 Savage Rend를 잃지만, 그 전에 이 능력을 배울 수 있습니다."
 L["Found in the west of the zone, north and south of the road to the Western Plaguelands."] = "지역 서쪽, 서부 역병지대로 가는 길의 북쪽과 남쪽에 있습니다."

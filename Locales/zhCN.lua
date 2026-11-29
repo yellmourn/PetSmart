@@ -3,6 +3,9 @@ local ADDON_NAME, ns = ...
 -- corrections are welcome. Any line left out shows in English.
 local L = ns.NewLocale("zhCN")
 if not L then return end
+L["Only appears when summoned during the quest Head Scratcher in Mount Hyjal."] = "只有在海加尔山的任务 Head Scratcher 中被召唤时才会出现。"
+L["Found stealthed around the Summit of Eternity."] = "潜行出没于永恒之巅一带。"
+L["Much higher level than the other creatures around it."] = "等级远高于周围的其他生物。"
 L["Summoned during a quest chain. It starts when a Primitive Drawing drops from one of the Badlands ogres, which begins Terror of the Desert Skies and sends you to Hemet Nesingwary in Stranglethorn Vale. His follow-up quest of the same name sends you back to the Badlands to summon Gharrik at a Large Nest north-east of Camp Cagg, around 22, 67. Taming her still completes the quest. If you can't get the quest, another player on it can summon her for you."] = "在一系列任务中被召唤。荒芜之地的食人魔掉落 Primitive Drawing 后开始任务 Terror of the Desert Skies，引你去荆棘谷找赫米特·奈辛瓦里。他的同名后续任务让你回到荒芜之地，在卡格营地东北方（约 22, 67）的 Large Nest 召唤 Gharrik。驯服她同样会完成任务。如果你接不到任务，可以请有这个任务的其他玩家帮你召唤。"
 L["Found in the east of Un'Goro Crater. It currently loses Savage Rend once dismissed, because its level is too low to keep it, but you can learn the ability from it before then."] = "位于安戈洛环形山东部。目前解散后会失去 Savage Rend，因为它的等级太低无法保留，但你可以在此之前学会这个技能。"
 L["Found in the west of the zone, north and south of the road to the Western Plaguelands."] = "位于该区域西部，通往西瘟疫之地的道路南北两侧。"

@@ -112,6 +112,14 @@ local raw = {
     { name = "Famished Blackworg", zone = "Searing Gorge",
       description = "Found roughly north of the eastern end of the Cauldron, and south of the middle of the Cauldron." },
 
+    -- wow-petopia.com/forever notes (2026-11-29).
+    { name = "Head Scratcher", zone = "Mount Hyjal",
+      description = "Only appears when summoned during the quest Head Scratcher in Mount Hyjal." },
+    { name = "Nightsaber Guardian", zone = "Mount Hyjal",
+      description = "Found stealthed around the Summit of Eternity." },
+    { name = "Snickerfang Matriarch", zone = "Blasted Lands",
+      description = "Much higher level than the other creatures around it." },
+
     -- wow-petopia.com/forever notes (2026-11-26).
     { name = "Gharrik", zone = "Badlands", x = 22.0, y = 67.0, radius = 2.0,
       description = "Summoned during a quest chain. It starts when a Primitive Drawing drops from one of the Badlands ogres, which begins Terror of the Desert Skies and sends you to Hemet Nesingwary in Stranglethorn Vale. His follow-up quest of the same name sends you back to the Badlands to summon Gharrik at a Large Nest north-east of Camp Cagg, around 22, 67. Taming her still completes the quest. If you can't get the quest, another player on it can summon her for you." },
