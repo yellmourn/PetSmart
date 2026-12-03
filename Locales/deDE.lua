@@ -3,6 +3,8 @@ local ADDON_NAME, ns = ...
 -- corrections are welcome. Any line left out shows in English.
 local L = ns.NewLocale("deDE")
 if not L then return end
+L["Found around the edge of Darrowmere Lake and to the south of Andorhal."] = "Rund um das Ufer des Darrowmersees und südlich von Andorhal."
+L["Found near the fel pools in the south of the zone: in the south of the Felblood Scar (around 42, 85 to 46, 89) and in the Tainted Foothills (around 67, 76 to 73, 79)."] = "An den Teufelsteichen im Süden des Gebiets: im Süden der Felblood Scar (etwa 42, 85 bis 46, 89) und in den Tainted Foothills (etwa 67, 76 bis 73, 79)."
 L["Only appears when summoned during the quest Head Scratcher in Mount Hyjal."] = "Erscheint nur, wenn er während der Quest Head Scratcher im Berg Hyjal beschworen wird."
 L["Found stealthed around the Summit of Eternity."] = "Getarnt rund um den Gipfel der Ewigkeit."
 L["Much higher level than the other creatures around it."] = "Deutlich höherstufig als die anderen Kreaturen in der Umgebung."

@@ -3,6 +3,8 @@ local ADDON_NAME, ns = ...
 -- corrections are welcome. Any line left out shows in English.
 local L = ns.NewLocale("zhTW")
 if not L then return end
+L["Found around the edge of Darrowmere Lake and to the south of Andorhal."] = "在達隆米爾湖沿岸和安多哈爾以南出沒。"
+L["Found near the fel pools in the south of the zone: in the south of the Felblood Scar (around 42, 85 to 46, 89) and in the Tainted Foothills (around 67, 76 to 73, 79)."] = "在該區域南部的魔化池附近出沒：Felblood Scar 南部（約 42, 85 至 46, 89）以及 Tainted Foothills（約 67, 76 至 73, 79）。"
 L["Only appears when summoned during the quest Head Scratcher in Mount Hyjal."] = "只有在海加爾山的任務 Head Scratcher 中被召喚時才會出現。"
 L["Found stealthed around the Summit of Eternity."] = "潛行出沒於永恆之巔一帶。"
 L["Much higher level than the other creatures around it."] = "等級遠高於周圍的其他生物。"

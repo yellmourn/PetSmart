@@ -112,6 +112,13 @@ local raw = {
     { name = "Famished Blackworg", zone = "Searing Gorge",
       description = "Found roughly north of the eastern end of the Cauldron, and south of the middle of the Cauldron." },
 
+    -- wow-petopia.com/forever notes (2026-12-01).
+    { name = "Plaguewing Vulture", zone = "Western Plaguelands",
+      description = "Found around the edge of Darrowmere Lake and to the south of Andorhal." },
+    { name = "Tainted Hyjal Bear", zone = "Mount Hyjal", x = 44.0, y = 87.0, radius = 3.0,
+      extraPoints = { { x = 70.0, y = 77.5, r = 3.5 } },
+      description = "Found near the fel pools in the south of the zone: in the south of the Felblood Scar (around 42, 85 to 46, 89) and in the Tainted Foothills (around 67, 76 to 73, 79)." },
+
     -- wow-petopia.com/forever notes (2026-11-29).
     { name = "Head Scratcher", zone = "Mount Hyjal",
       description = "Only appears when summoned during the quest Head Scratcher in Mount Hyjal." },

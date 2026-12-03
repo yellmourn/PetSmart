@@ -117,14 +117,15 @@ ns.PETOPIA_TAME_MOBS = {
             {"Mudrock Tortoise","Turtle","36-37","Dustwallow Marsh"},
             {"Darkfang Lurker","Spider","36-37","Dustwallow Marsh"},
             {"Plains Coyote","Wolf","36-37","Riverglades"},
+            {"Coyote Prowler","Wolf","36-37","Riverglades"},
             {"Drywallow Snapper","Crocolisk","37-38","Dustwallow Marsh"},
             {"Mottled Drywallow Crocolisk","Crocolisk","38-39","Dustwallow Marsh"},
             {"Darkfang Creeper","Spider","38-39","Dustwallow Marsh"},
             {"Sootfur","Wolf","38","Riverglades"},
+            {"Barnabus","Wolf","38","Badlands"},
             {"Plains Prowler","Wolf","39-40","Riverglades"},
         },
         [6] = {
-            {"Barnabus","Wolf","38","Badlands"},
             {"Ripscale","Crocolisk","39","Dustwallow Marsh"},
             {"Drywallow Daggermaw","Crocolisk","40-41","Dustwallow Marsh"},
             {"Longtooth Runner","Wolf","40-41","Feralas"},
@@ -135,6 +136,7 @@ ns.PETOPIA_TAME_MOBS = {
             {"Snarler","Wolf","42","Feralas"},
             {"Ghostmaw","Crocolisk","42","Riverglades"},
             {"Krek the Noxious","Turtle","42","Riverglades"},
+            {"Witherbark Broodguard","Spider","44-45","The Hinterlands"},
             {"Deadmire","Crocolisk","45","Dustwallow Marsh"},
             {"Timberweb Recluse","Spider","47-48","Azshara"},
             {"Felpaw Wolf","Wolf","47-48","Felwood"},
@@ -291,6 +293,7 @@ ns.PETOPIA_TAME_MOBS = {
             {"Ursius","Bear","56","Winterspring"},
             {"Winterspring Screecher","Bird of Prey","57-59","Winterspring"},
             {"Elder Shardtooth","Bear","57-58","Winterspring"},
+            {"Kamuro","Bear","59","Winterspring"},
         },
     },
 
@@ -351,6 +354,7 @@ ns.PETOPIA_TAME_MOBS = {
     dash = {
         [1] = {
             {"Sandstrider","Tallstrider","30-31","Desolace"},
+            {"Razormaw Matriarch","Raptor","31","Wetlands"},
             {"Kurzen War Tiger","Cat","32-33","Stranglethorn Vale"},
             {"Stranglethorn Tiger","Cat","32-33","Stranglethorn Vale"},
             {"Bonepaw Hyena","Hyena","33-35","Desolace"},
@@ -424,7 +428,8 @@ ns.PETOPIA_TAME_MOBS = {
             {"Ironbeak Screecher","Bird of Prey","52-53","Felwood"},
             {"Plaguebat","Bat","53-55","Eastern Plaguelands"},
             {"Winterspring Owl","Bird of Prey","54-56","Winterspring"},
-            {"Zaricotl","Carrion Bird","55","Badlands"},
+            {"Zaricotl","Carrion Bird","55-56","Badlands"},
+            {"Plaguewing Vulture","Carrion Bird","56-58","Western Plaguelands"},
             {"Winterspring Screecher","Bird of Prey","57-59","Winterspring"},
             {"Vale Screamer","Wind Serpent","60","Feralas"},
         },
@@ -561,6 +566,7 @@ ns.PETOPIA_TAME_MOBS = {
             {"Highland Razormaw","Raptor","27-28","Wetlands"},
             {"Elder Razormaw","Raptor","29","Wetlands"},
             {"Young Stranglethorn Raptor","Raptor","30-31","Stranglethorn Vale"},
+            {"Razormaw Matriarch","Raptor","31","Wetlands"},
             {"Stranglethorn Raptor","Raptor","33-34","Stranglethorn Vale"},
             {"Young Lashtail Raptor","Raptor","33-34","Stranglethorn Vale"},
         },
@@ -570,6 +576,7 @@ ns.PETOPIA_TAME_MOBS = {
             {"Young Jungle Stalker","Raptor","36-37","Stranglethorn Vale"},
             {"Bloodfen Scytheclaw","Raptor","37-38","Dustwallow Marsh"},
             {"Jungle Stalker","Raptor","40-41","Stranglethorn Vale"},
+            {"Bloodfen Lashtail","Raptor","40-41","Dustwallow Marsh"},
         },
         [5] = {
             {"Venomhide Ravasaur","Raptor","50-51","Un'Goro Crater"},
@@ -654,7 +661,7 @@ ns.PETOPIA_TAME_MOBS = {
             {"Carrion Vulture","Carrion Bird","50-52","Western Plaguelands"},
         },
         [4] = {
-            {"Zaricotl","Carrion Bird","55","Badlands"},
+            {"Zaricotl","Carrion Bird","55-56","Badlands"},
         },
     },
 
@@ -716,6 +723,7 @@ ns.PETOPIA_TAME_MOBS = {
         },
         [4] = {
             {"Elder Daggermaw","Crocolisk","48-49","Dustwallow Marsh"},
+            {"Sewer Beast","Crocolisk","50","Stormwind City"},
         },
     },
 
@@ -783,7 +791,7 @@ ns.PETOPIA_TAME_MOBS = {
         [4] = {
             {"Angerclaw Mauler","Bear","49-50","Felwood"},
             {"Hyjal Bear","Bear","55-56","Mount Hyjal"},
-            {"Tainted Hyjal Bear","Bear","55-57","Mount Hyjal"},
+            {"Tainted Hyjal Bear","Bear","56-57","Mount Hyjal"},
         },
         [5] = {
             {"Ursius","Bear","56","Winterspring"},
@@ -804,11 +812,17 @@ ns.PETOPIA_TAME_MOBS = {
             {"Pesterhide Hyena","Hyena","26-27","Thousand Needles"},
             {"Pesterhide Snarler","Hyena","28-29","Thousand Needles"},
             {"Steelsnap","Hyena","30","Thousand Needles"},
+            {"Scarlet Tracking Hound","Hyena","33-34","Scarlet Monastery (Dungeon)"},
             {"Giggler","Hyena","34","Desolace"},
         },
         [3] = {
+            {"Rabid Bonepaw","Hyena","36-38","Desolace"},
+            {"Maraudine Bonepaw","Hyena","37-38","Desolace"},
             {"Blisterpaw Hyena","Hyena","44-45","Tanaris"},
             {"Slavering Hound","Hyena","47","Alcaz Prison"},
+        },
+        [4] = {
+            {"Snickerfang Hyena","Hyena","49-50","Blasted Lands"},
         },
         [5] = {
             {"Snickerfang Matriarch","Hyena","60","Blasted Lands"},
@@ -845,6 +859,7 @@ ns.PETOPIA_TAME_MOBS = {
             {"Darkmist Recluse","Spider","36-37","Dustwallow Marsh"},
             {"Darkfang Venomspitter","Spider","37-38","Dustwallow Marsh"},
             {"Venomweb Spitter","Spider","37-38","Riverglades"},
+            {"Darkmist Silkspinner","Spider","38-39","Dustwallow Marsh"},
             {"Giant Darkfang Spider","Spider","40-41","Dustwallow Marsh"},
         },
         [4] = {
