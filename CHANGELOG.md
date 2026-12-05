@@ -1,5 +1,13 @@
 # PetSmart Changelog
 
+## v1.60.1p
+
+### WoW: Forever pet updates
+- **New tameable creature:** Plaguewing Vulture (Western Plaguelands).
+- **Teacher pets:** about a dozen new or corrected teachers, including Barnabus (now Bite 5), Sewer Beast (adds Dismember 4) and Kamuro.
+- **Levels and zones:** corrected for Marsh Owl, Zaricotl, Tainted Hyjal Bear and Hyjal Owl, plus Rustleaf Fox's attack speed.
+- **Spawn notes and map pins** for several creatures.
+
 ## v1.60.1o
 
 ### WoW: Forever pet updates
