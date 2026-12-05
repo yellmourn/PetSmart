@@ -734,7 +734,7 @@ ns.PETOPIA_TAME_MOBS = {
             {"Jai'vhanel","Bird of Prey","12","Darkshore"},
         },
         [3] = {
-            {"Marsh Owl","Bird of Prey","34-35","Hillsbrad Foothills"},
+            {"Marsh Owl","Bird of Prey","34-36","Alterac Mountains"},
         },
         [4] = {
             {"Ironbeak Owl","Bird of Prey","48-49","Felwood"},

@@ -118,7 +118,7 @@ ns.TAMEABLE_CREATURES = {
         { name = "Shadowgale Shriekling", level = "10-11", zone = "Shadowgale Forest, Zephras Isle", npc = 256092 },
         { name = "Nightscreech", level = "10", zone = "Teldrassil", npc = 276101, tag = "Rare", knows = "Mine! 1" },
         { name = "Jai'vhanel", level = "12", zone = "Darkshore", npc = 270196, knows = "Mine! 1" },
-        { name = "Marsh Owl", level = "34-35", zone = "Hillsbrad Foothills", npc = 272389, knows = "Mine! 3" },
+        { name = "Marsh Owl", level = "34-36", zone = "Alterac Mountains", npc = 272389, knows = "Mine! 3" },
         { name = "Ironbeak Owl", level = "48-49", zone = "Felwood", npc = 7097, knows = "Dive 2, Mine! 4" },
         { name = "Ironbeak Hunter", level = "50-51", zone = "Felwood", npc = 7099, knows = "Claw 7, Dive 3" },
         { name = "Ironbeak Screecher", level = "52-53", zone = "Felwood", npc = 7098, knows = "Dive 3" },
