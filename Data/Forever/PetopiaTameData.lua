@@ -493,8 +493,8 @@ ns.PETOPIA_TAME_MOBS = {
     -- Rank 1 intentionally omitted: Petopia lists it as "No known training source"
     lightningbreath = {
         [2] = {
-            {"Deviate Coiler","Wind Serpent","15-16","Wailing Caverns (Dungeon)"},
-            {"Deviate Stinglash","Wind Serpent","16-17","Wailing Caverns (Dungeon)"},
+            {"Deviate Coiler","Wind Serpent","15-16","The Barrens"},
+            {"Deviate Stinglash","Wind Serpent","16-17","The Barrens"},
             {"Thunderhawk Hatchling","Wind Serpent","18-20","The Barrens"},
             {"Thunderhawk Cloudscraper","Wind Serpent","20-22","The Barrens"},
             {"Deviate Dreadfang","Wind Serpent","20-21","Wailing Caverns (Dungeon)"},

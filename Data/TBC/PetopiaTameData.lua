@@ -515,8 +515,8 @@ ns.PETOPIA_TAME_MOBS = {
             {"Deviate Coiler Hatchling","Wind Serpent","11","The Barrens"},
         },
         [2] = {
-            {"Deviate Coiler","Wind Serpent","15-16","Wailing Caverns (Dungeon)"},
-            {"Deviate Stinglash","Wind Serpent","16-17","Wailing Caverns (Dungeon)"},
+            {"Deviate Coiler","Wind Serpent","15-16","The Barrens"},
+            {"Deviate Stinglash","Wind Serpent","16-17","The Barrens"},
             {"Thunderhawk Hatchling","Wind Serpent","18-20","The Barrens"},
             {"Deviate Dreadfang","Wind Serpent","19","Wailing Caverns (Dungeon)"},
             {"Deviate Venomwing","Wind Serpent","19","Wailing Caverns (Dungeon)"},

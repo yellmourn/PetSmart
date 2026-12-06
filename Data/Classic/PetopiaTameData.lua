@@ -410,8 +410,8 @@ ns.PETOPIA_TAME_MOBS = {
 
     lightningbreath = {
         [2] = {
-            {"Deviate Coiler","Wind Serpent","15-16 Elite","Wailing Caverns (Dungeon)"},
-            {"Deviate Stinglash","Wind Serpent","16-17 Elite","Wailing Caverns (Dungeon)"},
+            {"Deviate Coiler","Wind Serpent","15-16 Elite","The Barrens"},
+            {"Deviate Stinglash","Wind Serpent","16-17 Elite","The Barrens"},
             {"Thunderhawk Hatchling","Wind Serpent","18-20","The Barrens"},
             {"Deviate Dreadfang","Wind Serpent","20-21 Elite","Wailing Caverns (Dungeon)"},
             {"Deviate Venomwing","Wind Serpent","20-21 Elite","Wailing Caverns (Dungeon)"},
