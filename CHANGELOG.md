@@ -1,5 +1,15 @@
 # PetSmart Changelog
 
+## v1.60.1q
+
+### WoW: Forever pet updates
+- **20 new tameable creatures**, checked against wowhead.com/forever, including the rares Mokwa, Raluk, Jorul, Mowgh, Kackle, Koartul and Carrodin (now in rare tracking and alerts).
+- **Levels** updated to match Wowhead for 16 creatures.
+
+### All versions
+- **Deviate Creeper, Stalker, Slayer, Coiler and Stinglash** are now listed in The Barrens (the Wailing Caverns cave area) instead of the dungeon.
+- **Alterac Valley** added as a zone for its tameable beasts.
+
 ## v1.60.1p
 
 ### WoW: Forever pet updates
