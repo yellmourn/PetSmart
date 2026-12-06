@@ -42,7 +42,7 @@ ns.PETOPIA_TAME_MOBS = {
             {"Winter Wolf","Wolf","7-8","Dun Morogh"},
             {"Ukorsbane","Spider","8 Elite","Durotar"},
             {"Dreadmaw Crocolisk","Crocolisk","9-11","Durotar"},
-            {"Mother Fang","Spider","10","Elwynn Forest"},
+            {"Mother Fang","Spider","7-10","Elwynn Forest"},
         },
         [2] = {
             {"Vulgara the Insatiable","Fox","8","Zephras Isle"},
@@ -150,7 +150,7 @@ ns.PETOPIA_TAME_MOBS = {
             {"Vilebranch Raiding Wolf","Wolf","50-51","The Hinterlands"},
             {"Felpaw Ravager","Wolf","51-52","Felwood"},
             {"Ironback","Turtle","51","The Hinterlands"},
-            {"Uhk'loc","Gorilla","52","Un'Goro Crater"},
+            {"Uhk'loc","Gorilla","52-53","Un'Goro Crater"},
             {"Diseased Wolf","Wolf","53-54","Western Plaguelands"},
             {"Plague Lurker","Spider","54-55","Western Plaguelands"},
             {"Child of Tortolla","Turtle","57-58","Mount Hyjal"},
@@ -253,8 +253,8 @@ ns.PETOPIA_TAME_MOBS = {
             {"Ol' Sooty","Bear","20","Loch Modan"},
             {"Gray Bear","Bear","21-22","Hillsbrad Foothills"},
             {"Ashenvale Bear","Bear","21-22","Ashenvale"},
-            {"Skittering Crustacean","Crab","22-23","Blackfathom Deeps (Dungeon)"},
-            {"Snapping Crustacean","Crab","23-24","Blackfathom Deeps (Dungeon)"},
+            {"Skittering Crustacean","Crab","22-25","Blackfathom Deeps (Dungeon)"},
+            {"Snapping Crustacean","Crab","23-25","Blackfathom Deeps (Dungeon)"},
         },
         [4] = {
             {"Elder Ashenvale Bear","Bear","25-26","Ashenvale"},
@@ -309,7 +309,7 @@ ns.PETOPIA_TAME_MOBS = {
             {"Elder Plainstrider","Tallstrider","8-9","Mulgore"},
             {"Shal'ma","Cat","9","Durotar"},
             {"Mazzranache","Tallstrider","9","Mulgore"},
-            {"Moonstalker Runt","Cat","10-11","Darkshore"},
+            {"Moonstalker Runt","Cat","10-17","Darkshore"},
             {"Foreststrider Fledgling","Tallstrider","11-13","Darkshore"},
             {"Fleeting Plainstrider","Tallstrider","12-13","The Barrens"},
         },
@@ -410,7 +410,7 @@ ns.PETOPIA_TAME_MOBS = {
         },
         [2] = {
             {"Vale Screecher","Wind Serpent","41-43","Feralas"},
-            {"Roc","Carrion Bird","42-43","Tanaris"},
+            {"Roc","Carrion Bird","41-43","Tanaris"},
             {"Fire Roc","Carrion Bird","43-45","Tanaris"},
             {"Zopilote","Carrion Bird","43","Tanaris"},
             {"Rogue Vale Screecher","Wind Serpent","44-46","Feralas"},
@@ -423,7 +423,7 @@ ns.PETOPIA_TAME_MOBS = {
             {"Carrion Vulture","Carrion Bird","50-52","Western Plaguelands"},
             {"Ironbeak Hunter","Bird of Prey","50-51","Felwood"},
             {"Dark Screecher","Bat","50-52","Blackrock Depths (Dungeon)"},
-            {"Spawn of Hakkar","Wind Serpent","51","The Temple of Atal'Hakkar (Dungeon)"},
+            {"Spawn of Hakkar","Wind Serpent","50-51","The Temple of Atal'Hakkar (Dungeon)"},
             {"Spiteflayer","Carrion Bird","52","Blasted Lands"},
             {"Ironbeak Screecher","Bird of Prey","52-53","Felwood"},
             {"Plaguebat","Bat","53-55","Eastern Plaguelands"},
@@ -516,7 +516,7 @@ ns.PETOPIA_TAME_MOBS = {
             {"Hakkari Sapper","Wind Serpent","49-50","The Temple of Atal'Hakkar (Dungeon)"},
             {"Hakkari Frostwing","Wind Serpent","49-50","The Temple of Atal'Hakkar (Dungeon)"},
             {"Arash-ethis","Wind Serpent","49","Feralas"},
-            {"Spawn of Hakkar","Wind Serpent","51","The Temple of Atal'Hakkar (Dungeon)"},
+            {"Spawn of Hakkar","Wind Serpent","50-51","The Temple of Atal'Hakkar (Dungeon)"},
         },
         [6] = {
             {"Son of Hakkar","Wind Serpent","60","Zul'Gurub (Raid)"},
@@ -614,19 +614,19 @@ ns.PETOPIA_TAME_MOBS = {
         },
         [4] = {
             {"Krellack","Scorpid","56","Silithus"},
-            {"Stonelash Pincer","Scorpid","56-57","Silithus"},
+            {"Stonelash Pincer","Scorpid","56","Silithus"},
             {"Firetail Scorpid","Scorpid","56-57","Burning Steppes"},
-            {"Stonelash Flayer","Scorpid","58-59","Silithus"},
+            {"Stonelash Flayer","Scorpid","57-58","Silithus"},
         },
     },
 
     sonicblast = {
         [1] = {
-            {"Ressan the Needler","Bat","11","Tirisfal Glades"},
+            {"Ressan the Needler","Bat","11-12","Tirisfal Glades"},
             {"Foothills Duskbat","Bat","12-13","Silverpine Forest"},
         },
         [2] = {
-            {"Bloodwing Bat","Bat","25-26","Hillsbrad Foothills"},
+            {"Bloodwing Bat","Bat","24-26","Hillsbrad Foothills"},
         },
         [3] = {
             {"Roosting Duskbat","Bat","37-38","Riverglades"},
@@ -730,7 +730,7 @@ ns.PETOPIA_TAME_MOBS = {
     mine = {
         [1] = {
             {"Nightscreech","Bird of Prey","10","Teldrassil"},
-            {"Child of Jai'vhanel","Bird of Prey","11-12","Darkshore"},
+            {"Child of Jai'vhanel","Bird of Prey","10-12","Darkshore"},
             {"Jai'vhanel","Bird of Prey","12","Darkshore"},
         },
         [3] = {

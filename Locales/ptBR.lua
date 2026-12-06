@@ -3,6 +3,13 @@ local ADDON_NAME, ns = ...
 -- corrections are welcome. Any line left out shows in English.
 local L = ns.NewLocale("ptBR")
 if not L then return end
+L["A rare cat found in Mulgore, around 36, 57."] = "Um felino raro encontrado em {z:Mulgore}, perto de 36, 57."
+L["A rare cat found in Durotar, around 69, 72."] = "Um felino raro encontrado em {z:Durotar}, perto de 69, 72."
+L["A rare bear found in Dun Morogh, around 38, 43."] = "Um urso raro encontrado em {z:Dun Morogh}, perto de 38, 43."
+L["A rare bear found in Teldrassil, around 48, 32."] = "Um urso raro encontrado em {z:Teldrassil}, perto de 48, 32."
+L["A rare crocolisk found in the water towards the southern end of the Loch in Loch Modan, around 54, 55."] = "Um crocolisco raro encontrado na água, perto do extremo sul do lago de {z:Loch Modan}, perto de 54, 55."
+L["A rare elite turtle found in Hillsbrad Foothills, around 61, 34."] = "Uma tartaruga de elite rara encontrada em {z:Hillsbrad Foothills}, perto de 61, 34."
+L["A rare bird of prey found in the Wetlands, around 47, 65."] = "Uma ave de rapina rara encontrada em {z:Wetlands}, perto de 47, 65."
 L["Found around the edge of Darrowmere Lake and to the south of Andorhal."] = "Ao redor da margem do Lago Darrowmere e ao sul de Andorhal."
 L["Found near the fel pools in the south of the zone: in the south of the Felblood Scar (around 42, 85 to 46, 89) and in the Tainted Foothills (around 67, 76 to 73, 79)."] = "Perto das poças vis no sul da zona: no sul de Felblood Scar (de 42, 85 a 46, 89, aprox.) e em Tainted Foothills (de 67, 76 a 73, 79, aprox.)."
 L["Only appears when summoned during the quest Head Scratcher in Mount Hyjal."] = "Só aparece quando invocado durante a missão Head Scratcher no Monte Hyjal."

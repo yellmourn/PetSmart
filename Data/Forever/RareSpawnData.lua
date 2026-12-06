@@ -26,6 +26,10 @@ if not ns.IS_FOREVER then return end
 --
 -- ns.RARE_SPAWNS[i] = { name, familyId, level, zone, mapID, x, y, description }
 --
+-- 7 rares added 2026-12-06 (Carrodin, Jorul, Kackle, Koartul, Mokwa, Mowgh,
+-- Raluk): tameable on their wowhead.com/forever pages; x/y is the centre of
+-- their Wowhead spawn pins.
+--
 -- 8 Forever-specific rares added 2026-10-03 (Coldrasp, Fernfeather,
 -- Ghostfang, Matriarch Bristlefur, Mystmane, Nightscreech, Shal'ma,
 -- Slydris), sourced from a user-supplied spreadsheet of Forever tameable-
@@ -138,6 +142,12 @@ local raw = {
     { name = "Mystmane", family = "Bear", level = "13", zone = "Zephras Isle",
       x = 60.2, y = 34.6,
       description = "A rare bear drifting through the fog-wreathed terraces of Zephras Isle, who has picked up a Savage Rend bite more typical of the island's raptors than its own kind." },
+    { name = "Jorul", family = "Bear", level = "8", zone = "Dun Morogh",
+      x = 37.6, y = 43.1, -- wowhead.com/forever spawn pins, 2026-12-06
+      description = "A rare bear found in Dun Morogh, around 38, 43." },
+    { name = "Mowgh", family = "Bear", level = "8", zone = "Teldrassil",
+      x = 47.6, y = 32.1, -- wowhead.com/forever spawn pins, 2026-12-06
+      description = "A rare bear found in Teldrassil, around 48, 32." },
 
     -- Boars
     { name = "Grunter", family = "Boar", level = "50", zone = "Blasted Lands",
@@ -220,6 +230,12 @@ local raw = {
           { x = 82.0, y = 55.0 },
       },
       description = "A pale rare cat that ranges widely across Dun Morogh's foothills, rarely seen twice in the same place." },
+    { name = "Mokwa", family = "Cat", level = "7", zone = "Mulgore",
+      x = 36.2, y = 56.9, -- wowhead.com/forever spawn pins, 2026-12-06
+      description = "A rare cat found in Mulgore, around 36, 57." },
+    { name = "Raluk", family = "Cat", level = "7", zone = "Durotar",
+      x = 68.5, y = 71.5, -- wowhead.com/forever spawn pins, 2026-12-06
+      description = "A rare cat found in Durotar, around 69, 72." },
 
     -- Crocolisks
     { name = "Ripscale", family = "Crocolisk", level = "39", zone = "Dustwallow Marsh",
@@ -231,6 +247,9 @@ local raw = {
     { name = "Large Loch Crocolisk", family = "Crocolisk", level = "22", zone = "Loch Modan",
       x = 45.0, y = 45.0, -- approximate (the Loch)
       description = "A rare crocolisk found in the waters of the Loch in Loch Modan." },
+    { name = "Kackle", family = "Crocolisk", level = "15-16", zone = "Loch Modan",
+      x = 54.3, y = 55.1, -- wowhead.com/forever spawn pins, 2026-12-06
+      description = "A rare crocolisk found in the water towards the southern end of the Loch in Loch Modan, around 54, 55." },
 
     -- Foxes
     { name = "Slydris", family = "Fox", level = "6", zone = "Zephras Isle",
@@ -350,6 +369,9 @@ local raw = {
     { name = "Cranky Benj", family = "Turtle", level = "32", zone = "Alterac Mountains",
       x = 45.0, y = 60.0, -- approximate
       description = "A rare turtle, formerly known as Optimistic Benj, found in the Alterac Mountains / Hillsbrad border area." },
+    { name = "Koartul", family = "Turtle", level = "25 Elite", zone = "Hillsbrad Foothills",
+      x = 61.1, y = 33.6, -- wowhead.com/forever spawn pins, 2026-12-06
+      description = "A rare elite turtle found in Hillsbrad Foothills, around 61, 34." },
 
     -- Wind Serpents
     { name = "Azzere the Skyblade", family = "Wind Serpent", level = "25", zone = "The Barrens",
@@ -397,6 +419,9 @@ local raw = {
     { name = "Death Howl", family = "Wolf", level = "49", zone = "Felwood",
       x = 40.0, y = 50.0, -- approximate
       description = "A rare worg found in Felwood, capable of a horrifying howl, infected wounds, and tendon-ripping bites." },
+    { name = "Carrodin", family = "Bird of Prey", level = "25", zone = "Wetlands",
+      x = 47.1, y = 64.5, -- wowhead.com/forever spawn pins, 2026-12-06
+      description = "A rare bird of prey found in the Wetlands, around 47, 65." },
 }
 
 --------------------------------------------------------------------------

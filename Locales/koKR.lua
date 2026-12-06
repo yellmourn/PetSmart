@@ -3,6 +3,13 @@ local ADDON_NAME, ns = ...
 -- corrections are welcome. Any line left out shows in English.
 local L = ns.NewLocale("koKR")
 if not L then return end
+L["A rare cat found in Mulgore, around 36, 57."] = "{z:Mulgore}의 36, 57 부근에서 발견되는 희귀 살쾡이입니다."
+L["A rare cat found in Durotar, around 69, 72."] = "{z:Durotar}의 69, 72 부근에서 발견되는 희귀 살쾡이입니다."
+L["A rare bear found in Dun Morogh, around 38, 43."] = "{z:Dun Morogh}의 38, 43 부근에서 발견되는 희귀 곰입니다."
+L["A rare bear found in Teldrassil, around 48, 32."] = "{z:Teldrassil}의 48, 32 부근에서 발견되는 희귀 곰입니다."
+L["A rare crocolisk found in the water towards the southern end of the Loch in Loch Modan, around 54, 55."] = "{z:Loch Modan} 호수 남쪽 끝의 물속, 54, 55 부근에서 발견되는 희귀 악어입니다."
+L["A rare elite turtle found in Hillsbrad Foothills, around 61, 34."] = "{z:Hillsbrad Foothills}의 61, 34 부근에서 발견되는 희귀 정예 거북입니다."
+L["A rare bird of prey found in the Wetlands, around 47, 65."] = "{z:Wetlands}의 47, 65 부근에서 발견되는 희귀 맹금입니다."
 L["Found around the edge of Darrowmere Lake and to the south of Andorhal."] = "다로우미어 호수 가장자리와 안도랄 남쪽에서 발견됩니다."
 L["Found near the fel pools in the south of the zone: in the south of the Felblood Scar (around 42, 85 to 46, 89) and in the Tainted Foothills (around 67, 76 to 73, 79)."] = "지역 남쪽의 지옥 웅덩이 근처에서 발견됩니다: Felblood Scar 남쪽(약 42, 85 ~ 46, 89)과 Tainted Foothills(약 67, 76 ~ 73, 79)."
 L["Only appears when summoned during the quest Head Scratcher in Mount Hyjal."] = "하이잘 산의 Head Scratcher 퀘스트 도중 소환될 때만 나타납니다."

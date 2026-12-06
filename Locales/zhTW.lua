@@ -3,6 +3,13 @@ local ADDON_NAME, ns = ...
 -- corrections are welcome. Any line left out shows in English.
 local L = ns.NewLocale("zhTW")
 if not L then return end
+L["A rare cat found in Mulgore, around 36, 57."] = "一隻稀有的豹，出沒於{z:Mulgore}，大約在36, 57附近。"
+L["A rare cat found in Durotar, around 69, 72."] = "一隻稀有的豹，出沒於{z:Durotar}，大約在69, 72附近。"
+L["A rare bear found in Dun Morogh, around 38, 43."] = "一隻稀有的熊，出沒於{z:Dun Morogh}，大約在38, 43附近。"
+L["A rare bear found in Teldrassil, around 48, 32."] = "一隻稀有的熊，出沒於{z:Teldrassil}，大約在48, 32附近。"
+L["A rare crocolisk found in the water towards the southern end of the Loch in Loch Modan, around 54, 55."] = "一隻稀有的鱷魚，出沒於{z:Loch Modan}湖泊南端的水中，大約在54, 55附近。"
+L["A rare elite turtle found in Hillsbrad Foothills, around 61, 34."] = "一隻稀有的精英海龜，出沒於{z:Hillsbrad Foothills}，大約在61, 34附近。"
+L["A rare bird of prey found in the Wetlands, around 47, 65."] = "一隻稀有的猛禽，出沒於{z:Wetlands}，大約在47, 65附近。"
 L["Found around the edge of Darrowmere Lake and to the south of Andorhal."] = "在達隆米爾湖沿岸和安多哈爾以南出沒。"
 L["Found near the fel pools in the south of the zone: in the south of the Felblood Scar (around 42, 85 to 46, 89) and in the Tainted Foothills (around 67, 76 to 73, 79)."] = "在該區域南部的魔化池附近出沒：Felblood Scar 南部（約 42, 85 至 46, 89）以及 Tainted Foothills（約 67, 76 至 73, 79）。"
 L["Only appears when summoned during the quest Head Scratcher in Mount Hyjal."] = "只有在海加爾山的任務 Head Scratcher 中被召喚時才會出現。"
