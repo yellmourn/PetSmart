@@ -725,10 +725,10 @@ ns.TAME_TEACHER_AREAS = {
         { x1 = 29.9, y1 = 3.9, x2 = 36.9, y2 = 15.2, cx = 33.4, cy = 10.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\gloomrise_hatchling_1", poly = { {30.7,4.7}, {35.2,5.4}, {36.1,11.7}, {31.2,14.4} } },
     },
     ["Gloomrise Soldier"] = {
-        { x1 = 55.1, y1 = 89.2, x2 = 62.0, y2 = 99.1, cx = 58.9, cy = 93.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\gloomrise_soldier_1", poly = { {55.9,90.0}, {61.2,92.6}, {61.0,98.3}, {57.7,98.0} } },
+        { x1 = 28.4, y1 = 3.9, x2 = 36.7, y2 = 15.2, cx = 32.7, cy = 10.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\gloomrise_soldier_1", poly = { {31.2,4.7}, {35.9,6.0}, {35.6,12.4}, {33.2,14.4}, {29.2,11.4} } },
     },
     ["Gloomrise Spinner"] = {
-        { x1 = 54.4, y1 = 88.5, x2 = 61.8, y2 = 98.8, cx = 57.8, cy = 93.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\gloomrise_spinner_1", poly = { {56.3,89.3}, {59.2,89.3}, {61.0,98.0}, {55.2,95.3} } },
+        { x1 = 28.6, y1 = 3.9, x2 = 36.7, y2 = 12.8, cx = 32.6, cy = 8.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\gloomrise_spinner_1", poly = { {30.3,4.7}, {34.5,4.7}, {35.9,10.4}, {29.4,12.0} } },
     },
     ["Gorefang"] = {
         { x1 = 57.2, y1 = 4.1, x2 = 61.9, y2 = 9.7, cx = 59.5, cy = 6.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\gorefang_1", poly = { {59.0,4.9}, {58.0,8.6}, {60.1,8.9}, {61.1,5.2} } },
@@ -862,7 +862,8 @@ ns.TAME_TEACHER_AREAS = {
         { x1 = 40.6, y1 = 52.4, x2 = 60.9, y2 = 73.4, cx = 52.6, cy = 59.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\highlands_ursera_1", poly = { {57.2,53.2}, {59.9,53.5}, {60.1,61.2}, {55.2,65.2}, {47.9,65.2}, {44.3,70.6}, {44.1,72.6}, {41.4,71.9}, {42.5,66.6}, {45.0,62.9}, {45.0,57.2}, {47.2,57.2}, {49.4,53.8}, {56.1,54.2} } },
     },
     ["Hulking Mountain Lion"] = {
-        { x1 = 35.3, y1 = 17.3, x2 = 46.9, y2 = 33.6, cx = 41.9, cy = 24.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\hulking_mountain_lion_1", poly = { {43.2,18.1}, {46.1,18.4}, {45.0,31.8}, {40.5,32.8}, {36.1,19.1}, {38.3,20.4}, {41.6,20.4} } },
+        { x1 = 48.9, y1 = 16.6, x2 = 60.7, y2 = 34.6, cx = 55.8, cy = 28.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\hulking_mountain_lion_1", poly = { {49.7,17.4}, {52.6,17.7}, {52.8,19.1}, {55.5,23.1}, {57.2,23.1}, {59.9,27.8}, {59.7,33.8}, {53.7,33.1}, {50.8,26.8} } },
+        { x1 = 28.6, y1 = 74.1, x2 = 48.7, y2 = 99.1, cx = 37.3, cy = 86.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\hulking_mountain_lion_2", poly = { {43.2,74.9}, {47.9,76.9}, {45.7,83.3}, {41.6,89.0}, {41.6,94.3}, {39.2,98.3}, {36.3,98.0}, {36.1,94.0}, {32.5,88.6}, {29.4,87.3}, {30.5,79.6}, {33.6,80.9}, {38.1,80.9}, {40.5,77.3} } },
     },
     ["Humar The Pridelord"] = {
         { x1 = 60.5, y1 = 30.5, x2 = 64.8, y2 = 37.0, cx = 62.6, cy = 33.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\humar_the_pridelord_1", poly = { {61.3,33.6}, {61.3,35.9}, {62.2,36.2}, {64.0,34.5}, {64.0,32.1}, {61.7,31.3} } },
@@ -1157,7 +1158,7 @@ ns.TAME_TEACHER_AREAS = {
         { x1 = 38.4, y1 = 80.1, x2 = 57.4, y2 = 95.8, cx = 44.0, cy = 90.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mountain_cougar_1", poly = { {39.6,80.9}, {43.4,81.6}, {46.3,86.6}, {48.3,87.6}, {56.6,87.3}, {56.6,92.0}, {42.8,95.0}, {39.2,91.0} } },
     },
     ["Mountain Lion"] = {
-        { x1 = 32.2, y1 = 19.3, x2 = 46.2, y2 = 31.9, cx = 41.4, cy = 24.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mountain_lion_forever_1", poly = { {37.0,20.1}, {45.0,20.1}, {45.4,29.8}, {41.6,31.1}, {38.8,26.8}, {37.4,26.8}, {35.6,25.1}, {33.0,25.1}, {33.2,21.1}, {36.3,21.1} } },
+        { x1 = 26.4, y1 = 66.8, x2 = 48.0, y2 = 99.5, cx = 36.2, cy = 85.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mountain_lion_forever_1", poly = { {27.4,67.6}, {31.8,67.6}, {31.8,74.9}, {34.7,79.3}, {38.3,79.3}, {40.3,76.3}, {44.5,74.6}, {47.0,74.6}, {47.2,78.6}, {44.8,80.6}, {41.9,84.9}, {41.9,94.6}, {39.2,98.7}, {36.5,98.3}, {36.5,95.0}, {33.6,90.6}, {31.6,90.6}, {27.2,84.3} } },
     },
     ["Mowgh"] = {
         { x1 = 43.7, y1 = 27.3, x2 = 50.7, y2 = 34.6, cx = 47.2, cy = 30.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mowgh_1", poly = { {47.0,28.1}, {49.4,28.1}, {49.9,32.1}, {45.0,33.8}, {44.5,29.8} } },
@@ -1338,7 +1339,7 @@ ns.TAME_TEACHER_AREAS = {
         { x1 = 11.4, y1 = 57.1, x2 = 21.3, y2 = 71.4, cx = 16.1, cy = 64.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\rabid_forest_wolf_1", poly = { {17.6,57.9}, {20.5,58.5}, {19.2,66.9}, {12.5,70.6}, {12.2,64.5} } },
     },
     ["Rabid Longtooth"] = {
-        { x1 = 11.7, y1 = 58.4, x2 = 22.8, y2 = 77.4, cx = 16.5, cy = 68.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\rabid_longtooth_1", poly = { {16.5,59.2}, {19.6,59.5}, {19.6,66.6}, {21.4,69.2}, {22.0,76.6}, {19.4,76.3}, {17.1,72.9}, {12.9,72.9}, {12.5,65.9} } },
+        { x1 = 35.1, y1 = 5.6, x2 = 52.7, y2 = 39.9, cx = 42.3, cy = 20.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\rabid_longtooth_1", poly = { {43.0,6.4}, {45.7,6.7}, {45.7,15.4}, {47.4,18.1}, {47.7,20.1}, {50.6,24.4}, {51.2,24.4}, {51.9,34.8}, {49.7,39.1}, {46.8,38.8}, {47.0,30.1}, {44.3,26.1}, {41.6,26.1}, {35.9,22.4}, {35.9,19.1}, {41.9,11.0} } },
     },
     ["Rabid Shardtooth"] = {
         { x1 = 66.9, y1 = 66.1, x2 = 85.4, y2 = 77.7, cx = 72.3, cy = 72.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\rabid_shardtooth_1", poly = { {81.1,66.9}, {84.2,67.2}, {84.6,75.3}, {70.6,76.9}, {67.7,73.2}, {69.0,67.2}, {71.9,67.2}, {75.3,70.6}, {78.6,70.6} } },
@@ -1640,7 +1641,7 @@ ns.TAME_TEACHER_AREAS = {
         { x1 = 16.8, y1 = 65.8, x2 = 33.5, y2 = 83.1, cx = 23.6, cy = 72.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\small_crag_boar_forever_1", poly = { {22.0,66.6}, {27.4,66.6}, {28.1,67.6}, {31.8,67.6}, {32.7,73.6}, {29.0,76.3}, {27.8,76.3}, {24.9,80.6}, {24.9,82.3}, {19.4,80.9}, {17.6,69.9} } },
     },
     ["Snapjaw"] = {
-        { x1 = 48.0, y1 = 92.5, x2 = 54.7, y2 = 100.1, cx = 51.5, cy = 96.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\snapjaw_forever_1", poly = { {49.7,93.3}, {53.7,94.0}, {53.9,98.3}, {48.8,99.3} } },
+        { x1 = 52.9, y1 = 3.9, x2 = 74.3, y2 = 60.7, cx = 66.1, cy = 36.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\snapjaw_forever_1", poly = { {70.6,4.7}, {73.5,4.7}, {73.5,8.0}, {69.5,19.4}, {69.3,37.5}, {61.5,46.2}, {58.1,51.2}, {57.7,59.9}, {53.7,59.9}, {55.2,45.2}, {66.1,31.4}, {66.8,10.0}, {67.7,9.7} } },
     },
     ["Snapjaw Crocolisk"] = {
         { x1 = 35.5, y1 = 10.6, x2 = 44.7, y2 = 34.6, cx = 40.7, cy = 20.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\snapjaw_crocolisk_1", poly = { {38.1,11.4}, {43.4,13.4}, {43.9,21.4}, {41.4,25.1}, {41.0,31.4}, {36.3,33.8} } },
@@ -2008,7 +2009,7 @@ ns.TAME_TEACHER_AREAS = {
         { x1 = 56.4, y1 = 13.6, x2 = 66.5, y2 = 29.9, cx = 61.2, cy = 19.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\wood_lurker_forever_1", poly = { {59.9,14.4}, {65.3,17.4}, {65.0,23.1}, {65.7,24.1}, {65.7,29.1}, {63.5,29.1}, {62.4,27.4}, {58.1,27.1}, {57.2,18.4} } },
     },
     ["Worg"] = {
-        { x1 = 49.5, y1 = 71.8, x2 = 58.0, y2 = 83.1, cx = 53.8, cy = 77.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\worg_forever_1", poly = { {52.6,72.6}, {57.2,74.9}, {55.7,82.3}, {50.3,79.6} } },
+        { x1 = 55.5, y1 = 1.2, x2 = 72.3, y2 = 10.2, cx = 68.5, cy = 6.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\worg_forever_1", poly = { {71.0,2.0}, {71.5,3.3}, {71.3,7.4}, {69.0,9.4}, {56.6,9.4}, {56.3,4.7}, {66.1,5.0}, {68.2,2.3} } },
     },
     ["Young Black Bear"] = {
         { x1 = 33.5, y1 = 41.7, x2 = 52.7, y2 = 69.7, cx = 46.2, cy = 51.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_black_bear_1", poly = { {42.1,42.5}, {45.0,42.5}, {45.0,43.5}, {47.9,47.8}, {51.4,49.2}, {51.9,53.5}, {49.2,53.5}, {46.3,57.9}, {46.1,60.9}, {43.4,64.9}, {43.2,68.9}, {40.5,68.9}, {40.5,66.9}, {37.6,62.5}, {34.3,62.5}, {34.3,60.5}, {34.5,57.9}, {39.4,57.9}, {42.3,53.5} } },

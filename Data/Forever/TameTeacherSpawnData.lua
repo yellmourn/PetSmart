@@ -269,7 +269,7 @@ local raw = {
     { name = "Saltwater Snapjaw", zone = "The Hinterlands", fromAreas = true,
       description = "Found in several wide hunting grounds across The Hinterlands - see the highlighted zones on the map." },
 
-    { name = "Snapjaw", zone = "Western Plaguelands", fromAreas = true,
+    { name = "Snapjaw", zone = "Hillsbrad Foothills", fromAreas = true,
       description = "Found in several wide hunting grounds across Hillsbrad Foothills - see the highlighted zones on the map." },
 
     { name = "Snow Tracker Wolf", zone = "Dun Morogh", fromAreas = true,
@@ -308,7 +308,7 @@ local raw = {
     { name = "Wood Lurker", zone = "Loch Modan", fromAreas = true,
       description = "Found in several wide hunting grounds across Loch Modan - see the highlighted zones on the map." },
 
-    { name = "Worg", zone = "Tirisfal Glades", fromAreas = true,
+    { name = "Worg", zone = "Silverpine Forest", fromAreas = true,
       description = "Found in several wide hunting grounds across Silverpine Forest - see the highlighted zones on the map." },
 
     { name = "Deathstrike Tarantula", zone = "Swamp of Sorrows", fromAreas = true,
@@ -764,7 +764,7 @@ local raw = {
     { name = "Venomous Cloud Serpent", zone = "Thousand Needles", fromAreas = true,
       description = "Found in several wide hunting grounds across Thousand Needles - see the highlighted zones on the map." },
 
-    { name = "Mountain Lion", zone = "Hillsbrad Foothills", fromAreas = true,
+    { name = "Mountain Lion", zone = "Alterac Mountains", fromAreas = true,
       description = "Found in several wide hunting grounds across Alterac Mountains - see the highlighted zones on the map." },
 
     { name = "Shadow Panther", zone = "Swamp of Sorrows", fromAreas = true,
@@ -1127,7 +1127,7 @@ local raw = {
     { name = "Elder Gray Bear", zone = "Hillsbrad Foothills", fromAreas = true,
       description = "Found in several wide hunting grounds across Alterac Mountains - see the highlighted zones on the map." },
 
-    { name = "Hulking Mountain Lion", zone = "Hillsbrad Foothills", fromAreas = true,
+    { name = "Hulking Mountain Lion", zone = "Alterac Mountains", fromAreas = true,
       description = "Found in several wide hunting grounds across Alterac Mountains - see the highlighted zones on the map." },
 
     { name = "Skymane Gorilla", zone = "Stranglethorn Vale", fromAreas = true,
@@ -1421,7 +1421,7 @@ local raw = {
     { name = "Grizzled Ironfur Bear", zone = "Feralas", fromAreas = true,
       description = "Found in several wide hunting grounds across Feralas - see the highlighted zones on the map." },
 
-    { name = "Rabid Longtooth", zone = "Tirisfal Glades", fromAreas = true,
+    { name = "Rabid Longtooth", zone = "Feralas", fromAreas = true,
       description = "Found in several wide hunting grounds across Feralas - see the highlighted zones on the map." },
 
     { name = "Arash-ethis", zone = "Feralas", fromAreas = true,
@@ -1814,10 +1814,10 @@ local raw = {
     { name = "Gloomrise Hatchling", zone = "Mulgore", fromAreas = true,
       description = "Found in several wide hunting grounds across Mulgore - see the highlighted zones on the map." },
 
-    { name = "Gloomrise Spinner", zone = "Stonetalon Mountains", fromAreas = true,
+    { name = "Gloomrise Spinner", zone = "Mulgore", fromAreas = true,
       description = "Found in several wide hunting grounds across Mulgore - see the highlighted zones on the map." },
 
-    { name = "Gloomrise Soldier", zone = "Stonetalon Mountains", fromAreas = true,
+    { name = "Gloomrise Soldier", zone = "Mulgore", fromAreas = true,
       description = "Found in several wide hunting grounds across Mulgore - see the highlighted zones on the map." },
 
     { name = "Ridgeshade Lurker", zone = "Durotar", fromAreas = true,
