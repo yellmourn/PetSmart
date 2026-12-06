@@ -1916,6 +1916,9 @@ local raw = {
     { name = "Prowler", zone = "Shen'dralas", fromAreas = true, areaKey = "Prowler@Shen'dralas",
       description = "Found in several wide hunting grounds across Shen'dralas - see the highlighted zones on the map." },
 
+    { name = "Enraged Stanley", zone = "Hillsbrad Foothills", fromAreas = true,
+      description = "Found in several wide hunting grounds across Hillsbrad Foothills - see the highlighted zones on the map." },
+
     -- No exact point found - zone and flavor text only, no Track button.
     { name = "Ukorsbane", zone = "Durotar", fromAreas = true,
       description = "An elite spider found in Durotar. It drops Ukor's Lost Pack, an item that starts a quest." },

@@ -527,6 +527,9 @@ ns.TAME_TEACHER_AREAS = {
     ["Enraged Silverback Gorilla"] = {
         { x1 = 31.5, y1 = 57.7, x2 = 36.9, y2 = 66.0, cx = 34.2, cy = 62.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\enraged_silverback_gorilla_1", poly = { {33.4,58.5}, {36.1,58.5}, {35.6,65.2}, {32.3,64.5} } },
     },
+    ["Enraged Stanley"] = {
+        { x1 = 30.4, y1 = 32.8, x2 = 34.3, y2 = 37.9, cx = 32.5, cy = 35.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\enraged_stanley_1", poly = { {32.3,33.6}, {31.2,35.3}, {33.1,37.1}, {33.5,34.8} } },
+    },
     ["Enraged Stormcrow"] = {
         { x1 = 32.6, y1 = 18.6, x2 = 39.8, y2 = 31.6, cx = 35.6, cy = 23.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\enraged_stormcrow_1", poly = { {33.4,19.4}, {36.1,19.4}, {36.1,20.7}, {39.0,25.1}, {38.8,30.8}, {35.9,30.1}, {35.9,27.1}, {33.6,23.7} } },
         { x1 = 45.1, y1 = 47.7, x2 = 73.4, y2 = 65.7, cx = 55.2, cy = 56.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\enraged_stormcrow_2", poly = { {52.8,48.5}, {57.0,48.5}, {59.7,52.5}, {64.1,52.5}, {64.6,51.8}, {67.5,52.8}, {72.4,52.8}, {72.6,56.9}, {70.2,57.2}, {69.5,56.2}, {64.6,56.2}, {61.7,60.5}, {52.3,64.9}, {51.7,62.5}, {48.1,57.2}, {45.9,57.2}, {45.9,52.8}, {49.9,52.8} } },
