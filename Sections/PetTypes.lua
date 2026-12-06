@@ -338,12 +338,15 @@ ns.Pages.creaturedetail = function(ctx)
     -- teacher pet with known spawn areas tracks like it does from the
     -- Abilities Index.
     local spawnInfo = (not rare) and ns.SpawnInfoFor(c.name, c.zone)
-    if rare then
+    -- Dungeon/raid creatures (and dungeon rares) get no Track button.
+    if rare and (rare.isDungeon or ns.IsInstanceZone(c.zone)) then
+        -- nothing to track
+    elseif rare then
         rareTrackBtn:SetState(IsTrackedRare(rare) or false, nil, function()
             SetTrackedRare(rare)
             ns.RefreshAbilitiesPanel()
         end)
-    elseif spawnInfo and (spawnInfo.points or spawnInfo.isDungeon) then
+    elseif ns.CanTrackSpawn(spawnInfo, c.zone) then
         rareTrackBtn:SetState(Tame.IsTracking(c.name), nil, function()
             Tame.Set(c.name, spawnInfo)
             ns.RefreshAbilitiesPanel()

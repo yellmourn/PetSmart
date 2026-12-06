@@ -265,7 +265,7 @@ ns.PETOPIA_TAME_MOBS = {
         [5] = {
             {"Scorpashi Lasher","Scorpid","34-35","Desolace"},
             {"Vile Sting","Scorpid","35","Thousand Needles"},
-            {"Chasm Crawler","Crab","36-37","The Drowned City"},
+            {"Chasm Crawler","Crab","36-37","The Drowned City (Dungeon)"},
             {"Low Plains Buzzard","Carrion Bird","37-38","Riverglades"},
             {"High Plains Buzzard","Carrion Bird","38-39","Riverglades"},
             {"Venomlash Scorpid","Scorpid","39-40","Uldaman (Dungeon)"},
@@ -760,7 +760,7 @@ ns.PETOPIA_TAME_MOBS = {
         },
         [3] = {
             {"Sand Crawler","Crab","36-37","Riverglades"},
-            {"Chasm Crawler","Crab","36-37","The Drowned City"},
+            {"Chasm Crawler","Crab","36-37","The Drowned City (Dungeon)"},
             {"Silt Crawler","Crab","40-41","Swamp of Sorrows"},
         },
         [4] = {
@@ -819,7 +819,7 @@ ns.PETOPIA_TAME_MOBS = {
             {"Rabid Bonepaw","Hyena","36-38","Desolace"},
             {"Maraudine Bonepaw","Hyena","37-38","Desolace"},
             {"Blisterpaw Hyena","Hyena","44-45","Tanaris"},
-            {"Slavering Hound","Hyena","47","Alcaz Prison"},
+            {"Slavering Hound","Hyena","47","Alcaz Prison (Dungeon)"},
         },
         [4] = {
             {"Snickerfang Hyena","Hyena","49-50","Blasted Lands"},
@@ -838,7 +838,7 @@ ns.PETOPIA_TAME_MOBS = {
             {"Deepmoss Hatchling","Spider","14","Stonetalon Mountains"},
             {"Deep Widow","Spider","15-16","Ruins of Lordaeron (Dungeon)"},
             {"Spider","Spider","15-16","Ruins of Lordaeron (Dungeon)"},
-            {"Broodwidow","Spider","16","Ruins of Lordaeron"},
+            {"Broodwidow","Spider","16","Ruins of Lordaeron (Dungeon)"},
             {"Deepmoss Venomspitter","Spider","17-18","Stonetalon Mountains"},
             {"Pygmy Venom Web Spider","Spider","18-19","Duskwood"},
             {"Venom Web Spider","Spider","19-20","Duskwood"},

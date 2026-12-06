@@ -116,7 +116,7 @@ ns.Pages.raredetail = function(ctx)
     abilitiesPanel.title:SetText(L["Rare Index"])
     abilitiesPanel.subtitle:SetText(rare and ns.LocCreature(rare.name) or L["Rare Pet"])
     abilitiesPanel.subtitle:Show()
-    do
+    if rare and not rare.isDungeon then   -- dungeon rares can't be tracked: no Track button
         local tracked = (rare and IsTrackedRare(rare)) or false
         rareTrackBtn:SetState(tracked,
             nil,

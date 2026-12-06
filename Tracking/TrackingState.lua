@@ -92,6 +92,21 @@ function ns.SameZone(a, b)
     return a:find(b, 1, true) ~= nil or b:find(a, 1, true) ~= nil
 end
 
+-- True for a zone text that places a creature inside an instance
+-- ("Shadowfang Keep (Dungeon)", "Zul'Gurub (Raid)"): no world map to track
+-- it on, so no Track button is offered for it anywhere.
+function ns.IsInstanceZone(zone)
+    if type(zone) ~= "string" then return false end
+    return zone:find("%(Dungeon%)") ~= nil or zone:find("%(Raid%)") ~= nil
+end
+
+-- True when a Track button makes sense for this spawn info: it has map
+-- points and isn't a dungeon/raid creature.
+function ns.CanTrackSpawn(spawnInfo, zone)
+    if not spawnInfo or not spawnInfo.points or spawnInfo.isDungeon then return false end
+    return not ns.IsInstanceZone(zone) and not ns.IsInstanceZone(spawnInfo.zone)
+end
+
 -- Spawn info for a creature by name, only if it's for the same zone.
 function ns.SpawnInfoFor(name, zone)
     local info = Tame.GetSpawnInfo(name)

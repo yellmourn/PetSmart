@@ -6,813 +6,2080 @@ if not ns.IS_FOREVER then return end
 -- ns.TAME_TEACHER_AREAS[name] = list of { x1,y1,x2,y2 (bbox, zone %), cx,cy (pin spot), tex, poly (outline, zone %) }
 
 ns.TAME_TEACHER_AREAS = {
+    ["Adult Plainstrider"] = {
+        { x1 = 34.8, y1 = 42.0, x2 = 59.6, y2 = 75.7, cx = 47.8, cy = 60.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\adult_plainstrider_1", poly = { {41.9,42.8}, {44.5,43.1}, {46.8,46.5}, {51.0,46.5}, {54.1,51.2}, {58.1,51.5}, {58.1,55.2}, {58.8,56.2}, {58.8,74.6}, {43.4,74.9}, {43.4,72.9}, {40.3,68.2}, {37.0,67.9}, {35.6,44.5}, {40.5,44.8} } },
+    },
+    ["Angerclaw Bear"] = {
+        { x1 = 34.4, y1 = 67.1, x2 = 60.0, y2 = 97.1, cx = 42.4, cy = 75.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\angerclaw_bear_1", poly = { {38.1,67.9}, {42.1,67.9}, {43.0,69.2}, {45.9,69.2}, {51.9,79.9}, {57.9,82.6}, {59.2,86.3}, {57.9,94.3}, {53.7,96.3}, {53.5,95.0}, {50.6,90.6}, {44.3,91.0}, {43.0,85.6}, {40.3,81.6}, {38.8,81.3}, {36.1,76.6}, {35.2,76.3} } },
+    },
+    ["Angerclaw Grizzly"] = {
+        { x1 = 47.1, y1 = 3.9, x2 = 66.1, y2 = 29.6, cx = 57.0, cy = 14.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\angerclaw_grizzly_1", poly = { {54.3,4.7}, {57.2,4.7}, {60.4,9.7}, {65.3,10.4}, {64.8,20.1}, {60.1,21.1}, {57.0,25.8}, {56.8,27.8}, {51.9,28.8}, {52.6,26.4}, {52.6,19.7}, {50.3,16.4}, {47.9,8.7}, {51.7,8.7} } },
+    },
     ["Angerclaw Mauler"] = {
-        { x1 = 35.3, y1 = 10.6, x2 = 52.5, y2 = 71.0, cx = 43.1, cy = 34.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\angerclaw_mauler_1", poly = { {48.8,11.4}, {51.4,11.4}, {51.7,15.7}, {48.3,16.7}, {47.7,18.4}, {47.4,31.8}, {51.2,32.1}, {51.2,36.8}, {46.3,40.5}, {41.2,40.8}, {41.0,54.8}, {43.7,55.2}, {43.9,59.9}, {45.9,61.2}, {46.1,65.9}, {46.1,70.2}, {41.6,70.2}, {41.4,59.5}, {36.1,58.5}, {36.5,39.1}, {37.9,38.8}, {37.9,27.4}, {38.5,27.1}, {39.2,20.1}, {43.7,18.4}, {44.5,11.7} } },
+        { x1 = 35.5, y1 = 10.9, x2 = 52.2, y2 = 70.7, cx = 40.1, cy = 56.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\angerclaw_mauler_forever_1", poly = { {47.9,11.7}, {51.2,11.7}, {51.4,16.1}, {50.1,16.1}, {46.1,22.1}, {45.7,23.7}, {41.4,29.4}, {41.4,34.8}, {39.9,37.1}, {40.3,50.5}, {43.4,55.2}, {43.4,57.9}, {45.7,61.2}, {45.0,69.9}, {41.9,69.6}, {40.5,63.9}, {37.0,58.5}, {36.3,58.5}, {36.3,39.1}, {37.6,37.1}, {37.6,27.4}, {38.8,25.8}, {39.2,19.7}, {40.5,19.7}, {43.4,15.4} } },
+    },
+    ["Araga"] = {
+        { x1 = 26.6, y1 = 72.0, x2 = 30.3, y2 = 77.6, cx = 28.4, cy = 75.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\araga_1", poly = { {28.4,72.8}, {27.4,73.1}, {27.6,76.8}, {29.5,75.7} } },
+        { x1 = 28.7, y1 = 83.9, x2 = 33.2, y2 = 89.0, cx = 30.9, cy = 86.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\araga_2", poly = { {31.8,84.7}, {29.5,86.1}, {30.5,88.2}, {32.4,86.4} } },
+        { x1 = 36.4, y1 = 90.0, x2 = 39.9, y2 = 94.8, cx = 38.2, cy = 91.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\araga_3", poly = { {39.1,91.4}, {37.2,90.8}, {38.1,94.0} } },
+    },
+    ["Arash-ethis"] = {
+        { x1 = 38.8, y1 = 18.3, x2 = 48.2, y2 = 28.9, cx = 43.9, cy = 22.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\arash_ethis_1", poly = { {43.0,19.1}, {47.0,19.7}, {47.4,28.1}, {45.0,28.1}, {43.4,25.8}, {39.6,26.1}, {39.9,22.1} } },
+    },
+    ["Arikara"] = {
+        { x1 = 34.2, y1 = 28.3, x2 = 39.6, y2 = 37.9, cx = 36.8, cy = 31.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\arikara_1", poly = { {35.0,29.1}, {38.1,29.4}, {38.8,37.1}, {36.1,36.8} } },
+    },
+    ["Armored Scorpid"] = {
+        { x1 = 32.6, y1 = 16.9, x2 = 61.6, y2 = 54.3, cx = 45.0, cy = 37.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\armored_scorpid_1", poly = { {54.8,17.7}, {60.1,19.1}, {60.8,21.4}, {59.2,31.4}, {57.0,34.8}, {57.0,38.8}, {56.1,38.8}, {53.2,43.1}, {52.6,47.5}, {47.0,47.2}, {41.9,53.5}, {39.2,53.5}, {37.9,47.5}, {34.7,43.1}, {33.4,34.1}, {35.6,31.1}, {37.4,31.1}, {40.1,27.1}, {40.1,23.7}, {42.5,23.7}, {44.1,21.4}, {46.1,21.4}, {46.3,22.7}, {49.0,26.8}, {52.1,26.8}, {54.8,22.7} } },
     },
     ["Ashenvale Bear"] = {
-        { x1 = 64.9, y1 = 74.7, x2 = 69.6, y2 = 81.0, cx = 67.2, cy = 77.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ashenvale_bear_1", poly = { {65.9,75.5}, {68.8,75.8}, {68.6,80.2}, {65.7,79.9} } },
-        { x1 = 29.0, y1 = 27.0, x2 = 60.7, y2 = 75.4, cx = 41.8, cy = 64.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ashenvale_bear_2", poly = { {36.1,27.8}, {39.2,28.1}, {39.6,38.1}, {45.0,42.8}, {45.7,50.2}, {46.8,50.2}, {48.8,48.2}, {49.0,41.5}, {52.1,41.5}, {54.8,43.8}, {55.0,48.8}, {59.9,52.2}, {57.9,59.2}, {49.7,58.5}, {49.4,60.5}, {50.3,65.9}, {46.3,67.9}, {44.1,74.6}, {34.3,73.6}, {34.3,66.2}, {35.9,65.6}, {35.9,64.2}, {34.3,62.2}, {34.3,57.9}, {38.1,57.2}, {38.8,58.9}, {39.6,58.9}, {41.9,55.5}, {40.5,45.8}, {38.1,42.8}, {37.0,43.1}, {37.0,47.2}, {33.9,47.2}, {33.6,44.1}, {30.3,44.1}, {29.8,36.1}, {34.3,32.4} } },
+        { x1 = 29.5, y1 = 27.0, x2 = 62.5, y2 = 75.4, cx = 45.2, cy = 52.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ashenvale_bear_forever_1", poly = { {36.3,27.8}, {39.0,27.8}, {39.0,34.1}, {40.5,38.5}, {43.7,43.1}, {47.9,43.1}, {48.8,41.8}, {54.3,43.5}, {56.1,48.2}, {59.0,52.5}, {61.7,53.2}, {61.7,57.2}, {53.0,57.9}, {49.9,62.5}, {49.0,68.6}, {47.0,68.6}, {43.4,74.6}, {35.9,73.9}, {36.1,65.2}, {34.3,62.5}, {34.3,58.5}, {35.4,56.9}, {35.4,51.5}, {30.3,42.5}, {30.3,36.8} } },
+        { x1 = 64.9, y1 = 74.1, x2 = 70.3, y2 = 89.4, cx = 67.4, cy = 83.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ashenvale_bear_forever_2", poly = { {65.7,74.9}, {68.6,75.3}, {69.5,88.3}, {66.6,88.6}, {65.7,83.6} } },
     },
     ["Ashmane Boar"] = {
-        { x1 = 53.2, y1 = 22.3, x2 = 65.3, y2 = 38.2, cx = 61.1, cy = 26.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ashmane_boar_1", poly = { {61.4,23.1}, {64.5,23.1}, {64.5,30.0}, {59.5,30.0}, {60.4,37.1}, {56.1,37.4}, {54.0,33.1}, {54.0,25.6} } },
+        { x1 = 52.9, y1 = 22.3, x2 = 64.9, y2 = 38.6, cx = 57.6, cy = 29.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ashmane_boar_forever_1", poly = { {60.6,23.1}, {64.1,23.4}, {64.1,29.1}, {62.1,29.1}, {59.5,33.1}, {59.5,36.8}, {54.8,37.8}, {53.7,26.8} } },
+    },
+    ["Azzere the Skyblade"] = {
+        { x1 = 42.0, y1 = 58.4, x2 = 49.1, y2 = 66.7, cx = 45.4, cy = 62.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\azzere_the_skyblade_1", poly = { {42.8,59.2}, {47.9,60.5}, {48.3,64.5}, {42.8,65.9} } },
+    },
+    ["Barnabus"] = {
+        { x1 = 33.3, y1 = 49.0, x2 = 60.7, y2 = 82.4, cx = 45.1, cy = 74.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\barnabus_1", poly = { {56.8,49.8}, {59.9,50.2}, {59.2,63.2}, {57.2,66.2}, {56.8,73.6}, {43.4,81.6}, {40.3,76.6}, {34.7,73.6}, {34.1,67.2}, {37.0,63.9}, {42.1,67.6}, {43.4,69.6}, {47.9,69.6}, {51.0,64.9}, {51.2,63.2}, {52.6,61.2}, {52.6,53.2} } },
     },
     ["Battleboar"] = {
-        { x1 = 48.5, y1 = 73.1, x2 = 62.4, y2 = 94.1, cx = 54.2, cy = 81.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\battleboar_1", poly = { {50.9,73.9}, {57.5,75.2}, {61.6,92.4}, {55.4,93.3}, {53.0,89.9}, {49.5,82.4}, {49.3,74.6} } },
+        { x1 = 48.6, y1 = 73.1, x2 = 60.0, y2 = 92.8, cx = 55.0, cy = 86.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\battleboar_forever_1", poly = { {49.7,73.9}, {54.8,75.3}, {55.5,80.3}, {58.1,84.3}, {59.2,84.6}, {57.9,92.0}, {52.3,89.6}, {50.6,86.0}, {49.4,83.3} } },
+    },
+    ["Bear"] = {
+        { x1 = 41.3, y1 = 46.0, x2 = 64.9, y2 = 82.4, cx = 52.0, cy = 61.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\bear_1", poly = { {53.0,46.8}, {55.7,47.2}, {59.2,51.8}, {59.2,58.9}, {59.9,59.9}, {59.9,64.2}, {63.5,68.9}, {63.7,70.2}, {64.1,74.9}, {63.5,75.9}, {63.5,81.6}, {60.6,81.3}, {59.2,79.3}, {54.3,79.6}, {54.3,73.9}, {51.2,69.2}, {45.7,69.2}, {43.2,65.6}, {42.1,65.6}, {42.1,61.9}, {45.4,57.2}, {45.4,47.8} } },
+    },
+    ["Befouled Webwood"] = {
+        { x1 = 46.4, y1 = 38.0, x2 = 53.6, y2 = 54.0, cx = 50.3, cy = 45.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\befouled_webwood_1", poly = { {48.6,38.8}, {51.9,39.8}, {52.8,45.5}, {49.4,53.2}, {47.2,53.2} } },
     },
     ["Bellygrub"] = {
-        { x1 = 7.8, y1 = 43.5, x2 = 22.8, y2 = 53.5, cx = 15.0, cy = 48.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\bellygrub_1", poly = { {12.3,44.3}, {22.0,44.3}, {22.0,48.7}, {16.0,52.7}, {8.6,51.8}, {9.0,46.2} } },
+        { x1 = 7.0, y1 = 41.0, x2 = 21.1, y2 = 58.7, cx = 13.7, cy = 46.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\bellygrub_forever_1", poly = { {10.9,41.8}, {20.3,43.8}, {19.8,48.5}, {16.3,49.8}, {13.6,53.8}, {13.6,57.9}, {11.1,57.9}, {7.8,52.2} } },
     },
     ["Besseleth"] = {
-        { x1 = 50.0, y1 = 69.1, x2 = 56.9, y2 = 78.4, cx = 53.6, cy = 73.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\besseleth_1", poly = { {51.6,69.9}, {55.9,70.5}, {56.1,75.7}, {50.8,77.6} } },
+        { x1 = 49.5, y1 = 68.4, x2 = 56.7, y2 = 77.4, cx = 53.4, cy = 73.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\besseleth_forever_1", poly = { {51.9,69.2}, {55.9,70.6}, {55.7,76.6}, {50.3,76.6} } },
     },
     ["Bhag'thera"] = {
-        { x1 = 44.8, y1 = 15.1, x2 = 52.1, y2 = 32.0, cx = 49.3, cy = 20.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\bhag_thera_1", poly = { {46.8,15.9}, {50.1,15.9}, {51.3,20.9}, {51.3,25.9}, {49.1,26.2}, {48.5,31.2}, {45.6,30.9}, {45.6,25.6}, {47.8,25.0} } },
+        { x1 = 44.2, y1 = 14.9, x2 = 51.8, y2 = 31.9, cx = 48.0, cy = 22.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\bhag_thera_forever_1", poly = { {47.0,15.7}, {50.8,17.1}, {51.0,25.4}, {48.1,29.4}, {47.9,31.1}, {45.4,31.1}, {45.0,21.1} } },
+    },
+    ["Big Samras"] = {
+        { x1 = 70.6, y1 = 25.3, x2 = 74.5, y2 = 30.3, cx = 72.5, cy = 27.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\big_samras_1", poly = { {72.8,26.1}, {71.4,27.5}, {72.0,29.5}, {73.7,28.1} } },
+        { x1 = 74.3, y1 = 27.9, x2 = 78.2, y2 = 33.2, cx = 76.2, cy = 30.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\big_samras_2", poly = { {76.2,28.7}, {75.1,30.7}, {76.8,32.4}, {77.4,29.8} } },
+        { x1 = 82.7, y1 = 35.0, x2 = 89.7, y2 = 50.0, cx = 85.9, cy = 44.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\big_samras_3", poly = { {85.3,35.8}, {88.2,35.8}, {88.9,40.5}, {88.4,41.8}, {88.4,49.2}, {84.0,49.2}, {83.5,43.5}, {85.3,40.8} } },
+    },
+    ["Bjarn"] = {
+        { x1 = 51.1, y1 = 53.0, x2 = 65.6, y2 = 63.7, cx = 60.9, cy = 59.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\bjarn_1", poly = { {55.2,53.8}, {57.7,56.2}, {64.6,55.9}, {64.8,62.9}, {60.1,62.9}, {51.9,60.5}, {51.9,56.2}, {53.7,56.2} } },
+    },
+    ["Black Bear"] = {
+        { x1 = 63.9, y1 = 9.3, x2 = 68.4, y2 = 15.2, cx = 66.2, cy = 11.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\black_bear_1", poly = { {66.1,10.1}, {64.7,12.1}, {65.5,14.4}, {67.6,11.8} } },
     },
     ["Black Bear Patriarch"] = {
-        { x1 = 35.3, y1 = 59.4, x2 = 40.6, y2 = 66.9, cx = 38.0, cy = 64.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\black_bear_patriarch_1", poly = { {37.0,60.2}, {39.8,60.5}, {39.8,66.1}, {36.1,65.5} } },
-        { x1 = 56.9, y1 = 25.1, x2 = 64.9, y2 = 35.4, cx = 60.7, cy = 31.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\black_bear_patriarch_2", poly = { {57.7,25.9}, {63.4,26.5}, {64.1,34.6}, {57.7,34.6} } },
-        { x1 = 70.7, y1 = 41.0, x2 = 76.8, y2 = 48.2, cx = 73.6, cy = 44.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\black_bear_patriarch_3", poly = { {71.5,41.8}, {75.8,43.1}, {76.0,47.4}, {71.5,46.5} } },
+        { x1 = 35.3, y1 = 59.1, x2 = 40.4, y2 = 66.7, cx = 37.9, cy = 63.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\black_bear_patriarch_forever_1", poly = { {37.0,59.9}, {39.6,59.9}, {39.2,65.9}, {36.1,65.2} } },
+        { x1 = 56.2, y1 = 19.6, x2 = 67.8, y2 = 34.9, cx = 61.5, cy = 28.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\black_bear_patriarch_forever_2", poly = { {59.9,20.4}, {62.6,21.1}, {63.3,23.4}, {66.1,27.8}, {67.0,27.8}, {67.0,31.8}, {57.9,34.1}, {57.0,25.1} } },
+        { x1 = 64.0, y1 = 32.0, x2 = 78.8, y2 = 50.6, cx = 72.7, cy = 40.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\black_bear_patriarch_forever_3", poly = { {72.2,32.8}, {74.8,33.4}, {78.0,38.1}, {77.1,49.8}, {73.5,49.8}, {70.8,45.8}, {65.5,46.5}, {64.8,37.8}, {69.0,37.5} } },
     },
     ["Black Ravager"] = {
-        { x1 = 44.3, y1 = 51.0, x2 = 63.0, y2 = 67.4, cx = 53.2, cy = 61.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\black_ravager_1", poly = { {52.8,51.8}, {55.5,51.8}, {55.9,56.1}, {62.2,56.7}, {62.2,61.0}, {53.8,66.6}, {45.1,65.0}, {46.3,59.2}, {52.8,56.4} } },
-        { x1 = 61.0, y1 = 21.7, x2 = 72.4, y2 = 39.9, cx = 66.9, cy = 27.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\black_ravager_2", poly = { {62.0,22.5}, {71.4,23.4}, {71.6,38.8}, {66.9,39.1}, {66.9,35.1}, {61.8,28.4} } },
+        { x1 = 44.9, y1 = 54.4, x2 = 62.5, y2 = 66.4, cx = 54.9, cy = 60.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\black_ravager_forever_1", poly = { {52.3,55.2}, {61.7,55.5}, {61.7,59.9}, {60.8,60.2}, {57.9,64.5}, {57.9,65.6}, {47.4,65.2}, {45.7,63.9}, {45.7,59.9}, {49.4,59.5} } },
+        { x1 = 61.6, y1 = 21.6, x2 = 76.7, y2 = 37.9, cx = 68.8, cy = 28.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\black_ravager_forever_2", poly = { {69.5,22.4}, {75.9,27.1}, {75.5,31.1}, {73.9,31.1}, {71.3,35.1}, {71.0,37.1}, {67.7,36.8}, {62.6,29.4}, {62.4,23.4}, {69.0,23.1} } },
     },
     ["Black Ravager Mastiff"] = {
-        { x1 = 48.9, y1 = 51.3, x2 = 59.3, y2 = 65.4, cx = 54.1, cy = 58.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\black_ravager_mastiff_1", poly = { {53.0,52.1}, {57.1,53.4}, {58.5,60.2}, {51.3,64.6}, {49.7,58.7} } },
-        { x1 = 61.2, y1 = 23.2, x2 = 73.1, y2 = 41.4, cx = 66.6, cy = 33.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\black_ravager_mastiff_2", poly = { {63.0,24.0}, {65.7,24.0}, {68.0,30.0}, {69.8,30.0}, {69.8,34.0}, {72.3,34.9}, {71.5,40.6}, {65.3,38.4}, {62.0,29.6} } },
+        { x1 = 61.3, y1 = 25.3, x2 = 73.4, y2 = 44.6, cx = 67.6, cy = 32.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\black_ravager_mastiff_forever_1", poly = { {62.1,26.1}, {67.0,26.1}, {69.5,29.8}, {70.8,29.8}, {72.6,43.1}, {68.6,43.8}, {67.3,38.5}, {62.4,31.8} } },
+    },
+    ["Black Slayer"] = {
+        { x1 = 43.7, y1 = 11.2, x2 = 52.7, y2 = 21.2, cx = 48.2, cy = 16.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\black_slayer_1", poly = { {49.0,12.0}, {51.9,13.0}, {51.2,19.1}, {44.5,20.4}, {44.5,15.1} } },
+        { x1 = 51.8, y1 = 22.3, x2 = 64.9, y2 = 47.3, cx = 57.2, cy = 36.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\black_slayer_2", poly = { {61.7,23.1}, {64.1,23.7}, {63.5,29.1}, {61.7,31.8}, {61.7,41.1}, {59.7,41.1}, {56.6,46.5}, {52.8,45.5}, {53.0,38.1}, {52.6,37.5}, {52.6,34.1}, {56.3,29.1}, {56.8,25.1}, {60.4,25.1} } },
+    },
+    ["Black Widow Broodmother"] = {
+        { x1 = 42.2, y1 = 41.0, x2 = 49.1, y2 = 66.0, cx = 45.9, cy = 61.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\black_widow_broodmother_1", poly = { {45.4,41.8}, {48.3,42.5}, {48.3,62.9}, {43.0,65.2}, {44.8,52.8}, {45.7,50.8} } },
+    },
+    ["Black Widow Hatchling"] = {
+        { x1 = 21.9, y1 = 28.0, x2 = 38.9, y2 = 64.3, cx = 29.2, cy = 36.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\black_widow_hatchling_1", poly = { {33.0,28.8}, {35.9,29.1}, {34.5,41.8}, {34.5,48.2}, {38.1,55.2}, {38.1,62.5}, {36.3,63.5}, {27.8,60.9}, {27.4,58.5}, {24.5,54.2}, {22.7,54.2}, {24.3,46.5}, {24.3,41.5}, {23.6,40.5}, {23.2,31.1}, {26.9,31.1}, {27.6,30.1} } },
+        { x1 = 75.6, y1 = 44.0, x2 = 89.9, y2 = 71.7, cx = 83.1, cy = 53.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\black_widow_hatchling_2", poly = { {79.1,44.8}, {81.3,44.8}, {83.5,48.2}, {89.1,47.5}, {88.2,57.5}, {85.5,58.9}, {82.9,62.9}, {82.0,70.9}, {79.5,70.6}, {79.3,64.9}, {76.4,60.9} } },
     },
     ["Blackrock Worg"] = {
-        { x1 = 36.2, y1 = 50.4, x2 = 58.3, y2 = 61.7, cx = 45.7, cy = 57.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\blackrock_worg_1", poly = { {49.7,51.2}, {57.5,51.2}, {57.2,56.2}, {50.6,56.5}, {50.1,60.9}, {47.0,60.9}, {46.8,59.9}, {42.8,59.9}, {42.5,57.2}, {37.0,56.9}, {37.2,51.8}, {39.9,52.2}, {40.1,54.2}, {49.2,54.2} } },
+        { x1 = 36.2, y1 = 50.4, x2 = 58.0, y2 = 62.0, cx = 47.6, cy = 57.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\blackrock_worg_forever_1", poly = { {49.7,51.2}, {57.2,51.5}, {56.6,56.9}, {53.2,56.9}, {47.2,61.2}, {46.3,59.9}, {42.8,59.5}, {40.8,56.9}, {37.2,56.9}, {37.0,52.2}, {43.9,53.8}, {47.9,53.8} } },
+    },
+    ["Blind Screecher"] = {
+        { x1 = 54.0, y1 = 71.8, x2 = 61.6, y2 = 78.4, cx = 57.5, cy = 75.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\blind_screecher_1", poly = { {57.9,72.6}, {60.8,73.2}, {60.8,77.3}, {54.8,77.6}, {54.8,73.2} } },
+        { x1 = 31.0, y1 = 30.6, x2 = 60.9, y2 = 67.7, cx = 50.9, cy = 57.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\blind_screecher_2", poly = { {42.1,31.4}, {45.0,31.8}, {46.5,41.5}, {47.7,44.5}, {50.8,49.2}, {60.1,48.5}, {57.2,65.9}, {54.3,64.9}, {50.3,64.9}, {45.4,66.9}, {43.2,64.5}, {43.2,59.9}, {39.9,54.8}, {31.8,53.2}, {31.8,49.2}, {34.5,49.2}, {37.6,44.5}, {37.6,43.5}, {39.2,43.5}, {42.3,38.8} } },
     },
     ["Blisterpaw Hyena"] = {
-        { x1 = 60.9, y1 = 38.0, x2 = 81.4, y2 = 62.7, cx = 69.7, cy = 54.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\blisterpaw_hyena_1", poly = { {77.3,38.8}, {80.4,38.8}, {80.6,42.5}, {75.3,47.5}, {74.6,59.9}, {71.5,61.9}, {71.3,59.9}, {62.6,59.9}, {62.6,54.5}, {61.7,54.2}, {61.7,50.5}, {66.6,50.5} } },
-        { x1 = 46.2, y1 = 34.0, x2 = 60.3, y2 = 46.3, cx = 53.9, cy = 40.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\blisterpaw_hyena_2", poly = { {53.0,34.8}, {57.9,35.8}, {58.4,41.1}, {59.5,41.5}, {59.5,45.5}, {47.2,45.2}, {47.0,41.5} } },
+        { x1 = 46.2, y1 = 33.3, x2 = 81.2, y2 = 61.7, cx = 63.7, cy = 48.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\blisterpaw_hyena_forever_1", poly = { {52.3,34.1}, {58.4,35.5}, {59.5,37.1}, {64.8,37.1}, {66.1,36.1}, {68.2,39.1}, {80.2,38.8}, {80.4,42.8}, {79.1,43.8}, {74.8,50.2}, {74.4,60.5}, {71.3,60.9}, {70.2,59.2}, {57.0,59.5}, {56.1,60.9}, {52.8,60.5}, {53.0,51.5}, {48.8,45.2}, {47.4,45.2}, {47.0,42.1} } },
+    },
+    ["Bloodfen Lashtail"] = {
+        { x1 = 34.6, y1 = 61.1, x2 = 47.3, y2 = 76.1, cx = 39.3, cy = 66.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\bloodfen_lashtail_1", poly = { {38.3,61.9}, {41.0,61.9}, {44.3,67.6}, {46.5,67.6}, {46.5,71.2}, {44.8,71.2}, {42.1,75.3}, {38.3,73.9}, {38.3,71.9}, {35.4,67.9}, {35.4,64.5} } },
+    },
+    ["Bloodfen Raptor"] = {
+        { x1 = 42.6, y1 = 6.9, x2 = 75.2, y2 = 40.3, cx = 65.1, cy = 25.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\bloodfen_raptor_1", poly = { {48.8,7.7}, {54.1,12.0}, {57.7,17.4}, {61.5,17.4}, {72.8,19.7}, {72.6,30.4}, {74.4,35.8}, {72.8,35.8}, {70.4,39.5}, {67.7,39.5}, {67.5,38.1}, {63.9,32.8}, {61.7,32.8}, {58.1,27.4}, {51.4,27.1}, {43.4,29.4}, {44.8,18.1}, {48.1,13.0} } },
+    },
+    ["Bloodfen Razormaw"] = {
+        { x1 = 33.9, y1 = 61.1, x2 = 47.3, y2 = 76.4, cx = 41.5, cy = 68.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\bloodfen_razormaw_1", poly = { {38.3,61.9}, {46.5,65.9}, {46.1,72.6}, {43.9,72.6}, {41.9,75.6}, {39.0,75.6}, {38.5,71.9}, {35.9,67.9}, {34.7,67.6}, {34.7,64.5} } },
+    },
+    ["Bloodfen Screecher"] = {
+        { x1 = 52.4, y1 = 9.6, x2 = 62.5, y2 = 23.2, cx = 57.7, cy = 16.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\bloodfen_screecher_1", poly = { {55.0,10.4}, {61.7,14.0}, {61.7,17.4}, {59.9,20.1}, {59.9,22.4}, {53.2,19.7} } },
+    },
+    ["Bloodfen Scytheclaw"] = {
+        { x1 = 38.4, y1 = 23.3, x2 = 59.2, y2 = 60.7, cx = 47.4, cy = 42.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\bloodfen_scytheclaw_1", poly = { {52.3,24.1}, {55.0,24.4}, {54.3,28.8}, {54.3,36.1}, {56.3,41.8}, {55.5,43.1}, {55.5,49.8}, {57.9,53.5}, {58.4,59.9}, {55.5,59.9}, {53.7,57.2}, {46.1,57.5}, {43.7,53.8}, {42.8,53.8}, {42.5,51.2}, {39.9,47.2}, {39.2,39.1}, {44.3,33.4}, {47.9,32.4}, {51.4,27.1} } },
     },
     ["Bloodsnout Worg"] = {
-        { x1 = 43.1, y1 = 71.1, x2 = 57.4, y2 = 84.4, cx = 48.0, cy = 76.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\bloodsnout_worg_1", poly = { {48.1,71.9}, {53.2,73.1}, {53.8,79.0}, {56.6,79.3}, {56.6,83.6}, {53.6,83.6}, {50.6,78.3}, {49.9,82.6}, {47.3,82.9}, {46.7,79.6}, {43.9,78.6}, {43.9,74.3}, {47.9,74.0} } },
+        { x1 = 42.0, y1 = 70.8, x2 = 57.6, y2 = 87.4, cx = 48.8, cy = 78.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\bloodsnout_worg_forever_1", poly = { {49.0,71.6}, {53.2,73.6}, {53.2,74.9}, {56.1,79.3}, {56.8,79.3}, {56.6,83.6}, {52.3,83.3}, {50.1,86.6}, {47.4,86.6}, {42.8,83.3}, {43.4,75.3} } },
+    },
+    ["Bloodtalon Matriarch"] = {
+        { x1 = 64.7, y1 = 67.8, x2 = 71.2, y2 = 76.1, cx = 68.3, cy = 72.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\bloodtalon_matriarch_1", poly = { {67.7,68.6}, {70.2,68.6}, {70.4,75.3}, {65.5,73.9} } },
+    },
+    ["Bloodtalon Scythemaw"] = {
+        { x1 = 49.1, y1 = 5.9, x2 = 57.8, y2 = 20.9, cx = 53.3, cy = 14.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\bloodtalon_scythemaw_1", poly = { {51.0,6.7}, {57.0,7.4}, {55.9,20.1}, {49.9,16.1} } },
+        { x1 = 33.7, y1 = 11.2, x2 = 45.8, y2 = 35.9, cx = 40.5, cy = 17.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\bloodtalon_scythemaw_2", poly = { {37.2,12.0}, {43.4,14.4}, {45.0,21.1}, {41.2,21.1}, {38.1,25.8}, {37.4,28.1}, {37.4,34.8}, {34.7,35.1}, {34.5,30.8}, {35.2,29.8}, {35.2,23.4}, {37.2,20.4} } },
+    },
+    ["Bloodtalon Taillasher"] = {
+        { x1 = 54.7, y1 = 20.6, x2 = 60.7, y2 = 28.2, cx = 57.7, cy = 24.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\bloodtalon_taillasher_1", poly = { {55.7,21.4}, {59.7,23.4}, {59.9,27.4}, {55.5,25.8} } },
+        { x1 = 57.1, y1 = 67.1, x2 = 72.5, y2 = 93.8, cx = 64.5, cy = 83.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\bloodtalon_taillasher_2", poly = { {66.6,67.9}, {71.7,68.9}, {71.5,77.3}, {70.8,78.3}, {70.2,90.6}, {58.8,93.0}, {57.9,82.9}, {61.9,73.2} } },
+        { x1 = 40.6, y1 = 14.6, x2 = 50.5, y2 = 36.6, cx = 45.8, cy = 20.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\bloodtalon_taillasher_3", poly = { {47.0,15.4}, {49.7,15.4}, {49.7,17.4}, {49.4,19.7}, {45.7,25.4}, {45.7,35.8}, {41.4,35.1}, {41.6,30.8}, {42.8,29.1}, {43.4,17.7}, {45.4,17.7} } },
     },
     ["Bloodwing Bat"] = {
-        { x1 = 11.1, y1 = 47.2, x2 = 21.5, y2 = 57.0, cx = 15.2, cy = 52.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\bloodwing_bat_1", poly = { {12.1,48.0}, {20.7,51.8}, {20.7,56.2}, {11.9,56.2} } },
+        { x1 = 10.3, y1 = 44.4, x2 = 21.7, y2 = 58.7, cx = 16.0, cy = 51.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\bloodwing_bat_1", poly = { {13.4,45.2}, {15.6,45.2}, {16.3,46.2}, {19.8,45.8}, {20.9,56.2}, {14.9,57.9}, {13.4,55.5}, {12.0,55.5}, {11.1,45.5} } },
     },
     ["Bonepaw Hyena"] = {
-        { x1 = 30.6, y1 = 64.1, x2 = 46.8, y2 = 81.3, cx = 39.4, cy = 73.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\bonepaw_hyena_1", poly = { {40.2,64.9}, {43.5,64.9}, {46.0,68.6}, {45.2,77.4}, {38.4,80.5}, {31.4,79.3}, {32.9,70.2} } },
-        { x1 = 36.4, y1 = 16.9, x2 = 63.8, y2 = 48.6, cx = 45.6, cy = 35.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\bonepaw_hyena_2", poly = { {43.4,17.7}, {46.1,17.7}, {47.2,22.7}, {53.0,23.1}, {53.0,33.4}, {62.8,36.5}, {63.0,40.8}, {59.7,44.8}, {52.1,44.8}, {50.8,47.2}, {44.3,47.8}, {44.3,42.8}, {39.4,41.1}, {37.2,35.8}, {38.5,25.8}, {42.3,23.4} } },
+        { x1 = 40.8, y1 = 25.0, x2 = 55.6, y2 = 41.9, cx = 47.9, cy = 36.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\bonepaw_hyena_forever_1", poly = { {43.2,25.8}, {45.7,26.1}, {48.8,30.1}, {48.8,31.1}, {52.3,36.5}, {54.8,37.1}, {54.8,41.1}, {53.2,40.5}, {45.7,40.5}, {43.9,41.1}, {43.9,35.5}, {41.6,32.1} } },
     },
     ["Bristleback Battleboar"] = {
-        { x1 = 54.4, y1 = 73.4, x2 = 68.3, y2 = 89.1, cx = 62.9, cy = 79.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\bristleback_battleboar_1", poly = { {59.9,74.2}, {67.5,77.3}, {67.5,81.6}, {63.0,84.6}, {62.6,88.3}, {59.7,88.3}, {58.6,82.3}, {55.2,82.3}, {55.2,77.9}, {59.5,77.6} } },
+        { x1 = 54.0, y1 = 72.8, x2 = 67.8, y2 = 89.8, cx = 60.6, cy = 79.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\bristleback_battleboar_forever_1", poly = { {60.1,73.6}, {66.8,76.9}, {67.0,81.3}, {65.0,82.6}, {62.1,87.6}, {56.6,89.0}, {54.8,76.3} } },
+    },
+    ["Bristleback Snortsnout"] = {
+        { x1 = 58.0, y1 = 13.6, x2 = 76.3, y2 = 37.9, cx = 70.5, cy = 24.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\bristleback_snortsnout_1", poly = { {58.8,14.4}, {67.0,19.1}, {70.8,19.1}, {75.3,17.1}, {74.8,28.1}, {75.5,29.8}, {74.6,35.1}, {67.9,37.1}, {67.9,28.4}, {65.3,24.4}, {62.1,24.4}, {59.5,25.8}, {59.5,19.4} } },
+    },
+    ["Broken Tooth"] = {
+        { x1 = 42.7, y1 = 32.2, x2 = 47.2, y2 = 40.2, cx = 44.9, cy = 37.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\broken_tooth_1", poly = { {44.3,33.0}, {43.5,37.7}, {45.0,39.4}, {46.4,37.4} } },
+        { x1 = 59.3, y1 = 26.1, x2 = 65.9, y2 = 33.2, cx = 62.6, cy = 29.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\broken_tooth_2", poly = { {60.1,26.9}, {61.1,31.3}, {64.5,32.4}, {65.1,31.0}, {63.8,27.8} } },
+        { x1 = 51.5, y1 = 12.2, x2 = 56.7, y2 = 17.9, cx = 53.9, cy = 15.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\broken_tooth_3", poly = { {55.0,13.0}, {52.3,13.0}, {52.3,16.5}, {55.0,17.1}, {55.9,16.2} } },
+    },
+    ["Buzzard"] = {
+        { x1 = 46.4, y1 = 41.7, x2 = 65.4, y2 = 80.1, cx = 56.3, cy = 56.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\buzzard_1", poly = { {52.3,42.5}, {58.8,43.8}, {61.7,48.8}, {63.9,49.8}, {64.6,58.9}, {61.7,63.2}, {61.7,67.9}, {62.6,70.6}, {57.2,70.9}, {54.1,75.6}, {52.8,79.3}, {49.9,79.3}, {49.0,67.6}, {47.9,65.9}, {48.3,58.9}, {47.2,57.2}, {47.2,53.2}, {49.4,52.2}, {52.3,47.8} } },
+    },
+    ["Carnage"] = {
+        { x1 = 67.8, y1 = 25.0, x2 = 72.8, y2 = 30.9, cx = 70.0, cy = 28.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\carnage_1", poly = { {69.9,25.8}, {68.8,26.3}, {68.6,28.4}, {69.5,29.8}, {72.0,30.1}, {71.1,26.3} } },
+    },
+    ["Carrion Horror"] = {
+        { x1 = 45.7, y1 = 53.0, x2 = 57.4, y2 = 68.4, cx = 51.5, cy = 59.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\carrion_horror_1", poly = { {46.8,53.8}, {56.6,56.2}, {55.5,67.6}, {52.8,67.6}, {49.9,63.2}, {46.5,63.2} } },
+    },
+    ["Carrion Lurker"] = {
+        { x1 = 39.3, y1 = 20.6, x2 = 54.7, y2 = 73.7, cx = 46.7, cy = 54.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\carrion_lurker_1", poly = { {46.8,21.4}, {49.4,21.7}, {49.4,26.1}, {52.6,30.8}, {53.9,31.8}, {53.9,36.1}, {52.3,38.5}, {53.0,55.9}, {52.3,60.9}, {52.3,67.6}, {53.7,72.9}, {50.8,72.6}, {49.0,66.9}, {46.1,62.5}, {41.6,59.9}, {40.1,55.9}, {43.7,40.8}, {43.7,33.1}, {43.0,29.8}, {45.9,25.4} } },
+    },
+    ["Carrion Recluse"] = {
+        { x1 = 12.1, y1 = 28.6, x2 = 26.0, y2 = 49.6, cx = 19.1, cy = 39.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\carrion_recluse_1", poly = { {22.5,29.4}, {25.2,29.8}, {24.3,44.8}, {15.1,48.8}, {12.9,35.1}, {19.2,33.8} } },
     },
     ["Carrion Vulture"] = {
-        { x1 = 26.9, y1 = 51.6, x2 = 36.9, y2 = 71.6, cx = 31.9, cy = 63.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\carrion_vulture_1", poly = { {27.7,52.4}, {35.5,55.9}, {36.1,65.8}, {34.5,70.8}, {27.9,67.4} } },
+        { x1 = 27.3, y1 = 52.4, x2 = 38.9, y2 = 71.4, cx = 33.1, cy = 62.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\carrion_vulture_forever_1", poly = { {28.1,53.2}, {34.3,53.8}, {35.0,56.9}, {38.1,60.9}, {38.1,64.5}, {37.4,64.5}, {34.7,68.6}, {34.3,70.6}, {28.1,66.6} } },
+    },
+    ["Carrodin"] = {
+        { x1 = 43.7, y1 = 60.7, x2 = 49.4, y2 = 68.7, cx = 46.5, cy = 65.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\carrodin_1", poly = { {45.0,61.5}, {48.6,61.9}, {48.3,67.9}, {44.5,67.2} } },
+    },
+    ["Cave Stalker"] = {
+        { x1 = 43.3, y1 = 53.0, x2 = 54.9, y2 = 67.4, cx = 48.6, cy = 61.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\cave_stalker_1", poly = { {47.0,53.8}, {51.7,56.9}, {54.1,61.9}, {53.9,66.6}, {44.1,65.2}, {44.1,58.9} } },
+    },
+    ["Chakuyak"] = {
+        { x1 = 36.4, y1 = 59.7, x2 = 41.3, y2 = 69.4, cx = 38.9, cy = 62.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\chakuyak_1", poly = { {37.2,60.5}, {40.5,61.9}, {40.3,68.6}, {37.4,67.6} } },
+    },
+    ["Chatter"] = {
+        { x1 = 44.2, y1 = 34.0, x2 = 55.1, y2 = 48.3, cx = 50.1, cy = 39.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\chatter_1", poly = { {51.9,34.8}, {54.3,35.5}, {53.9,41.8}, {51.2,45.8}, {51.2,47.5}, {49.0,47.5}, {48.6,44.1}, {45.7,39.8}, {45.0,39.8}, {45.4,35.5}, {51.4,35.5} } },
     },
     ["Child of Jai'vhanel"] = {
-        { x1 = 41.5, y1 = 54.4, x2 = 47.8, y2 = 64.5, cx = 44.5, cy = 57.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\child_of_jai_vhanel_1", poly = { {44.1,55.2}, {47.0,55.5}, {45.6,63.7}, {42.3,61.5}, {42.5,55.9} } },
+        { x1 = 41.7, y1 = 54.0, x2 = 46.9, y2 = 63.7, cx = 44.3, cy = 57.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\child_of_jai_vhanel_1", poly = { {42.5,54.8}, {46.1,55.9}, {45.4,62.9}, {42.8,62.9} } },
+    },
+    ["Child of Tortolla"] = {
+        { x1 = 28.8, y1 = 38.7, x2 = 38.4, y2 = 52.3, cx = 33.8, cy = 45.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\child_of_tortolla_1", poly = { {29.6,39.5}, {36.3,42.5}, {37.6,50.2}, {34.5,51.5}, {31.8,48.2}, {31.0,46.5} } },
+    },
+    ["Clack the Reaver"] = {
+        { x1 = 42.6, y1 = 19.3, x2 = 64.3, y2 = 45.6, cx = 54.0, cy = 33.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\clack_the_reaver_1", poly = { {49.0,20.1}, {51.9,20.1}, {53.2,23.7}, {56.3,28.4}, {58.8,28.8}, {60.4,31.1}, {63.5,31.1}, {62.6,39.1}, {57.7,38.5}, {52.6,42.5}, {51.0,41.5}, {47.4,41.5}, {43.4,44.8}, {43.9,35.8}, {46.8,34.1}, {49.4,30.1} } },
     },
     ["Clattering Crawler"] = {
-        { x1 = 3.0, y1 = 8.6, x2 = 16.4, y2 = 34.9, cx = 11.5, cy = 26.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\clattering_crawler_1", poly = { {4.0,9.4}, {6.9,9.4}, {7.1,10.7}, {15.6,12.0}, {15.6,28.4}, {12.2,34.1}, {9.4,34.1}, {7.1,29.8}, {7.1,24.1}, {9.4,23.1}, {9.4,14.7}, {3.8,14.4} } },
+        { x1 = 3.0, y1 = 8.6, x2 = 16.2, y2 = 36.3, cx = 10.5, cy = 15.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\clattering_crawler_forever_1", poly = { {4.0,9.4}, {15.1,11.0}, {15.4,24.7}, {12.5,35.1}, {9.6,35.5}, {9.4,34.8}, {6.9,24.7}, {6.9,18.7}, {3.8,14.0} } },
+    },
+    ["Clattering Scorpid"] = {
+        { x1 = 53.3, y1 = 38.7, x2 = 61.6, y2 = 48.6, cx = 58.3, cy = 43.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\clattering_scorpid_1", poly = { {56.3,39.5}, {60.8,42.5}, {60.6,47.8}, {58.1,47.8}, {56.3,45.2}, {54.1,45.2} } },
+        { x1 = 49.1, y1 = 61.7, x2 = 60.3, y2 = 83.7, cx = 54.2, cy = 72.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\clattering_scorpid_2", poly = { {52.6,62.5}, {55.2,62.5}, {55.5,66.9}, {58.6,71.6}, {59.5,71.9}, {59.5,76.3}, {55.5,82.9}, {52.6,82.6}, {52.6,77.9}, {49.9,73.9}, {50.1,69.9}, {52.6,66.2} } },
+    },
+    ["Cliff Lurker"] = {
+        { x1 = 44.2, y1 = 46.0, x2 = 74.3, y2 = 82.4, cx = 51.4, cy = 72.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\cliff_lurker_1", poly = { {67.5,46.8}, {73.5,50.2}, {73.5,54.2}, {68.4,53.8}, {64.8,59.2}, {64.6,67.2}, {60.4,67.2}, {56.8,72.6}, {56.6,81.6}, {53.9,81.3}, {51.9,78.3}, {47.0,78.3}, {45.0,79.6}, {46.1,67.2}, {53.2,66.6}, {55.2,63.5}, {57.2,63.5}, {61.0,57.9}, {61.0,52.8} } },
     },
     ["Cloud Serpent"] = {
-        { x1 = 30.6, y1 = 21.3, x2 = 42.0, y2 = 42.3, cx = 38.3, cy = 33.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\cloud_serpent_1", poly = { {31.6,22.1}, {34.3,22.1}, {38.8,27.1}, {39.2,30.8}, {40.8,30.8}, {41.2,36.5}, {39.0,36.8}, {38.3,41.5}, {35.4,41.1}, {35.4,29.8}, {31.4,26.4} } },
-        { x1 = 33.7, y1 = 50.7, x2 = 54.9, y2 = 60.0, cx = 37.9, cy = 54.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\cloud_serpent_2", poly = { {35.6,51.5}, {53.9,52.5}, {54.1,56.9}, {49.7,59.2}, {49.4,56.5}, {40.3,56.5}, {40.1,58.5}, {34.5,57.2} } },
+        { x1 = 31.0, y1 = 21.6, x2 = 42.2, y2 = 42.3, cx = 38.8, cy = 34.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\cloud_serpent_forever_1", poly = { {32.3,22.4}, {35.6,23.4}, {41.4,33.4}, {41.4,37.1}, {37.6,41.5}, {35.0,40.5}, {36.1,37.8}, {36.1,32.8}, {31.8,26.8} } },
+        { x1 = 34.8, y1 = 50.7, x2 = 54.7, y2 = 60.7, cx = 45.2, cy = 56.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\cloud_serpent_forever_2", poly = { {35.6,51.5}, {39.4,53.8}, {50.1,53.8}, {51.2,52.2}, {53.9,52.8}, {53.9,56.9}, {49.9,58.9}, {47.4,58.9}, {46.8,59.9}, {35.6,57.9} } },
+    },
+    ["Coldrasp"] = {
+        { x1 = 12.8, y1 = 61.7, x2 = 21.3, y2 = 75.4, cx = 17.2, cy = 68.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\coldrasp_1", poly = { {17.8,62.5}, {20.5,63.2}, {20.5,74.6}, {17.8,74.6}, {13.6,68.9}, {13.6,65.6}, {15.8,65.6} } },
+    },
+    ["Coralshell Lurker"] = {
+        { x1 = 51.1, y1 = 66.8, x2 = 58.9, y2 = 77.4, cx = 54.7, cy = 71.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\coralshell_lurker_1", poly = { {51.9,67.6}, {57.0,68.9}, {58.1,75.6}, {55.5,76.6}, {54.3,75.3}, {51.9,71.9} } },
+        { x1 = 53.3, y1 = 32.0, x2 = 60.3, y2 = 40.3, cx = 57.2, cy = 35.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\coralshell_lurker_2", poly = { {56.6,32.8}, {59.2,32.8}, {59.5,36.8}, {54.3,39.5}, {54.1,35.5} } },
+        { x1 = 82.5, y1 = 21.6, x2 = 93.0, y2 = 32.9, cx = 87.8, cy = 28.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\coralshell_lurker_3", poly = { {85.1,22.4}, {91.1,24.1}, {92.2,32.1}, {83.3,32.1} } },
+        { x1 = 59.8, y1 = 70.8, x2 = 80.8, y2 = 92.8, cx = 70.8, cy = 77.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\coralshell_lurker_4", poly = { {65.7,71.6}, {80.0,73.9}, {79.5,78.3}, {76.4,82.3}, {70.2,82.3}, {66.8,87.3}, {66.8,90.0}, {64.6,90.0}, {63.3,92.0}, {60.6,92.0}, {62.4,82.6}, {65.7,77.9} } },
+    },
+    ["Coralshell Tortoise"] = {
+        { x1 = 38.4, y1 = 3.9, x2 = 95.0, y2 = 21.9, cx = 87.3, cy = 9.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\coralshell_tortoise_1", poly = { {43.2,4.7}, {91.8,4.7}, {94.2,17.4}, {92.2,21.1}, {88.2,21.1}, {83.5,13.0}, {66.1,9.0}, {62.4,9.0}, {55.2,13.0}, {49.9,13.0}, {48.3,15.4}, {46.8,14.4}, {43.0,14.4}, {39.6,17.4}, {39.2,12.0} } },
+    },
+    ["Corrupted Bloodtalon Scythemaw"] = {
+        { x1 = 33.9, y1 = 48.0, x2 = 39.3, y2 = 58.7, cx = 36.7, cy = 51.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\corrupted_bloodtalon_scythemaw_1", poly = { {34.7,48.8}, {38.5,50.2}, {38.5,57.9}, {35.6,57.9} } },
+        { x1 = 36.4, y1 = 12.6, x2 = 46.7, y2 = 32.6, cx = 42.9, cy = 23.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\corrupted_bloodtalon_scythemaw_2", poly = { {39.2,13.4}, {43.2,15.4}, {43.2,19.1}, {45.9,23.1}, {45.0,31.8}, {40.1,29.4}, {40.1,23.4}, {37.2,19.1} } },
+    },
+    ["Corrupted Dreadmaw Crocolisk"] = {
+        { x1 = 31.5, y1 = 11.6, x2 = 39.3, y2 = 60.0, cx = 35.1, cy = 21.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\corrupted_dreadmaw_crocolisk_1", poly = { {35.2,12.4}, {37.6,12.4}, {38.5,17.4}, {36.1,28.8}, {35.4,29.8}, {35.4,51.2}, {36.1,59.2}, {33.4,59.2}, {32.7,56.2}, {32.3,46.5}, {32.3,43.5}, {32.7,43.1}, {32.7,21.7} } },
     },
     ["Corrupted Mottled Boar"] = {
-        { x1 = 33.3, y1 = 32.9, x2 = 39.0, y2 = 47.6, cx = 36.3, cy = 37.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\corrupted_mottled_boar_1", poly = { {34.5,33.7}, {38.2,34.3}, {37.8,46.8}, {34.1,45.9} } },
-        { x1 = 34.3, y1 = 16.4, x2 = 44.7, y2 = 26.7, cx = 40.8, cy = 20.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\corrupted_mottled_boar_2", poly = { {40.9,17.2}, {43.9,17.2}, {43.9,23.1}, {35.1,25.9}, {35.1,21.2} } },
+        { x1 = 34.8, y1 = 17.3, x2 = 42.4, y2 = 26.2, cx = 39.4, cy = 20.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\corrupted_mottled_boar_forever_1", poly = { {39.0,18.1}, {41.4,18.1}, {41.6,22.1}, {35.9,25.4}, {35.6,21.4} } },
     },
     ["Corrupted Scorpid"] = {
-        { x1 = 32.5, y1 = 20.1, x2 = 39.4, y2 = 33.6, cx = 35.6, cy = 29.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\corrupted_scorpid_1", poly = { {34.7,20.9}, {38.6,21.5}, {37.2,32.8}, {33.3,31.5} } },
-        { x1 = 32.9, y1 = 44.8, x2 = 43.3, y2 = 54.5, cx = 36.6, cy = 48.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\corrupted_scorpid_2", poly = { {35.9,45.6}, {40.9,46.5}, {42.5,53.4}, {39.6,53.7}, {37.4,50.2}, {33.9,51.8}, {33.7,47.4} } },
-        { x1 = 46.6, y1 = 8.9, x2 = 53.0, y2 = 16.4, cx = 50.2, cy = 12.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\corrupted_scorpid_3", poly = { {48.9,9.7}, {52.2,10.3}, {52.2,14.7}, {47.4,15.6} } },
+        { x1 = 32.6, y1 = 22.3, x2 = 39.8, y2 = 30.2, cx = 36.2, cy = 26.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\corrupted_scorpid_forever_1", poly = { {36.1,23.1}, {39.0,23.4}, {38.8,29.1}, {33.4,29.4}, {33.4,25.4} } },
+        { x1 = 33.5, y1 = 44.0, x2 = 41.8, y2 = 51.0, cx = 37.0, cy = 47.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\corrupted_scorpid_forever_2", poly = { {36.3,44.8}, {40.5,45.8}, {41.0,49.8}, {34.3,50.2}, {34.3,46.5} } },
+        { x1 = 47.1, y1 = 8.9, x2 = 53.1, y2 = 17.9, cx = 50.2, cy = 11.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\corrupted_scorpid_forever_3", poly = { {48.8,9.7}, {52.3,10.4}, {50.3,17.1}, {47.9,16.4} } },
+    },
+    ["Corrupted Surf Crawler"] = {
+        { x1 = 55.5, y1 = 11.6, x2 = 62.0, y2 = 30.9, cx = 58.9, cy = 22.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\corrupted_surf_crawler_1", poly = { {57.2,12.4}, {60.6,13.4}, {60.6,20.1}, {61.2,21.7}, {60.1,30.1}, {56.3,29.1} } },
     },
     ["Coyote"] = {
-        { x1 = 27.9, y1 = 6.9, x2 = 65.3, y2 = 49.4, cx = 47.5, cy = 32.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\coyote_1", poly = { {28.7,37.8}, {31.7,28.6}, {38.0,16.9}, {40.5,14.5}, {45.4,12.3}, {57.2,7.7}, {61.6,9.5}, {64.5,43.7}, {52.9,48.6}, {49.8,48.6}, {32.8,45.2}, {28.7,42.2} } },
+        { x1 = 38.0, y1 = 11.2, x2 = 65.4, y2 = 49.3, cx = 51.7, cy = 28.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\coyote_forever_1", poly = { {57.2,12.0}, {60.1,13.0}, {60.6,24.4}, {63.9,29.4}, {64.6,37.8}, {59.7,37.8}, {56.8,40.1}, {53.0,45.8}, {52.8,48.5}, {49.9,48.5}, {49.9,42.5}, {46.3,37.1}, {41.0,37.1}, {40.3,29.1}, {38.8,26.8}, {39.0,23.1}, {43.2,23.1}, {46.8,17.7} } },
     },
     ["Coyote Packleader"] = {
-        { x1 = 27.5, y1 = 10.6, x2 = 66.3, y2 = 49.3, cx = 52.5, cy = 29.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\coyote_packleader_1", poly = { {44.8,11.4}, {49.9,11.4}, {50.1,18.4}, {57.7,18.4}, {63.7,20.1}, {63.7,33.8}, {64.6,34.1}, {65.5,37.5}, {63.7,45.5}, {53.7,45.5}, {52.6,48.5}, {49.0,46.2}, {48.8,38.8}, {36.3,38.8}, {35.4,39.5}, {35.4,45.5}, {32.3,45.5}, {32.1,41.8}, {28.3,41.8}, {29.0,33.1}, {30.3,32.8}, {30.3,28.1}, {32.3,28.1}, {33.2,24.1}, {37.2,23.7}, {37.2,17.4}, {39.0,13.4}, {44.3,13.4} } },
+        { x1 = 27.5, y1 = 22.3, x2 = 42.4, y2 = 45.6, cx = 32.3, cy = 38.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\coyote_packleader_forever_1", poly = { {39.0,23.1}, {41.6,23.1}, {41.4,27.4}, {39.6,27.4}, {35.4,33.8}, {35.6,44.5}, {33.0,44.8}, {31.0,42.1}, {28.3,41.8}, {29.0,37.5}, {30.3,35.5}, {30.3,31.8}, {33.2,28.1}, {35.6,28.1} } },
+        { x1 = 44.2, y1 = 10.6, x2 = 64.1, y2 = 40.6, cx = 56.0, cy = 27.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\coyote_packleader_forever_2", poly = { {45.9,11.4}, {48.6,11.4}, {48.6,14.0}, {52.3,19.7}, {59.2,20.4}, {61.2,23.4}, {63.3,23.4}, {62.8,27.8}, {59.7,32.4}, {59.7,39.5}, {52.6,39.8}, {52.6,33.4}, {50.1,29.8}, {50.1,28.1}, {46.1,22.1}, {45.0,21.7} } },
+    },
+    ["Coyote Prowler"] = {
+        { x1 = 52.6, y1 = 65.6, x2 = 57.9, y2 = 74.2, cx = 55.2, cy = 70.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\coyote_prowler_1", poly = { {54.0,66.4}, {53.4,70.8}, {55.9,73.4}, {57.1,70.8}, {55.4,66.7} } },
     },
     ["Crag Boar"] = {
-        { x1 = 29.9, y1 = 45.7, x2 = 53.6, y2 = 70.7, cx = 43.4, cy = 61.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\crag_boar_1", poly = { {46.5,46.5}, {52.8,49.2}, {52.8,61.5}, {50.3,61.5}, {49.0,66.6}, {40.3,69.9}, {39.0,66.2}, {34.5,66.2}, {34.1,61.2}, {30.7,59.2}, {31.0,54.8}, {40.3,54.8}, {42.1,52.8}, {42.5,49.2} } },
+        { x1 = 32.6, y1 = 45.7, x2 = 53.6, y2 = 70.4, cx = 46.0, cy = 58.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\crag_boar_forever_1", poly = { {46.8,46.5}, {52.8,48.5}, {51.9,51.2}, {51.9,55.9}, {52.8,57.2}, {52.8,61.2}, {45.9,66.6}, {45.0,66.6}, {43.0,69.6}, {40.3,69.2}, {37.9,65.6}, {34.3,65.6}, {33.4,57.9}, {39.0,57.5}, {41.9,53.2}, {43.4,47.5} } },
     },
     ["Crag Coyote"] = {
-        { x1 = 43.5, y1 = 7.9, x2 = 60.3, y2 = 54.3, cx = 50.8, cy = 46.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\crag_coyote_1", poly = { {49.0,8.7}, {55.7,9.7}, {57.5,22.4}, {56.3,29.1}, {55.0,30.1}, {55.0,42.8}, {59.5,45.2}, {57.7,53.2}, {50.8,53.5}, {44.8,50.2}, {44.3,31.8}, {45.9,29.1}, {49.9,28.8}, {49.9,15.4}, {47.0,14.4} } },
+        { x1 = 42.6, y1 = 6.9, x2 = 59.6, y2 = 53.6, cx = 50.3, cy = 44.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\crag_coyote_forever_1", poly = { {45.0,7.7}, {51.4,8.7}, {57.2,19.1}, {57.7,27.8}, {55.0,31.8}, {55.0,36.5}, {55.5,37.1}, {55.5,41.1}, {58.1,45.2}, {58.8,45.2}, {58.8,51.5}, {43.4,52.8}, {45.4,30.8}, {47.7,29.4}, {50.3,25.4}, {50.3,18.1}, {47.4,13.7}, {44.5,12.0} } },
     },
     ["Crag Stalker"] = {
-        { x1 = 29.5, y1 = 21.3, x2 = 53.6, y2 = 63.7, cx = 43.2, cy = 53.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\crag_stalker_1", poly = { {31.2,22.1}, {37.6,26.8}, {39.0,33.8}, {39.4,47.2}, {47.7,47.2}, {48.8,43.5}, {52.8,46.5}, {52.6,52.5}, {49.0,53.2}, {49.0,61.2}, {45.0,62.9}, {39.0,59.9}, {37.2,57.9}, {37.2,43.5}, {35.0,42.8}, {34.3,36.5}, {30.3,36.5} } },
+        { x1 = 29.5, y1 = 20.9, x2 = 53.6, y2 = 62.0, cx = 44.9, cy = 49.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\crag_stalker_forever_1", poly = { {31.8,21.7}, {39.2,27.8}, {39.2,35.5}, {43.4,41.8}, {51.9,42.5}, {52.8,51.8}, {49.4,56.9}, {49.4,60.9}, {40.3,61.2}, {37.6,57.5}, {37.6,47.5}, {35.2,43.8}, {35.2,41.8}, {31.0,35.5}, {30.3,35.5} } },
+    },
+    ["Cranky Benj"] = {
+        { x1 = 8.3, y1 = 7.9, x2 = 39.3, y2 = 59.3, cx = 33.4, cy = 27.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\cranky_benj_1", poly = { {33.4,8.7}, {36.3,9.0}, {38.5,19.4}, {35.9,29.4}, {34.3,30.4}, {31.6,34.4}, {30.7,41.1}, {22.3,47.5}, {17.6,55.5}, {9.6,58.5}, {9.1,54.2}, {9.8,53.2}, {10.9,51.8}, {15.1,50.5}, {19.2,43.5}, {25.2,39.5}, {27.8,35.5}, {29.2,28.1}, {34.3,20.4}, {34.3,15.4} } },
+    },
+    ["Crazed Sandstrider"] = {
+        { x1 = 23.7, y1 = 68.1, x2 = 35.5, y2 = 86.1, cx = 29.3, cy = 77.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\crazed_sandstrider_1", poly = { {29.4,68.9}, {33.2,68.9}, {34.7,73.2}, {34.1,74.9}, {34.1,79.6}, {34.5,80.3}, {34.1,85.3}, {31.2,84.9}, {29.4,82.3}, {26.3,82.3}, {24.5,83.3}, {24.7,73.9}, {26.7,73.6} } },
+    },
+    ["Creepthess"] = {
+        { x1 = 20.6, y1 = 45.0, x2 = 42.4, y2 = 70.7, cx = 29.5, cy = 57.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\creepthess_1", poly = { {38.1,45.8}, {41.0,46.5}, {41.6,56.9}, {37.6,62.5}, {32.7,63.2}, {29.8,67.6}, {29.6,69.9}, {24.9,67.2}, {24.9,62.2}, {22.0,57.9}, {21.4,57.9}, {21.4,51.5}, {25.2,49.2}, {27.6,49.5}, {28.3,50.5}, {32.5,50.5}, {34.3,47.8} } },
+    },
+    ["Daggerfang"] = {
+        { x1 = 56.9, y1 = 32.3, x2 = 66.1, y2 = 54.6, cx = 61.7, cy = 43.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\daggerfang_1", poly = { {58.1,33.1}, {61.0,33.4}, {61.0,37.5}, {63.5,41.1}, {65.3,46.5}, {63.7,53.8}, {61.0,53.2}, {61.0,47.5}, {59.2,44.5}, {59.2,41.5}, {57.7,39.1} } },
     },
     ["Darkfang Creeper"] = {
-        { x1 = 30.7, y1 = 43.1, x2 = 52.2, y2 = 67.0, cx = 39.0, cy = 52.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\darkfang_creeper_1", poly = { {37.3,43.9}, {45.4,43.9}, {46.1,52.6}, {51.4,57.8}, {51.2,66.2}, {40.3,66.2}, {38.3,60.0}, {36.4,62.4}, {31.5,60.0}, {32.1,49.1} } },
+        { x1 = 38.4, y1 = 43.0, x2 = 60.0, y2 = 64.0, cx = 48.7, cy = 50.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\darkfang_creeper_forever_1", poly = { {45.0,43.8}, {55.0,46.5}, {55.0,50.8}, {57.9,55.2}, {59.2,60.9}, {54.1,63.2}, {48.8,59.9}, {45.7,55.2}, {41.4,55.2}, {39.2,56.9}, {39.2,50.2}, {41.0,50.2} } },
     },
     ["Darkfang Lurker"] = {
-        { x1 = 31.3, y1 = 7.9, x2 = 65.8, y2 = 48.8, cx = 47.7, cy = 31.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\darkfang_lurker_1", poly = { {32.1,48.0}, {32.5,25.1}, {35.3,8.7}, {52.5,12.1}, {61.7,19.8}, {65.0,42.4}, {47.8,48.0} } },
+        { x1 = 37.7, y1 = 7.2, x2 = 77.9, y2 = 48.3, cx = 54.9, cy = 23.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\darkfang_lurker_forever_1", poly = { {47.0,8.0}, {49.7,8.7}, {51.9,12.0}, {54.1,12.0}, {55.0,13.4}, {59.7,13.4}, {60.8,11.7}, {63.7,12.0}, {63.7,13.4}, {67.0,18.4}, {73.3,19.4}, {73.1,29.1}, {76.6,33.8}, {77.1,41.8}, {73.9,39.5}, {68.6,39.5}, {68.6,37.8}, {65.5,33.1}, {60.4,33.1}, {57.2,37.8}, {57.5,47.2}, {54.6,47.2}, {50.8,45.8}, {46.1,45.8}, {45.2,47.2}, {38.5,47.5}, {38.5,43.8}, {40.1,41.5}, {40.1,38.8}, {42.8,34.8}, {42.8,27.8}, {44.8,18.7}, {46.5,15.7} } },
     },
     ["Darkfang Spider"] = {
-        { x1 = 35.0, y1 = 10.3, x2 = 65.3, y2 = 43.0, cx = 46.6, cy = 24.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\darkfang_spider_1", poly = { {35.8,30.2}, {38.0,11.1}, {40.9,11.1}, {45.0,12.3}, {61.2,20.9}, {64.5,42.2}, {57.0,40.3} } },
+        { x1 = 41.1, y1 = 6.9, x2 = 78.5, y2 = 42.6, cx = 58.9, cy = 20.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\darkfang_spider_forever_1", poly = { {48.6,7.7}, {51.0,7.7}, {54.1,12.4}, {62.8,12.0}, {66.4,17.4}, {73.5,18.4}, {73.1,29.8}, {75.1,32.8}, {77.7,41.8}, {74.8,41.8}, {73.3,39.5}, {68.2,39.8}, {68.2,38.8}, {64.4,33.1}, {62.8,33.1}, {54.8,27.4}, {48.1,27.4}, {43.0,28.8}, {43.7,26.4}, {43.7,18.1}, {41.9,15.4}, {42.1,11.7} } },
+    },
+    ["Darkfang Venomspitter"] = {
+        { x1 = 37.7, y1 = 23.3, x2 = 59.6, y2 = 63.3, cx = 48.1, cy = 45.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\darkfang_venomspitter_1", poly = { {52.8,24.1}, {55.5,24.4}, {54.6,29.1}, {54.6,34.8}, {57.5,40.1}, {57.2,52.8}, {58.8,60.9}, {52.6,61.2}, {47.9,62.5}, {47.2,61.5}, {40.5,61.5}, {40.5,59.2}, {38.5,56.2}, {38.5,43.5}, {44.1,33.4}, {46.8,33.4}, {48.6,31.8}, {51.7,27.1} } },
+    },
+    ["Darkmist Lurker"] = {
+        { x1 = 33.5, y1 = 16.3, x2 = 40.9, y2 = 23.9, cx = 36.8, cy = 20.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\darkmist_lurker_1", poly = { {34.7,17.1}, {39.9,19.1}, {40.1,23.1}, {34.3,22.1} } },
+    },
+    ["Darkmist Recluse"] = {
+        { x1 = 36.6, y1 = 16.3, x2 = 44.9, y2 = 27.6, cx = 40.4, cy = 21.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\darkmist_recluse_1", poly = { {38.3,17.1}, {44.1,18.1}, {42.1,26.8}, {39.2,26.1}, {37.9,23.1}, {37.4,21.4} } },
+    },
+    ["Darkmist Silkspinner"] = {
+        { x1 = 33.1, y1 = 16.3, x2 = 42.0, y2 = 24.2, cx = 36.8, cy = 20.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\darkmist_silkspinner_1", poly = { {35.2,17.1}, {41.2,19.4}, {41.2,23.1}, {35.2,23.4}, {33.9,21.4} } },
+    },
+    ["Darkmist Spider"] = {
+        { x1 = 36.6, y1 = 16.3, x2 = 44.9, y2 = 27.6, cx = 40.4, cy = 21.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\darkmist_spider_1", poly = { {38.3,17.1}, {44.1,17.4}, {42.1,26.8}, {39.0,25.8}, {37.4,21.4} } },
+    },
+    ["Darkmist Widow"] = {
+        { x1 = 33.2, y1 = 16.5, x2 = 39.4, y2 = 21.9, cx = 36.2, cy = 19.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\darkmist_widow_1", poly = { {36.0,17.3}, {34.0,18.2}, {34.0,20.0}, {37.4,21.1}, {38.6,17.9} } },
+    },
+    ["Dart"] = {
+        { x1 = 53.8, y1 = 14.2, x2 = 58.4, y2 = 20.2, cx = 56.1, cy = 17.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\dart_1", poly = { {55.5,15.0}, {54.6,17.9}, {57.1,19.4}, {57.6,15.3} } },
     },
     ["Deadmire"] = {
-        { x1 = 39.6, y1 = 45.1, x2 = 56.1, y2 = 67.8, cx = 48.2, cy = 54.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\deadmire_1", poly = { {43.9,45.9}, {51.6,49.9}, {52.0,47.4}, {54.9,47.4}, {55.3,54.9}, {48.2,67.0}, {40.4,64.5}, {40.4,60.5}, {42.4,59.8}, {41.2,47.8} } },
+        { x1 = 52.0, y1 = 51.0, x2 = 62.0, y2 = 64.0, cx = 56.6, cy = 56.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\deadmire_forever_1", poly = { {53.9,51.8}, {61.2,54.2}, {61.2,57.5}, {59.0,58.2}, {55.7,63.2}, {52.8,63.2} } },
+    },
+    ["Death Flayer"] = {
+        { x1 = 32.2, y1 = 41.0, x2 = 41.8, y2 = 60.3, cx = 37.2, cy = 49.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\death_flayer_1", poly = { {37.4,41.8}, {39.9,42.5}, {41.0,51.2}, {37.2,59.5}, {35.0,59.5}, {33.0,44.8} } },
+    },
+    ["Death Howl"] = {
+        { x1 = 43.7, y1 = 73.8, x2 = 58.9, y2 = 94.1, cx = 48.2, cy = 77.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\death_howl_1", poly = { {47.9,74.6}, {50.8,74.9}, {51.2,77.3}, {56.3,84.9}, {57.7,84.9}, {58.1,93.3}, {54.8,92.6}, {54.8,88.6}, {49.7,80.9}, {44.5,80.6}, {44.5,76.6} } },
     },
     ["Deathlash Scorpid"] = {
-        { x1 = 31.5, y1 = 41.3, x2 = 43.8, y2 = 68.4, cx = 40.1, cy = 45.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\deathlash_scorpid_1", poly = { {39.9,42.1}, {43.0,42.1}, {42.8,52.2}, {39.0,52.8}, {39.0,58.2}, {39.9,58.5}, {39.9,63.9}, {38.1,67.6}, {35.0,67.6}, {35.2,57.2}, {32.3,56.2}, {32.7,51.2}, {37.0,51.5}, {37.2,44.1} } },
-        { x1 = 52.0, y1 = 40.0, x2 = 77.0, y2 = 72.0, cx = 66.8, cy = 58.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\deathlash_scorpid_2", poly = { {69.5,40.8}, {72.6,41.1}, {75.7,50.8}, {74.2,51.5}, {74.2,61.9}, {76.2,69.2}, {68.8,65.2}, {61.5,65.2}, {52.8,71.2}, {53.0,63.2}, {58.1,60.5}, {62.4,51.8}, {69.5,51.8} } },
-        { x1 = 54.9, y1 = 19.6, x2 = 81.9, y2 = 33.9, cx = 71.6, cy = 25.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\deathlash_scorpid_3", poly = { {55.7,20.4}, {58.8,20.4}, {59.9,26.1}, {66.4,26.1}, {67.7,21.1}, {74.4,20.7}, {75.1,22.7}, {80.0,22.7}, {81.1,22.1}, {80.8,31.1}, {76.4,32.8}, {75.1,30.4}, {63.5,30.8}, {63.3,32.8}, {55.9,33.1} } },
+        { x1 = 58.0, y1 = 51.4, x2 = 74.3, y2 = 66.0, cx = 63.2, cy = 59.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\deathlash_scorpid_forever_1", poly = { {60.8,52.2}, {66.1,56.9}, {69.3,56.9}, {71.9,55.9}, {73.5,62.9}, {71.0,65.2}, {67.7,63.5}, {62.8,63.5}, {60.8,64.5}, {58.8,61.2} } },
+        { x1 = 68.7, y1 = 40.7, x2 = 75.4, y2 = 50.3, cx = 72.4, cy = 46.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\deathlash_scorpid_forever_2", poly = { {69.5,41.5}, {74.6,45.2}, {74.4,49.5}, {70.8,49.5} } },
+        { x1 = 31.3, y1 = 38.3, x2 = 44.2, y2 = 64.7, cx = 37.8, cy = 53.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\deathlash_scorpid_forever_3", poly = { {36.1,39.1}, {38.8,39.5}, {43.4,53.8}, {41.0,57.5}, {41.0,61.2}, {35.6,63.9}, {35.6,61.5}, {32.1,56.2}, {32.7,51.5}, {36.3,46.8} } },
+        { x1 = 42.4, y1 = 19.6, x2 = 81.4, y2 = 32.6, cx = 70.3, cy = 25.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\deathlash_scorpid_forever_4", poly = { {55.9,20.4}, {58.8,20.4}, {61.0,23.7}, {66.1,23.7}, {67.9,21.1}, {74.4,21.1}, {75.1,22.1}, {80.6,21.7}, {80.6,30.1}, {76.6,31.4}, {74.4,30.1}, {68.8,30.1}, {68.2,30.8}, {56.8,31.8}, {55.0,29.1}, {49.4,29.1}, {46.8,30.8}, {43.2,27.8}, {43.4,21.7}, {46.1,22.1}, {47.0,23.4}, {52.6,23.4}, {54.6,22.4} } },
+    },
+    ["Deathmaw"] = {
+        { x1 = 76.7, y1 = 45.0, x2 = 91.2, y2 = 62.7, cx = 81.7, cy = 57.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\deathmaw_1", poly = { {87.5,45.8}, {90.4,46.5}, {90.0,53.8}, {86.6,55.9}, {84.0,59.9}, {83.5,61.9}, {77.5,59.2}, {77.7,54.8}, {83.3,53.5}, {86.2,49.2} } },
+        { x1 = 68.9, y1 = 24.6, x2 = 86.5, y2 = 35.9, cx = 81.3, cy = 31.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\deathmaw_2", poly = { {80.6,25.4}, {85.3,26.1}, {85.7,32.8}, {83.5,35.1}, {73.5,35.1}, {69.7,29.8}, {69.7,25.8}, {74.6,27.4}, {79.3,27.4} } },
     },
     ["Deathstrike Tarantula"] = {
-        { x1 = 45.6, y1 = 55.4, x2 = 85.0, y2 = 97.4, cx = 72.9, cy = 79.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\deathstrike_tarantula_1", poly = { {59.2,56.2}, {62.5,56.8}, {63.5,63.0}, {67.1,61.4}, {73.2,65.4}, {72.8,72.8}, {80.0,75.3}, {77.9,82.7}, {84.2,79.3}, {83.0,94.1}, {78.1,96.6}, {74.7,92.0}, {70.2,92.0}, {63.9,73.5}, {53.7,66.7}, {51.7,62.3}, {46.4,61.7}, {46.6,57.4} } },
+        { x1 = 49.5, y1 = 51.4, x2 = 83.7, y2 = 95.1, cx = 74.8, cy = 84.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\deathstrike_tarantula_forever_1", poly = { {58.8,52.2}, {61.2,52.8}, {62.8,58.2}, {65.5,62.2}, {72.4,66.9}, {72.4,71.2}, {75.1,75.3}, {78.4,75.3}, {78.4,78.6}, {81.1,82.6}, {82.4,82.6}, {82.9,94.3}, {70.8,92.0}, {68.2,87.0}, {68.2,85.6}, {66.1,82.6}, {66.4,75.9}, {63.7,71.9}, {55.7,67.9}, {51.9,61.5}, {50.3,61.5}, {50.8,57.2}, {55.9,57.2} } },
     },
     ["Deepmoss Creeper"] = {
-        { x1 = 50.9, y1 = 69.4, x2 = 71.5, y2 = 92.3, cx = 59.3, cy = 77.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\deepmoss_creeper_1", poly = { {51.7,77.9}, {51.9,73.9}, {59.3,70.2}, {62.1,70.2}, {70.5,87.2}, {70.7,91.5}, {66.2,90.9} } },
+        { x1 = 51.1, y1 = 69.1, x2 = 71.6, y2 = 97.5, cx = 66.5, cy = 88.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\deepmoss_creeper_forever_1", poly = { {59.5,69.9}, {62.1,70.6}, {61.9,78.6}, {65.3,83.6}, {70.6,87.3}, {70.8,91.3}, {69.0,91.3}, {65.7,96.7}, {62.8,96.3}, {62.8,89.0}, {56.3,78.9}, {51.9,78.6}, {51.9,73.9}, {56.6,74.2} } },
+    },
+    ["Deepmoss Hatchling"] = {
+        { x1 = 50.2, y1 = 68.4, x2 = 57.4, y2 = 79.4, cx = 53.7, cy = 72.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\deepmoss_hatchling_1", poly = { {51.4,69.2}, {56.6,70.6}, {54.8,78.6}, {51.0,77.6} } },
+        { x1 = 57.3, y1 = 54.0, x2 = 67.2, y2 = 68.0, cx = 62.2, cy = 60.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\deepmoss_hatchling_2", poly = { {60.1,54.8}, {66.4,58.5}, {62.8,67.2}, {58.1,63.9} } },
+    },
+    ["Deepmoss Matriarch"] = {
+        { x1 = 50.6, y1 = 70.8, x2 = 57.1, y2 = 79.4, cx = 53.8, cy = 74.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\deepmoss_matriarch_1", poly = { {51.4,71.6}, {55.9,71.9}, {56.3,76.3}, {51.9,78.6} } },
+        { x1 = 56.9, y1 = 59.1, x2 = 64.1, y2 = 68.0, cx = 60.2, cy = 63.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\deepmoss_matriarch_2", poly = { {57.7,59.9}, {62.8,62.9}, {63.3,67.2}, {57.9,64.5} } },
+    },
+    ["Deepmoss Venomspitter"] = {
+        { x1 = 45.1, y1 = 37.0, x2 = 67.2, y2 = 79.1, cx = 57.2, cy = 63.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\deepmoss_venomspitter_1", poly = { {49.0,37.8}, {51.9,38.1}, {52.3,50.8}, {56.8,57.5}, {66.4,57.5}, {63.3,68.6}, {60.1,68.6}, {55.9,74.9}, {55.9,77.3}, {51.2,78.3}, {51.7,65.6}, {51.0,64.5}, {51.0,55.2}, {46.8,48.8}, {45.9,48.8} } },
     },
     ["Deepmoss Webspinner"] = {
-        { x1 = 50.7, y1 = 68.9, x2 = 56.8, y2 = 76.7, cx = 53.9, cy = 72.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\deepmoss_webspinner_1", poly = { {51.9,69.7}, {56.0,70.6}, {56.0,75.9}, {51.5,75.6} } },
-        { x1 = 65.8, y1 = 36.8, x2 = 80.5, y2 = 50.6, cx = 72.5, cy = 43.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\deepmoss_webspinner_2", poly = { {66.6,47.0}, {68.6,37.6}, {71.3,37.9}, {79.7,42.0}, {77.8,49.8} } },
+        { x1 = 51.1, y1 = 68.8, x2 = 56.7, y2 = 76.1, cx = 53.9, cy = 73.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\deepmoss_webspinner_forever_1", poly = { {51.9,69.6}, {55.7,69.9}, {55.9,74.9}, {51.9,75.3} } },
+        { x1 = 67.1, y1 = 36.0, x2 = 80.1, y2 = 50.0, cx = 75.6, cy = 44.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\deepmoss_webspinner_forever_2", poly = { {67.9,36.8}, {70.6,36.8}, {72.8,40.1}, {79.3,42.5}, {79.3,46.8}, {77.5,49.2}, {72.2,47.5}, {72.2,46.2}, {69.3,41.8}, {67.9,41.8} } },
     },
     ["Den Mother"] = {
-        { x1 = 49.1, y1 = 33.8, x2 = 54.0, y2 = 40.7, cx = 51.5, cy = 36.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\den_mother_1", poly = { {50.1,34.6}, {53.2,34.9}, {52.8,39.9}, {49.9,39.6} } },
+        { x1 = 49.6, y1 = 34.3, x2 = 53.9, y2 = 40.2, cx = 51.8, cy = 37.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\den_mother_forever_1", poly = { {51.0,35.3}, {50.4,38.5}, {52.5,39.4}, {53.1,36.2}, {52.3,35.1} } },
+    },
+    ["Deviate Coiler"] = {
+        { x1 = 42.6, y1 = 28.6, x2 = 48.7, y2 = 38.6, cx = 45.9, cy = 33.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\deviate_coiler_1", poly = { {44.5,29.4}, {47.9,32.1}, {47.0,37.8}, {43.4,37.1} } },
+    },
+    ["Deviate Creeper"] = {
+        { x1 = 43.3, y1 = 28.3, x2 = 48.2, y2 = 38.6, cx = 45.8, cy = 35.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\deviate_creeper_1", poly = { {45.0,29.1}, {47.4,29.8}, {47.4,37.8}, {44.1,36.1} } },
+    },
+    ["Deviate Slayer"] = {
+        { x1 = 44.9, y1 = 28.3, x2 = 51.1, y2 = 36.6, cx = 48.0, cy = 33.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\deviate_slayer_1", poly = { {46.5,29.1}, {50.3,29.8}, {49.7,35.8}, {45.7,35.1} } },
+    },
+    ["Deviate Stalker"] = {
+        { x1 = 43.3, y1 = 30.3, x2 = 49.6, y2 = 39.6, cx = 46.3, cy = 33.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\deviate_stalker_1", poly = { {44.1,31.1}, {48.8,31.8}, {47.2,38.8}, {44.5,38.1} } },
+    },
+    ["Deviate Stinglash"] = {
+        { x1 = 44.9, y1 = 28.6, x2 = 51.6, y2 = 36.6, cx = 48.1, cy = 32.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\deviate_stinglash_1", poly = { {47.9,29.4}, {50.8,30.8}, {49.7,35.8}, {45.7,33.8}, {45.7,30.8} } },
+    },
+    ["Dire Condor"] = {
+        { x1 = 15.0, y1 = 31.3, x2 = 21.1, y2 = 39.9, cx = 18.1, cy = 34.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\dire_condor_1", poly = { {16.3,32.1}, {20.3,32.8}, {19.4,39.1}, {15.8,37.8} } },
+        { x1 = 26.4, y1 = 64.4, x2 = 33.1, y2 = 76.1, cx = 29.8, cy = 69.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\dire_condor_2", poly = { {27.6,65.2}, {32.3,68.6}, {31.2,75.3}, {27.2,73.2} } },
+        { x1 = 33.7, y1 = 26.0, x2 = 55.6, y2 = 49.3, cx = 42.1, cy = 33.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\dire_condor_3", poly = { {41.0,26.8}, {46.8,30.1}, {47.0,32.1}, {49.7,36.1}, {52.8,37.5}, {54.8,42.5}, {53.9,48.5}, {47.9,48.5}, {45.0,43.8}, {42.8,43.5}, {40.1,39.1}, {36.5,39.1}, {35.6,37.8}, {34.5,35.5}, {36.3,29.4}, {39.2,29.4} } },
+        { x1 = 37.3, y1 = 68.8, x2 = 67.2, y2 = 83.4, cx = 47.3, cy = 75.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\dire_condor_4", poly = { {47.0,69.6}, {65.7,73.9}, {66.4,78.3}, {63.7,80.6}, {61.7,79.6}, {58.6,79.6}, {56.3,82.6}, {53.7,80.9}, {49.9,80.9}, {45.0,82.3}, {43.9,80.6}, {40.1,80.9}, {38.1,73.9} } },
     },
     ["Dire Mottled Boar"] = {
-        { x1 = 51.6, y1 = 69.7, x2 = 59.9, y2 = 85.4, cx = 56.3, cy = 75.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\dire_mottled_boar_1", poly = { {52.4,70.5}, {59.1,73.0}, {58.5,84.6}, {55.0,83.3} } },
-        { x1 = 45.5, y1 = 33.6, x2 = 62.3, y2 = 56.0, cx = 52.4, cy = 43.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\dire_mottled_boar_2", poly = { {52.8,34.4}, {56.1,36.5}, {56.3,40.5}, {61.0,40.5}, {61.5,45.5}, {61.5,46.8}, {55.0,47.8}, {54.1,55.2}, {49.9,52.8}, {49.7,47.2}, {46.3,47.5}, {46.5,40.5}, {47.0,39.5}, {47.9,37.8}, {52.1,38.1} } },
+        { x1 = 50.4, y1 = 68.8, x2 = 59.6, y2 = 82.4, cx = 54.6, cy = 73.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\dire_mottled_boar_forever_1", poly = { {51.4,69.6}, {57.2,69.9}, {58.8,81.6}, {55.9,81.6}, {55.2,80.6}, {51.2,73.2} } },
+        { x1 = 49.3, y1 = 38.3, x2 = 60.7, y2 = 50.0, cx = 55.5, cy = 42.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\dire_mottled_boar_forever_2", poly = { {54.8,39.1}, {59.9,42.5}, {59.9,46.5}, {59.0,45.8}, {54.8,45.8}, {52.6,49.2}, {50.1,48.8}, {50.8,40.5}, {53.9,40.5} } },
+    },
+    ["Dire Wolf Alpha"] = {
+        { x1 = 42.4, y1 = 34.7, x2 = 50.9, y2 = 68.4, cx = 46.1, cy = 62.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\dire_wolf_alpha_1", poly = { {45.0,35.5}, {47.9,35.8}, {47.7,53.2}, {48.3,54.2}, {48.3,60.9}, {50.1,63.5}, {49.7,67.6}, {43.2,64.5}, {43.2,56.2}, {44.5,54.2} } },
+    },
+    ["Diseased Black Bear"] = {
+        { x1 = 25.5, y1 = 50.4, x2 = 41.8, y2 = 70.4, cx = 33.3, cy = 62.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\diseased_black_bear_1", poly = { {31.8,51.2}, {34.5,51.5}, {35.0,53.8}, {37.6,57.9}, {41.0,57.5}, {39.9,65.2}, {36.3,69.6}, {27.8,66.6}, {26.3,54.8}, {29.8,54.2} } },
     },
     ["Diseased Grizzly"] = {
-        { x1 = 49.8, y1 = 40.7, x2 = 71.2, y2 = 68.0, cx = 58.0, cy = 51.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\diseased_grizzly_1", poly = { {62.1,41.5}, {70.4,42.8}, {69.0,60.5}, {65.3,59.9}, {64.8,58.2}, {61.0,58.2}, {60.6,58.9}, {60.6,63.2}, {57.5,67.2}, {51.7,65.2}, {50.6,49.2}, {51.9,45.5}, {55.9,42.5}, {56.6,44.1}, {60.4,44.1} } },
+        { x1 = 50.0, y1 = 43.0, x2 = 69.0, y2 = 67.4, cx = 58.6, cy = 54.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\diseased_grizzly_forever_1", poly = { {64.1,43.8}, {67.9,45.2}, {68.2,50.8}, {66.8,52.8}, {66.8,55.9}, {64.4,55.9}, {60.8,61.2}, {60.4,63.2}, {54.8,66.6}, {51.9,65.2}, {50.8,60.9}, {51.0,56.2}, {53.9,51.8}, {53.9,47.8}, {61.2,48.2} } },
     },
     ["Diseased Wolf"] = {
-        { x1 = 37.5, y1 = 21.8, x2 = 54.8, y2 = 73.6, cx = 46.1, cy = 47.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\diseased_wolf_1", poly = { {38.3,46.1}, {42.8,29.7}, {47.3,22.6}, {50.2,22.6}, {54.0,32.8}, {54.0,72.8}, {49.9,72.8}, {42.6,62.5}, {40.8,59.4}, {38.3,50.8} } },
+        { x1 = 39.7, y1 = 26.6, x2 = 54.7, y2 = 72.0, cx = 46.2, cy = 53.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\diseased_wolf_forever_1", poly = { {48.8,27.4}, {53.9,31.8}, {53.7,35.8}, {51.9,38.5}, {51.7,56.2}, {53.7,59.2}, {52.8,71.2}, {50.3,71.2}, {49.0,66.9}, {45.4,61.5}, {43.0,61.5}, {43.0,59.9}, {40.5,56.2}, {40.5,51.8}, {44.3,46.5}, {44.3,39.1}, {48.8,31.8} } },
+    },
+    ["Dishu"] = {
+        { x1 = 47.1, y1 = 10.9, x2 = 53.6, y2 = 28.6, cx = 50.3, cy = 24.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\dishu_1", poly = { {47.9,11.7}, {51.0,12.4}, {52.8,23.4}, {52.8,27.4}, {47.9,27.8}, {47.9,23.7}, {48.8,22.4}, {48.8,16.4} } },
     },
     ["Dread Flyer"] = {
-        { x1 = 70.2, y1 = 4.5, x2 = 82.9, y2 = 22.6, cx = 78.8, cy = 15.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\dread_flyer_1", poly = { {72.7,5.3}, {76.8,6.6}, {77.2,11.9}, {82.1,12.8}, {82.1,20.6}, {77.4,21.8}, {75.2,14.4}, {73.9,18.7}, {71.0,18.4} } },
-        { x1 = 74.6, y1 = 47.9, x2 = 81.5, y2 = 58.2, cx = 78.1, cy = 54.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\dread_flyer_2", poly = { {77.4,48.7}, {80.3,48.7}, {80.7,56.8}, {75.6,57.4}, {75.4,49.0} } },
-        { x1 = 31.0, y1 = 20.6, x2 = 71.2, y2 = 74.4, cx = 53.0, cy = 52.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\dread_flyer_3", poly = { {63.0,21.4}, {66.1,21.4}, {66.1,25.8}, {64.1,26.1}, {64.1,33.4}, {65.3,34.1}, {67.7,39.8}, {67.7,44.5}, {70.4,45.5}, {70.4,49.5}, {67.3,51.2}, {67.9,64.5}, {65.7,65.2}, {65.7,69.2}, {59.2,71.2}, {53.2,71.6}, {53.0,67.6}, {43.7,67.9}, {41.6,73.6}, {38.5,73.6}, {37.4,42.5}, {31.8,39.5}, {31.8,35.5}, {35.9,29.1}, {43.0,29.1}, {43.0,34.4}, {45.2,37.8}, {49.7,37.8}, {49.9,33.4}, {53.7,33.4}, {53.9,30.1}, {60.8,30.1} } },
+        { x1 = 38.8, y1 = 36.3, x2 = 66.3, y2 = 66.4, cx = 45.4, cy = 50.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\dread_flyer_forever_1", poly = { {41.0,37.1}, {43.2,37.1}, {43.2,38.1}, {48.1,45.5}, {52.8,45.5}, {56.8,44.5}, {58.8,41.5}, {62.1,41.8}, {63.7,45.5}, {63.3,55.9}, {65.5,59.2}, {65.3,63.2}, {58.1,61.9}, {58.1,59.5}, {54.6,54.2}, {50.1,54.2}, {46.1,60.2}, {45.0,65.6}, {42.5,65.6}, {42.5,59.5}, {39.6,55.2}, {39.6,48.5}, {40.5,47.2} } },
+        { x1 = 72.3, y1 = 5.6, x2 = 82.5, y2 = 19.9, cx = 78.9, cy = 14.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\dread_flyer_forever_2", poly = { {73.3,6.4}, {76.2,6.7}, {79.7,12.0}, {81.3,12.0}, {81.7,19.1}, {77.7,17.1}, {74.2,11.4}, {73.1,11.4} } },
     },
     ["Dread Ripper"] = {
-        { x1 = 22.8, y1 = 71.9, x2 = 35.3, y2 = 88.5, cx = 29.1, cy = 79.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\dread_ripper_1", poly = { {23.6,72.7}, {34.1,75.8}, {34.5,84.2}, {27.7,87.7}, {24.2,83.6} } },
-        { x1 = 47.8, y1 = 60.4, x2 = 71.6, y2 = 97.1, cx = 61.9, cy = 77.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\dread_ripper_2", poly = { {63.0,61.2}, {66.6,61.9}, {66.6,66.2}, {68.6,66.9}, {68.6,73.2}, {70.8,74.9}, {70.8,79.3}, {68.8,79.3}, {68.4,79.9}, {65.5,88.0}, {65.5,96.3}, {56.6,92.0}, {52.1,92.0}, {48.6,93.0}, {49.9,87.3}, {49.9,80.9}, {49.4,79.6}, {54.3,80.3}, {56.3,68.9}, {59.2,68.6}, {59.7,62.2} } },
+        { x1 = 24.6, y1 = 73.8, x2 = 32.6, y2 = 83.1, cx = 28.9, cy = 79.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\dread_ripper_forever_1", poly = { {25.4,74.6}, {31.6,77.6}, {31.8,82.3}, {26.3,80.9} } },
+        { x1 = 51.5, y1 = 60.7, x2 = 65.4, y2 = 91.4, cx = 56.6, cy = 87.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\dread_ripper_forever_2", poly = { {60.1,61.5}, {63.3,61.5}, {63.5,67.6}, {64.6,69.2}, {64.1,82.6}, {62.8,82.6}, {59.7,87.3}, {59.7,90.6}, {52.8,89.3}, {52.3,83.6}, {55.7,83.6}, {58.8,78.9}, {58.8,73.9}, {60.4,71.2} } },
+    },
+    ["Dread Swoop"] = {
+        { x1 = 52.4, y1 = 62.7, x2 = 57.8, y2 = 72.4, cx = 55.0, cy = 65.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\dread_swoop_1", poly = { {53.2,63.5}, {56.3,63.9}, {57.0,71.6}, {54.3,71.2} } },
+        { x1 = 34.4, y1 = 72.1, x2 = 45.8, y2 = 84.1, cx = 39.4, cy = 77.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\dread_swoop_2", poly = { {42.1,72.9}, {45.0,73.2}, {45.0,79.3}, {42.3,79.3}, {39.6,83.3}, {35.2,78.9}, {36.5,73.6}, {41.4,73.9} } },
+        { x1 = 36.6, y1 = 4.6, x2 = 77.9, y2 = 41.9, cx = 59.2, cy = 24.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\dread_swoop_3", poly = { {48.6,5.4}, {52.8,6.0}, {54.6,8.7}, {56.8,8.7}, {57.9,10.4}, {59.9,11.0}, {64.8,14.7}, {70.6,16.1}, {72.4,22.1}, {72.4,25.1}, {77.1,31.4}, {77.1,35.8}, {64.4,36.1}, {63.7,37.1}, {59.9,36.8}, {59.0,35.5}, {53.7,35.5}, {51.9,38.1}, {49.0,38.1}, {47.0,41.1}, {43.4,40.5}, {40.5,36.1}, {37.4,36.1}, {37.4,31.4}, {39.0,31.4}, {42.8,25.8}, {45.2,25.1}, {49.4,18.7}, {49.4,10.7}, {48.8,9.7} } },
+        { x1 = 62.7, y1 = 51.4, x2 = 74.3, y2 = 76.1, cx = 68.5, cy = 66.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\dread_swoop_4", poly = { {64.8,52.2}, {69.0,53.8}, {69.5,58.9}, {72.2,62.9}, {73.5,62.9}, {73.5,66.9}, {70.8,70.9}, {70.8,74.9}, {67.9,75.3}, {65.0,72.2}, {63.5,64.2}, {65.0,61.5} } },
     },
     ["Dreadmaw Crocolisk"] = {
-        { x1 = 31.5, y1 = 10.3, x2 = 39.6, y2 = 60.7, cx = 34.4, cy = 42.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\dreadmaw_crocolisk_1", poly = { {35.4,11.1}, {38.2,11.4}, {38.8,17.8}, {36.2,28.9}, {36.8,59.6}, {33.9,59.9}, {32.3,42.1} } },
+        { x1 = 30.8, y1 = 11.6, x2 = 39.3, y2 = 60.0, cx = 35.2, cy = 25.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\dreadmaw_crocolisk_forever_1", poly = { {35.9,12.4}, {38.1,12.4}, {38.5,18.1}, {35.0,42.1}, {34.7,54.2}, {36.3,58.5}, {33.6,59.2}, {31.6,47.2}, {33.0,25.1} } },
+    },
+    ["Dreamthorn Stalker"] = {
+        { x1 = 81.4, y1 = 32.6, x2 = 96.8, y2 = 57.7, cx = 87.4, cy = 44.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\dreamthorn_stalker_1", poly = { {93.3,33.4}, {96.0,33.4}, {96.0,37.8}, {94.7,37.8}, {92.0,41.8}, {91.1,45.2}, {88.4,49.2}, {88.4,51.8}, {82.2,56.9}, {83.3,42.8}, {86.4,38.8}, {88.4,38.8}, {89.8,36.8}, {91.1,36.8} } },
+    },
+    ["Dreamwater Vicejaw"] = {
+        { x1 = 55.1, y1 = 34.0, x2 = 74.7, y2 = 56.7, cx = 64.9, cy = 41.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\dreamwater_vicejaw_1", poly = { {57.9,34.8}, {68.6,36.8}, {69.3,40.1}, {71.9,44.1}, {73.5,45.2}, {73.9,55.5}, {71.0,55.9}, {66.6,48.8}, {63.9,48.8}, {59.0,40.1}, {55.9,40.1}, {55.9,35.8} } },
     },
     ["Drywallow Crocolisk"] = {
-        { x1 = 46.2, y1 = 17.7, x2 = 52.1, y2 = 24.8, cx = 49.1, cy = 21.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\drywallow_crocolisk_1", poly = { {47.0,18.5}, {51.3,19.7}, {51.3,24.0}, {47.0,23.4} } },
+        { x1 = 40.2, y1 = 21.3, x2 = 51.6, y2 = 30.9, cx = 48.1, cy = 25.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\drywallow_crocolisk_forever_1", poly = { {47.2,22.1}, {50.8,23.1}, {50.3,27.4}, {45.9,27.4}, {45.0,28.8}, {41.0,30.1}, {42.3,24.4}, {45.7,24.4} } },
+        { x1 = 55.5, y1 = 13.2, x2 = 73.4, y2 = 36.6, cx = 60.8, cy = 21.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\drywallow_crocolisk_forever_2", poly = { {60.1,14.0}, {63.0,14.0}, {64.6,20.1}, {64.6,23.7}, {69.5,31.1}, {72.4,31.1}, {72.6,34.8}, {68.8,35.8}, {68.2,34.8}, {63.0,34.1}, {59.9,29.4}, {58.4,29.4}, {56.3,18.1}, {57.5,18.1} } },
     },
     ["Drywallow Daggermaw"] = {
-        { x1 = 35.2, y1 = 64.1, x2 = 59.0, y2 = 84.0, cx = 47.1, cy = 72.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\drywallow_daggermaw_1", poly = { {39.7,64.9}, {58.2,68.0}, {58.0,75.2}, {51.9,75.8}, {50.5,83.2}, {41.3,81.7}, {41.3,74.8}, {36.0,74.8}, {37.0,67.7}, {39.5,67.7} } },
+        { x1 = 42.6, y1 = 64.1, x2 = 70.3, y2 = 84.1, cx = 55.8, cy = 74.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\drywallow_daggermaw_forever_1", poly = { {47.9,64.9}, {55.0,67.9}, {69.5,67.9}, {69.5,74.6}, {62.8,76.3}, {60.1,80.3}, {60.1,83.3}, {52.6,82.6}, {49.4,80.6}, {49.4,77.9}, {46.8,73.9}, {43.4,73.9}, {44.8,67.6}, {46.1,67.6} } },
     },
     ["Drywallow Snapper"] = {
-        { x1 = 37.8, y1 = 25.1, x2 = 63.7, y2 = 68.2, cx = 47.1, cy = 41.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\drywallow_snapper_1", poly = { {48.2,25.9}, {51.4,25.9}, {50.1,34.6}, {55.3,39.3}, {53.6,47.1}, {56.0,47.4}, {56.3,51.2}, {59.0,53.7}, {62.7,53.0}, {60.7,59.9}, {62.9,60.5}, {62.9,64.0}, {60.9,67.4}, {52.3,64.3}, {51.8,60.8}, {47.7,59.3}, {47.7,55.2}, {43.5,55.9}, {42.0,46.2}, {38.6,42.1}, {40.0,30.9}, {45.2,32.4} } },
+        { x1 = 37.3, y1 = 24.6, x2 = 63.6, y2 = 68.0, cx = 48.0, cy = 50.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\drywallow_snapper_forever_1", poly = { {47.9,25.4}, {51.0,25.4}, {51.0,30.8}, {53.2,34.1}, {53.2,36.5}, {55.0,39.1}, {54.8,45.5}, {58.8,51.5}, {62.1,51.2}, {62.1,59.5}, {62.8,60.5}, {62.8,63.5}, {59.2,67.2}, {56.3,66.9}, {54.3,63.9}, {52.3,63.9}, {49.4,59.2}, {46.1,59.2}, {45.0,60.9}, {39.9,59.9}, {39.9,53.2}, {38.5,51.2}, {39.6,35.1}, {38.1,30.1}, {43.0,27.4}, {46.3,27.8} } },
+    },
+    ["Drywallow Vicejaw"] = {
+        { x1 = 53.1, y1 = 16.3, x2 = 69.0, y2 = 30.9, cx = 63.6, cy = 25.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\drywallow_vicejaw_1", poly = { {53.9,17.1}, {63.9,20.1}, {68.2,23.7}, {68.2,27.1}, {66.6,29.8}, {59.2,30.1}, {59.2,26.4}, {56.6,22.4}, {53.9,21.4} } },
+        { x1 = 39.1, y1 = 9.6, x2 = 52.5, y2 = 48.3, cx = 45.8, cy = 30.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\drywallow_vicejaw_2", poly = { {45.0,10.4}, {48.1,11.0}, {47.7,12.0}, {47.7,19.4}, {50.6,24.4}, {50.6,34.1}, {51.7,35.8}, {51.0,47.5}, {48.1,47.2}, {48.1,40.5}, {44.8,35.5}, {40.1,35.8}, {39.9,30.8}, {42.8,26.4}, {42.8,18.4}, {44.1,16.4} } },
     },
     ["Durotar Tiger"] = {
-        { x1 = 56.9, y1 = 67.1, x2 = 73.2, y2 = 100.8, cx = 63.9, cy = 84.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\durotar_tiger_1", poly = { {67.5,67.9}, {71.5,68.6}, {72.4,76.3}, {71.0,76.6}, {71.3,89.0}, {67.7,89.0}, {67.5,91.0}, {65.5,91.3}, {65.5,100.0}, {61.0,100.0}, {60.6,95.7}, {57.7,94.0}, {58.8,78.3}, {65.3,78.6}, {65.5,69.9} } },
+        { x1 = 58.4, y1 = 66.8, x2 = 73.0, y2 = 92.1, cx = 65.4, cy = 83.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\durotar_tiger_forever_1", poly = { {69.3,67.6}, {72.2,67.9}, {71.0,75.9}, {71.5,87.0}, {62.8,91.3}, {59.2,91.0}, {59.2,78.3}, {63.3,78.3}, {66.1,73.9}, {66.1,69.2} } },
+    },
+    ["Duskbat"] = {
+        { x1 = 25.3, y1 = 53.0, x2 = 35.8, y2 = 75.7, cx = 30.6, cy = 64.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\duskbat_1", poly = { {29.6,53.8}, {35.0,56.9}, {34.5,60.9}, {35.0,70.6}, {27.4,74.9}, {26.1,62.5} } },
+    },
+    ["Duskstalker"] = {
+        { x1 = 48.9, y1 = 72.1, x2 = 63.4, y2 = 81.1, cx = 56.8, cy = 77.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\duskstalker_1", poly = { {59.7,72.9}, {62.4,72.9}, {62.6,76.9}, {56.6,80.3}, {56.1,79.6}, {49.7,79.6}, {49.7,75.6}, {51.9,74.6}, {58.1,74.6} } },
+    },
+    ["Echeyakee"] = {
+        { x1 = 53.8, y1 = 13.9, x2 = 58.3, y2 = 19.3, cx = 56.3, cy = 16.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\echeyakee_1", poly = { {55.7,14.7}, {54.6,16.5}, {57.1,18.5}, {57.5,16.2} } },
     },
     ["Elder Ashenvale Bear"] = {
-        { x1 = 59.3, y1 = 43.7, x2 = 76.7, y2 = 72.4, cx = 66.8, cy = 56.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_ashenvale_bear_1", poly = { {72.8,44.5}, {75.9,44.8}, {75.9,49.5}, {70.6,63.9}, {65.5,71.6}, {61.7,71.2}, {60.1,61.2}, {60.8,59.9}, {60.8,53.2}, {65.5,50.8}, {65.5,45.8}, {67.3,46.8}, {71.0,46.8} } },
+        { x1 = 59.1, y1 = 44.4, x2 = 76.3, y2 = 72.0, cx = 66.9, cy = 56.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_ashenvale_bear_forever_1", poly = { {72.2,45.2}, {75.5,45.2}, {74.6,53.5}, {68.8,66.2}, {65.0,71.2}, {62.4,71.2}, {59.9,65.6}, {60.1,61.5}, {60.8,60.5}, {61.0,53.2}, {62.6,52.5}, {65.3,48.5}, {65.3,45.8}, {67.0,46.8}, {70.8,46.8} } },
+    },
+    ["Elder Black Bear"] = {
+        { x1 = 16.1, y1 = 68.8, x2 = 23.5, y2 = 79.7, cx = 19.4, cy = 76.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_black_bear_1", poly = { {19.2,69.6}, {22.7,70.9}, {20.7,78.9}, {16.9,77.6} } },
+        { x1 = 20.6, y1 = 4.6, x2 = 42.7, y2 = 43.3, cx = 29.6, cy = 30.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_black_bear_2", poly = { {29.0,5.4}, {31.6,5.7}, {31.6,10.0}, {33.0,12.0}, {33.0,22.1}, {38.5,30.4}, {41.9,31.1}, {41.9,34.8}, {38.1,34.8}, {37.2,36.1}, {34.1,36.8}, {31.2,41.1}, {24.9,42.5}, {24.9,39.8}, {22.0,35.5}, {22.3,25.8}, {21.4,19.7}, {24.7,14.4}, {24.9,7.4} } },
+        { x1 = 25.9, y1 = 45.0, x2 = 43.3, y2 = 58.3, cx = 37.4, cy = 51.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_black_bear_3", poly = { {36.5,45.8}, {41.6,49.5}, {42.5,56.9}, {36.1,55.5}, {30.7,55.5}, {26.7,57.5}, {26.7,49.2}, {34.5,48.8} } },
+        { x1 = 32.4, y1 = 68.4, x2 = 41.8, y2 = 78.1, cx = 39.0, cy = 71.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_black_bear_4", poly = { {38.1,69.2}, {41.0,69.2}, {41.0,73.2}, {38.1,73.6}, {35.6,77.3}, {33.2,76.9}, {34.5,71.6}, {36.5,71.6} } },
     },
     ["Elder Cloud Serpent"] = {
-        { x1 = 11.7, y1 = 26.3, x2 = 20.9, y2 = 41.7, cx = 15.2, cy = 30.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_cloud_serpent_1", poly = { {14.6,27.1}, {19.5,30.6}, {20.1,40.9}, {17.2,40.9}, {15.0,38.4}, {15.0,33.7}, {12.5,33.1}, {12.5,28.4} } },
-        { x1 = 49.1, y1 = 40.1, x2 = 62.0, y2 = 55.7, cx = 57.0, cy = 48.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_cloud_serpent_2", poly = { {50.3,40.9}, {53.0,40.9}, {53.4,44.9}, {61.2,44.3}, {60.6,53.4}, {53.8,54.9}, {53.0,46.2}, {49.9,45.6} } },
+        { x1 = 10.1, y1 = 25.3, x2 = 21.1, y2 = 41.3, cx = 15.1, cy = 30.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_cloud_serpent_forever_1", poly = { {10.9,26.1}, {17.1,27.8}, {20.3,36.1}, {19.6,40.5}, {14.9,37.8}, {14.9,35.1}, {12.0,30.8}, {10.9,30.1} } },
+        { x1 = 49.1, y1 = 39.7, x2 = 61.8, y2 = 55.6, cx = 56.8, cy = 48.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_cloud_serpent_forever_2", poly = { {50.8,40.5}, {52.8,40.5}, {55.5,44.8}, {61.0,44.5}, {60.1,53.5}, {53.9,54.8}, {53.0,49.5}, {49.9,45.2} } },
     },
     ["Elder Crag Boar"] = {
-        { x1 = 22.6, y1 = 27.0, x2 = 47.8, y2 = 58.0, cx = 32.8, cy = 43.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_crag_boar_1", poly = { {38.5,27.8}, {44.8,27.8}, {45.0,37.8}, {47.0,39.1}, {47.0,43.5}, {42.1,43.8}, {41.9,49.2}, {39.4,49.2}, {38.1,54.8}, {35.2,54.5}, {35.0,52.2}, {31.8,52.2}, {27.6,57.2}, {24.5,57.2}, {24.5,49.2}, {23.4,47.8}, {24.9,36.8}, {31.4,34.8}, {32.1,31.4} } },
-        { x1 = 52.0, y1 = 43.3, x2 = 73.4, y2 = 57.3, cx = 68.1, cy = 52.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_crag_boar_2", poly = { {53.2,44.1}, {55.9,44.1}, {56.6,47.8}, {60.6,47.8}, {61.5,51.2}, {65.0,51.2}, {67.5,49.5}, {72.4,49.5}, {72.6,53.8}, {65.0,56.5}, {64.8,55.9}, {59.9,56.2}, {58.8,52.5}, {55.9,52.5}, {55.5,49.2}, {52.8,49.2} } },
+        { x1 = 22.6, y1 = 26.6, x2 = 47.3, y2 = 58.0, cx = 33.2, cy = 42.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_crag_boar_forever_1", poly = { {40.3,27.4}, {43.0,27.4}, {43.0,34.8}, {45.9,39.1}, {46.5,43.1}, {43.9,43.1}, {40.1,48.8}, {38.1,53.8}, {35.6,53.2}, {35.0,52.2}, {30.3,52.2}, {24.7,57.2}, {24.5,49.2}, {23.6,47.8}, {23.4,41.5}, {25.6,36.1}, {32.3,31.4}, {37.4,31.8} } },
+        { x1 = 51.5, y1 = 42.7, x2 = 78.3, y2 = 64.3, cx = 68.0, cy = 55.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_crag_boar_forever_2", poly = { {52.8,43.5}, {55.5,43.5}, {58.6,48.5}, {61.0,48.5}, {62.4,50.5}, {66.8,50.5}, {67.7,49.2}, {70.4,49.2}, {72.6,45.8}, {74.8,45.5}, {77.3,45.5}, {77.5,49.5}, {74.4,54.5}, {73.5,57.5}, {73.3,63.5}, {70.6,62.9}, {69.0,60.5}, {61.7,60.9}, {59.9,58.2}, {55.9,58.2}, {54.8,59.9}, {52.6,59.5}, {52.3,47.8} } },
     },
     ["Elder Crag Coyote"] = {
-        { x1 = 4.1, y1 = 41.3, x2 = 44.9, y2 = 84.1, cx = 25.5, cy = 65.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_crag_coyote_1", poly = { {23.8,42.1}, {29.6,44.1}, {30.5,51.8}, {38.8,54.2}, {39.6,64.5}, {42.8,67.6}, {44.1,74.9}, {34.1,76.3}, {33.0,79.6}, {24.1,79.6}, {21.4,83.3}, {12.5,82.9}, {12.2,76.3}, {7.8,76.3}, {7.8,66.6}, {4.9,63.5}, {4.9,58.5}, {14.5,58.5}, {16.0,50.2}, {18.0,47.2}, {23.4,47.2} } },
+        { x1 = 4.3, y1 = 42.7, x2 = 43.3, y2 = 83.1, cx = 24.7, cy = 63.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_crag_coyote_forever_1", poly = { {24.7,43.5}, {29.4,45.2}, {30.5,48.2}, {33.6,52.8}, {38.8,54.2}, {39.9,60.9}, {39.9,65.9}, {42.5,69.9}, {41.9,77.3}, {39.4,75.6}, {35.4,75.6}, {32.7,77.6}, {25.8,76.9}, {23.2,80.9}, {19.4,80.6}, {18.3,82.3}, {15.8,81.6}, {14.3,79.3}, {10.7,79.3}, {10.0,70.9}, {5.1,63.5}, {5.3,59.2}, {12.5,58.5}, {15.4,54.2}, {15.4,51.2}, {16.7,51.2}, {19.8,45.8}, {23.2,45.8} } },
+    },
+    ["Elder Daggermaw"] = {
+        { x1 = 56.9, y1 = 57.1, x2 = 63.2, y2 = 66.0, cx = 60.2, cy = 60.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_daggermaw_1", poly = { {57.7,57.9}, {62.4,58.9}, {61.5,65.2}, {58.8,65.2} } },
+    },
+    ["Elder Gray Bear"] = {
+        { x1 = 66.9, y1 = 17.3, x2 = 77.2, y2 = 32.2, cx = 72.1, cy = 23.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_gray_bear_1", poly = { {70.8,18.1}, {76.4,19.7}, {76.4,27.1}, {68.2,31.4}, {67.7,21.1} } },
+        { x1 = 23.7, y1 = 21.3, x2 = 48.0, y2 = 62.0, cx = 35.3, cy = 47.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_gray_bear_2", poly = { {29.4,22.1}, {32.3,22.4}, {35.0,26.4}, {40.1,26.1}, {40.5,42.1}, {45.0,48.8}, {46.1,48.8}, {47.2,61.2}, {44.5,61.2}, {41.0,55.2}, {36.1,55.2}, {35.0,56.9}, {31.2,57.9}, {24.5,54.2}, {27.4,47.8}, {27.4,40.1}, {25.2,36.8}, {25.2,29.8} } },
+        { x1 = 60.2, y1 = 31.3, x2 = 91.4, y2 = 63.3, cx = 81.0, cy = 51.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_gray_bear_3", poly = { {79.3,32.1}, {84.9,32.8}, {88.2,37.8}, {90.6,37.8}, {90.4,41.8}, {87.8,45.8}, {84.4,59.9}, {79.3,59.2}, {77.3,56.2}, {72.8,56.2}, {69.5,61.2}, {69.5,62.5}, {65.5,62.5}, {65.0,56.5}, {61.7,51.5}, {61.0,51.5}, {63.5,44.8}, {69.3,46.8}, {71.0,49.5}, {76.2,49.5}, {79.5,44.5} } },
+    },
+    ["Elder Mesa Buzzard"] = {
+        { x1 = 13.0, y1 = 61.7, x2 = 31.1, y2 = 78.4, cx = 20.0, cy = 72.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_mesa_buzzard_1", poly = { {13.8,62.5}, {16.5,62.5}, {16.5,64.9}, {19.2,68.9}, {22.3,68.9}, {26.3,65.9}, {30.3,65.9}, {30.3,69.9}, {19.2,77.6}, {16.7,73.9}, {13.8,73.2} } },
+        { x1 = 44.2, y1 = 73.8, x2 = 51.6, y2 = 85.7, cx = 47.9, cy = 78.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_mesa_buzzard_2", poly = { {45.7,74.6}, {50.8,77.3}, {48.6,84.9}, {45.0,84.6} } },
     },
     ["Elder Mistvale Gorilla"] = {
-        { x1 = 28.2, y1 = 56.3, x2 = 36.7, y2 = 72.6, cx = 32.5, cy = 64.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_mistvale_gorilla_1", poly = { {30.6,57.1}, {35.7,60.5}, {35.9,67.1}, {33.3,71.8}, {29.2,71.5}, {29.0,58.3} } },
+        { x1 = 28.2, y1 = 56.1, x2 = 36.4, y2 = 72.0, cx = 32.3, cy = 62.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_mistvale_gorilla_forever_1", poly = { {30.7,56.9}, {35.6,60.5}, {35.6,67.6}, {33.0,71.2}, {29.2,70.9}, {29.0,57.9} } },
     },
     ["Elder Moss Creeper"] = {
-        { x1 = 54.4, y1 = 49.2, x2 = 71.9, y2 = 77.2, cx = 63.9, cy = 67.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_moss_creeper_1", poly = { {55.2,50.0}, {58.2,50.0}, {62.3,52.5}, {70.1,64.0}, {71.1,72.0}, {67.6,76.4}, {62.5,75.5}, {58.0,72.0}, {56.0,62.1} } },
+        { x1 = 52.2, y1 = 48.4, x2 = 78.3, y2 = 78.1, cx = 65.2, cy = 66.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_moss_creeper_forever_1", poly = { {55.5,49.2}, {63.9,50.8}, {63.9,54.5}, {66.8,58.9}, {71.0,58.9}, {73.7,63.2}, {74.6,63.2}, {77.5,65.9}, {77.5,69.6}, {72.8,69.6}, {70.2,73.6}, {70.2,77.3}, {62.4,77.3}, {62.4,75.9}, {59.7,71.9}, {58.4,71.6}, {55.9,67.6}, {55.7,60.2}, {53.0,56.2} } },
     },
     ["Elder Mottled Boar"] = {
-        { x1 = 32.6, y1 = 5.6, x2 = 58.9, y2 = 47.3, cx = 50.7, cy = 15.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_mottled_boar_1", poly = { {51.9,6.4}, {57.2,6.4}, {58.1,9.4}, {57.7,31.4}, {52.8,30.1}, {53.2,28.4}, {53.0,22.7}, {47.2,22.7}, {46.5,29.1}, {41.4,29.4}, {41.0,45.5}, {40.3,44.8}, {36.5,44.8}, {36.1,46.5}, {33.4,46.5}, {33.6,25.4}, {34.3,21.1}, {36.3,19.7}, {36.1,12.0}, {41.2,12.7}, {41.6,9.7}, {45.4,10.0}, {45.9,8.7} } },
+        { x1 = 32.6, y1 = 52.0, x2 = 39.3, y2 = 59.3, cx = 36.2, cy = 55.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_mottled_boar_forever_1", poly = { {35.9,52.8}, {38.5,52.8}, {38.5,56.9}, {33.6,58.5}, {33.4,54.2} } },
+        { x1 = 35.3, y1 = 5.6, x2 = 59.6, y2 = 35.6, cx = 44.0, cy = 17.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_mottled_boar_forever_2", poly = { {51.4,6.4}, {56.3,6.7}, {56.3,9.7}, {57.9,12.0}, {58.8,19.1}, {51.7,19.7}, {50.1,22.1}, {48.8,22.4}, {45.0,28.8}, {43.0,28.8}, {39.9,33.4}, {39.9,34.8}, {37.2,34.1}, {36.1,25.8}, {37.4,23.1}, {37.0,12.4}, {40.1,12.4}, {41.9,9.7}, {45.7,9.7} } },
+        { x1 = 52.2, y1 = 23.3, x2 = 60.9, y2 = 31.9, cx = 56.0, cy = 26.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_mottled_boar_forever_3", poly = { {57.9,24.1}, {60.1,24.4}, {60.1,28.8}, {57.2,28.8}, {55.7,31.1}, {53.0,30.8}, {53.9,24.4} } },
     },
     ["Elder Mountain Boar"] = {
-        { x1 = 57.8, y1 = 31.0, x2 = 81.6, y2 = 54.0, cx = 64.7, cy = 38.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_mountain_boar_1", poly = { {58.8,31.8}, {72.8,36.1}, {73.1,39.5}, {74.8,39.5}, {75.5,38.1}, {78.4,38.1}, {80.8,49.2}, {73.9,53.2}, {73.1,43.8}, {61.0,43.5}, {58.6,39.1} } },
+        { x1 = 58.0, y1 = 30.6, x2 = 80.3, y2 = 50.6, cx = 64.0, cy = 37.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_mountain_boar_forever_1", poly = { {61.7,31.4}, {64.6,31.4}, {65.9,33.4}, {67.9,33.4}, {72.2,36.8}, {73.9,39.5}, {78.4,41.1}, {79.5,48.8}, {73.3,49.8}, {73.3,46.5}, {69.9,41.5}, {65.5,41.5}, {61.0,42.8}, {58.8,35.1} } },
+    },
+    ["Elder Nightsaber"] = {
+        { x1 = 31.9, y1 = 24.6, x2 = 48.7, y2 = 48.3, cx = 42.2, cy = 42.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_nightsaber_1", poly = { {32.7,25.4}, {36.5,25.8}, {40.1,31.8}, {41.0,31.8}, {42.1,33.4}, {46.5,33.4}, {46.5,38.5}, {47.2,39.5}, {47.9,47.5}, {37.2,46.8}, {37.4,37.1}, {33.9,31.8}, {32.7,31.8} } },
     },
     ["Elder Plainstrider"] = {
-        { x1 = 30.2, y1 = 7.9, x2 = 71.0, y2 = 75.4, cx = 44.7, cy = 31.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_plainstrider_1", poly = { {36.1,8.7}, {39.2,9.4}, {39.6,13.0}, {51.4,13.0}, {51.7,9.7}, {54.8,9.7}, {54.8,16.1}, {57.0,16.4}, {57.2,21.4}, {61.7,21.7}, {61.7,26.1}, {59.7,26.1}, {59.5,31.8}, {57.7,32.1}, {57.7,50.2}, {59.2,56.9}, {70.2,57.9}, {69.5,64.9}, {62.8,67.2}, {62.1,72.6}, {56.8,74.6}, {55.9,64.9}, {53.0,64.5}, {52.8,52.8}, {39.2,52.8}, {39.0,47.2}, {33.9,46.2}, {33.9,39.5}, {31.2,32.1}, {31.0,23.1}, {36.1,22.7} } },
+        { x1 = 29.9, y1 = 7.9, x2 = 40.7, y2 = 28.9, cx = 35.1, cy = 16.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_plainstrider_forever_1", poly = { {34.1,8.7}, {36.5,9.0}, {37.2,11.0}, {38.5,15.7}, {38.5,18.4}, {39.9,20.4}, {39.9,28.1}, {37.0,27.8}, {37.0,25.1}, {33.6,20.1}, {32.3,20.1}, {32.1,19.4}, {30.7,12.0} } },
+        { x1 = 34.4, y1 = 42.7, x2 = 71.0, y2 = 77.4, cx = 58.0, cy = 64.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_plainstrider_forever_2", poly = { {48.8,43.5}, {51.4,43.5}, {51.4,45.5}, {54.1,49.5}, {54.1,50.8}, {60.8,59.9}, {65.9,59.9}, {67.5,57.5}, {70.2,57.9}, {69.7,61.9}, {68.4,61.9}, {65.7,65.9}, {61.5,67.9}, {57.7,73.6}, {56.6,76.6}, {54.1,76.6}, {52.3,60.5}, {48.8,55.2}, {43.4,55.2}, {41.9,57.5}, {35.9,56.9}, {35.9,52.5}, {35.2,51.5}, {35.6,47.5}, {38.5,48.5}, {45.4,48.5} } },
+        { x1 = 43.7, y1 = 24.6, x2 = 59.6, y2 = 38.9, cx = 54.5, cy = 33.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_plainstrider_forever_3", poly = { {45.0,25.4}, {50.8,28.8}, {54.1,28.8}, {58.8,31.1}, {58.8,35.1}, {57.7,35.1}, {55.7,38.1}, {53.0,37.8}, {49.7,32.8}, {46.5,32.8}, {44.5,29.8} } },
+    },
+    ["Elder Razormaw"] = {
+        { x1 = 66.0, y1 = 23.3, x2 = 73.0, y2 = 37.9, cx = 69.5, cy = 28.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_razormaw_1", poly = { {66.8,24.1}, {72.2,26.8}, {70.4,37.1}, {67.5,36.8} } },
+    },
+    ["Elder Saltwater Crocolisk"] = {
+        { x1 = 18.6, y1 = 11.2, x2 = 35.3, y2 = 34.2, cx = 22.8, cy = 17.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_saltwater_crocolisk_1", poly = { {19.4,12.0}, {30.3,18.4}, {34.5,33.4}, {30.1,32.8}, {28.1,25.1}, {25.2,20.7}, {19.8,21.1} } },
     },
     ["Elder Shadowmaw Panther"] = {
-        { x1 = 27.1, y1 = 51.0, x2 = 38.6, y2 = 61.6, cx = 30.4, cy = 58.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_shadowmaw_panther_1", poly = { {34.5,51.8}, {37.8,52.4}, {36.8,60.2}, {27.9,60.8}, {28.1,55.2}, {33.3,56.5} } },
+        { x1 = 27.0, y1 = 50.7, x2 = 38.4, y2 = 60.7, cx = 33.9, cy = 57.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_shadowmaw_panther_forever_1", poly = { {34.5,51.5}, {37.6,52.2}, {36.3,59.9}, {27.8,59.9}, {27.8,53.8}, {32.5,54.5} } },
     },
     ["Elder Shardtooth"] = {
-        { x1 = 64.9, y1 = 7.9, x2 = 80.1, y2 = 29.6, cx = 72.5, cy = 20.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_shardtooth_1", poly = { {72.6,8.7}, {77.3,11.0}, {77.5,18.4}, {79.3,20.4}, {78.2,28.8}, {68.6,27.8}, {68.4,24.7}, {65.7,23.4}, {65.7,17.1}, {69.3,15.7}, {69.5,9.7} } },
+        { x1 = 64.2, y1 = 7.9, x2 = 79.6, y2 = 29.6, cx = 71.9, cy = 21.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_shardtooth_forever_1", poly = { {71.0,8.7}, {76.8,11.0}, {77.1,17.1}, {78.8,19.7}, {77.7,28.8}, {68.6,27.8}, {65.5,23.4}, {65.0,17.7}, {66.1,17.4}, {69.0,13.0}, {69.0,9.7} } },
+        { x1 = 69.1, y1 = 52.4, x2 = 79.2, y2 = 66.4, cx = 73.9, cy = 59.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_shardtooth_forever_2", poly = { {72.6,53.2}, {78.4,54.2}, {76.8,65.6}, {73.5,65.2}, {70.8,61.2}, {69.9,61.2}, {70.4,57.9}, {72.6,54.5} } },
+    },
+    ["Elder Snow Leopard"] = {
+        { x1 = 69.6, y1 = 48.7, x2 = 83.9, y2 = 65.7, cx = 75.8, cy = 58.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_snow_leopard_1", poly = { {73.3,49.5}, {75.3,49.5}, {78.0,53.5}, {82.9,53.2}, {83.1,59.5}, {80.8,59.5}, {77.5,64.9}, {70.6,63.9}, {70.4,51.2} } },
+    },
+    ["Elder Stranglethorn Tiger"] = {
+        { x1 = 27.5, y1 = 9.6, x2 = 37.3, y2 = 22.2, cx = 32.8, cy = 17.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elder_stranglethorn_tiger_1", poly = { {30.3,10.4}, {36.5,15.4}, {36.1,21.1}, {28.3,21.4} } },
     },
     ["Elmpaw"] = {
-        { x1 = 69.2, y1 = 32.6, x2 = 81.5, y2 = 46.4, cx = 75.9, cy = 38.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elmpaw_1", poly = { {72.7,33.4}, {80.7,35.6}, {80.1,41.8}, {70.0,45.6} } },
-        { x1 = 80.5, y1 = 74.1, x2 = 91.1, y2 = 91.9, cx = 85.6, cy = 82.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elmpaw_2", poly = { {86.0,74.9}, {88.9,74.9}, {90.3,78.9}, {89.1,88.0}, {86.2,91.1}, {81.3,91.1}, {81.3,81.4} } },
+        { x1 = 70.2, y1 = 32.6, x2 = 80.1, y2 = 44.3, cx = 75.6, cy = 38.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elmpaw_1", poly = { {73.3,33.4}, {79.1,36.1}, {79.3,40.1}, {71.0,43.5} } },
+        { x1 = 81.2, y1 = 76.8, x2 = 91.0, y2 = 89.4, cx = 86.7, cy = 82.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\elmpaw_2", poly = { {86.9,77.6}, {90.2,78.3}, {89.3,85.6}, {87.1,85.6}, {85.1,88.6}, {82.0,88.6}, {82.0,80.9}, {84.6,80.9} } },
+    },
+    ["Ember Worg"] = {
+        { x1 = 78.0, y1 = 25.0, x2 = 95.7, y2 = 66.4, cx = 85.6, cy = 57.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ember_worg_1", poly = { {89.1,25.8}, {91.8,25.8}, {92.2,31.1}, {94.9,35.1}, {94.2,37.1}, {94.2,43.5}, {94.9,45.2}, {92.7,48.5}, {92.9,55.5}, {88.9,60.9}, {88.9,63.5}, {82.0,65.6}, {80.8,56.9}, {83.1,53.2}, {85.1,53.2}, {88.2,48.5}, {88.2,37.8}, {85.1,33.1}, {78.8,32.1}, {79.1,28.1}, {83.3,28.4} } },
     },
     ["Encrusted Surf Crawler"] = {
-        { x1 = 52.2, y1 = 3.9, x2 = 62.4, y2 = 19.5, cx = 56.9, cy = 10.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\encrusted_surf_crawler_1", poly = { {55.9,4.7}, {59.8,4.7}, {61.6,18.7}, {56.3,17.8}, {56.1,14.4}, {53.0,12.8}, {53.0,8.4} } },
+        { x1 = 53.1, y1 = 3.9, x2 = 60.9, y2 = 18.2, cx = 56.8, cy = 9.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\encrusted_surf_crawler_forever_1", poly = { {54.8,4.7}, {59.5,4.7}, {60.1,17.4}, {57.7,17.4}, {53.9,10.4} } },
+    },
+    ["Encrusted Tide Crawler"] = {
+        { x1 = 28.8, y1 = 78.1, x2 = 35.1, y2 = 87.1, cx = 31.8, cy = 81.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\encrusted_tide_crawler_1", poly = { {31.6,78.9}, {34.3,79.3}, {33.2,86.3}, {29.6,85.3}, {29.6,79.6} } },
+        { x1 = 47.8, y1 = 14.3, x2 = 56.7, y2 = 25.2, cx = 52.1, cy = 20.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\encrusted_tide_crawler_2", poly = { {51.4,15.1}, {55.9,15.7}, {53.9,24.4}, {48.6,23.1} } },
+    },
+    ["Enormous Crustacean"] = {
+        { x1 = 70.7, y1 = 74.1, x2 = 78.1, y2 = 85.7, cx = 74.4, cy = 78.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\enormous_crustacean_1", poly = { {74.4,74.9}, {77.3,75.3}, {77.3,80.6}, {74.8,84.9}, {71.7,84.6}, {71.5,77.3} } },
+        { x1 = 53.1, y1 = 70.1, x2 = 67.2, y2 = 92.1, cx = 60.5, cy = 78.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\enormous_crustacean_2", poly = { {54.8,70.9}, {59.5,71.9}, {60.8,73.9}, {65.0,75.3}, {65.0,82.3}, {66.4,84.3}, {66.4,87.6}, {59.9,91.3}, {59.2,83.3}, {56.1,78.6}, {53.9,78.6} } },
+    },
+    ["Enraged Reef Crawler"] = {
+        { x1 = 22.6, y1 = 18.3, x2 = 38.4, y2 = 40.9, cx = 31.9, cy = 25.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\enraged_reef_crawler_1", poly = { {33.2,19.1}, {37.6,21.7}, {35.4,29.1}, {35.9,36.1}, {23.4,40.1}, {24.3,35.1}, {24.9,35.1}, {27.8,30.8}, {27.8,25.1}, {29.2,21.7} } },
+    },
+    ["Enraged Silverback Gorilla"] = {
+        { x1 = 31.5, y1 = 57.7, x2 = 36.9, y2 = 66.0, cx = 34.2, cy = 62.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\enraged_silverback_gorilla_1", poly = { {33.4,58.5}, {36.1,58.5}, {35.6,65.2}, {32.3,64.5} } },
+    },
+    ["Enraged Stormcrow"] = {
+        { x1 = 32.6, y1 = 18.6, x2 = 39.8, y2 = 31.6, cx = 35.6, cy = 23.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\enraged_stormcrow_1", poly = { {33.4,19.4}, {36.1,19.4}, {36.1,20.7}, {39.0,25.1}, {38.8,30.8}, {35.9,30.1}, {35.9,27.1}, {33.6,23.7} } },
+        { x1 = 45.1, y1 = 47.7, x2 = 73.4, y2 = 65.7, cx = 55.2, cy = 56.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\enraged_stormcrow_2", poly = { {52.8,48.5}, {57.0,48.5}, {59.7,52.5}, {64.1,52.5}, {64.6,51.8}, {67.5,52.8}, {72.4,52.8}, {72.6,56.9}, {70.2,57.2}, {69.5,56.2}, {64.6,56.2}, {61.7,60.5}, {52.3,64.9}, {51.7,62.5}, {48.1,57.2}, {45.9,57.2}, {45.9,52.8}, {49.9,52.8} } },
+    },
+    ["Famished Blackworg"] = {
+        { x1 = 54.7, y1 = 80.5, x2 = 62.5, y2 = 88.4, cx = 58.6, cy = 84.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\famished_blackworg_1", poly = { {55.5,81.3}, {61.7,81.6}, {61.2,87.6}, {55.9,87.3} } },
+        { x1 = 42.4, y1 = 55.4, x2 = 61.4, y2 = 76.4, cx = 49.3, cy = 63.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\famished_blackworg_2", poly = { {51.0,56.2}, {55.2,57.2}, {55.5,63.9}, {59.0,69.2}, {60.1,69.9}, {60.6,73.9}, {56.6,74.9}, {55.5,73.2}, {51.0,73.2}, {49.4,75.6}, {46.8,75.3}, {46.8,69.9}, {43.4,64.9}, {43.2,60.5}, {45.4,57.2} } },
+        { x1 = 46.4, y1 = 20.6, x2 = 62.5, y2 = 40.6, cx = 54.8, cy = 34.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\famished_blackworg_3", poly = { {57.7,21.4}, {60.1,21.7}, {59.9,33.8}, {61.2,35.8}, {61.7,39.8}, {55.2,39.8}, {47.2,37.5}, {48.8,31.1}, {50.8,31.1}, {54.6,24.7} } },
     },
     ["Felpaw Ravager"] = {
-        { x1 = 49.0, y1 = 4.4, x2 = 67.0, y2 = 30.4, cx = 55.1, cy = 13.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\felpaw_ravager_1", poly = { {54.5,5.2}, {57.6,5.2}, {58.4,12.0}, {65.2,10.2}, {64.1,16.0}, {66.2,17.0}, {66.2,21.3}, {60.9,22.2}, {59.4,18.5}, {58.0,28.4}, {51.7,29.6}, {50.9,25.0}, {54.5,17.6}, {49.8,16.7}, {49.8,12.0}, {53.7,10.2} } },
+        { x1 = 49.1, y1 = 3.9, x2 = 67.2, y2 = 29.9, cx = 58.2, cy = 15.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\felpaw_ravager_forever_1", poly = { {54.3,4.7}, {57.7,4.7}, {59.7,7.7}, {63.0,7.7}, {64.1,6.7}, {65.5,8.4}, {66.4,9.7}, {65.7,12.4}, {65.7,18.1}, {66.4,20.1}, {60.8,22.4}, {58.1,26.4}, {57.9,27.8}, {51.9,29.1}, {51.0,24.4}, {51.4,23.4}, {51.4,18.4}, {50.1,16.4}, {49.9,11.7}, {51.4,11.0}, {54.1,7.0} } },
+    },
+    ["Felpaw Scavenger"] = {
+        { x1 = 46.6, y1 = 26.3, x2 = 54.5, y2 = 38.3, cx = 51.3, cy = 30.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\felpaw_scavenger_1", poly = { {50.1,27.1}, {53.0,27.1}, {53.7,31.8}, {52.8,32.1}, {50.1,36.1}, {49.9,37.5}, {47.4,37.5} } },
+        { x1 = 35.1, y1 = 10.9, x2 = 52.2, y2 = 74.0, cx = 44.8, cy = 17.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\felpaw_scavenger_2", poly = { {48.8,11.7}, {51.4,11.7}, {51.4,15.7}, {49.9,16.7}, {45.9,22.7}, {45.9,25.1}, {42.5,30.1}, {42.5,34.8}, {39.6,39.5}, {40.1,50.5}, {43.4,55.9}, {43.4,61.2}, {46.5,65.9}, {46.5,73.2}, {42.8,72.6}, {41.9,64.2}, {38.1,58.5}, {36.5,58.5}, {35.9,37.1}, {38.3,30.4}, {39.6,28.4}, {40.5,16.1} } },
     },
     ["Felpaw Wolf"] = {
-        { x1 = 37.1, y1 = 67.1, x2 = 58.5, y2 = 95.8, cx = 44.8, cy = 78.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\felpaw_wolf_1", poly = { {37.9,67.9}, {42.8,67.9}, {43.0,72.6}, {49.0,72.6}, {50.6,79.3}, {54.8,81.6}, {57.7,94.0}, {52.8,95.0}, {50.3,90.6}, {46.8,90.0}, {45.9,84.3}, {39.2,84.3}, {39.2,72.9}, {37.9,72.6} } },
+        { x1 = 37.3, y1 = 67.1, x2 = 57.4, y2 = 96.1, cx = 51.5, cy = 87.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\felpaw_wolf_forever_1", poly = { {38.5,67.9}, {41.0,68.6}, {44.3,73.6}, {49.0,73.6}, {49.2,75.9}, {53.2,81.9}, {56.6,84.9}, {55.7,95.3}, {47.9,92.3}, {47.0,88.6}, {43.4,83.3}, {39.2,83.3}, {38.8,73.6}, {38.1,72.6} } },
     },
     ["Feral Crag Coyote"] = {
-        { x1 = 40.8, y1 = 42.7, x2 = 66.3, y2 = 81.4, cx = 55.9, cy = 59.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\feral_crag_coyote_1", poly = { {59.7,43.5}, {63.7,44.1}, {63.7,47.5}, {65.5,48.2}, {65.5,54.5}, {62.6,56.5}, {62.4,75.3}, {53.5,77.9}, {52.6,80.6}, {43.7,77.6}, {41.6,74.6}, {41.6,68.9}, {45.0,68.6}, {46.5,69.2}, {46.5,70.9}, {47.9,72.9}, {51.4,72.9}, {51.9,71.9}, {51.9,66.2}, {49.2,65.2}, {49.4,53.5}, {52.8,46.5}, {57.7,46.5} } },
+        { x1 = 40.6, y1 = 43.0, x2 = 66.3, y2 = 81.4, cx = 56.5, cy = 66.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\feral_crag_coyote_forever_1", poly = { {60.8,43.8}, {62.8,43.8}, {65.5,50.8}, {65.5,53.8}, {62.4,57.9}, {62.4,62.9}, {63.7,64.9}, {63.7,67.9}, {60.8,71.9}, {60.8,73.9}, {57.5,74.2}, {55.2,77.6}, {53.5,77.6}, {51.4,80.6}, {49.4,80.6}, {46.3,75.3}, {41.4,74.6}, {41.6,69.9}, {44.3,71.2}, {47.7,71.2}, {50.3,67.2}, {51.0,49.8}, {56.1,49.5} } },
     },
     ["Feral Mountain Lion"] = {
-        { x1 = 54.9, y1 = 46.7, x2 = 73.9, y2 = 79.4, cx = 65.3, cy = 66.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\feral_mountain_lion_1", poly = { {56.1,47.5}, {62.4,48.5}, {62.6,60.9}, {66.4,60.9}, {73.1,64.9}, {73.1,68.9}, {70.4,70.6}, {70.4,74.6}, {68.4,74.6}, {67.7,78.6}, {61.0,74.6}, {59.7,69.2}, {59.7,62.9}, {55.7,61.9} } },
+        { x1 = 53.5, y1 = 46.0, x2 = 74.3, y2 = 82.1, cx = 66.8, cy = 68.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\feral_mountain_lion_forever_1", poly = { {59.5,46.8}, {64.6,48.8}, {64.6,53.5}, {67.5,57.9}, {69.0,57.9}, {69.5,60.5}, {72.6,65.2}, {73.5,65.6}, {73.5,69.2}, {72.4,70.9}, {72.4,81.3}, {69.7,81.3}, {68.2,78.9}, {65.5,78.9}, {59.9,68.6}, {59.5,65.9}, {56.6,61.5}, {55.5,61.5}, {54.3,49.5} } },
+    },
+    ["Feral Nightsaber"] = {
+        { x1 = 35.1, y1 = 20.6, x2 = 48.7, y2 = 30.2, cx = 39.8, cy = 25.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\feral_nightsaber_1", poly = { {35.9,21.4}, {41.9,21.7}, {42.8,23.1}, {47.9,23.7}, {46.8,28.8}, {42.1,28.8}, {41.6,29.4}, {36.5,27.8} } },
+    },
+    ["Fernfeather"] = {
+        { x1 = 45.7, y1 = 76.1, x2 = 56.3, y2 = 89.8, cx = 53.0, cy = 81.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\fernfeather_1", poly = { {51.9,76.9}, {55.2,77.6}, {55.5,81.6}, {49.7,89.0}, {47.0,89.0}, {46.5,84.6}, {48.1,84.6}, {50.8,80.6} } },
     },
     ["Ferocious Grizzled Bear"] = {
-        { x1 = 41.5, y1 = 9.6, x2 = 58.5, y2 = 55.6, cx = 51.2, cy = 45.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ferocious_grizzled_bear_1", poly = { {47.4,10.4}, {52.6,10.7}, {53.2,12.7}, {54.1,15.7}, {54.1,21.4}, {51.2,24.7}, {51.2,31.1}, {52.3,34.8}, {56.3,34.4}, {57.7,44.8}, {54.1,50.8}, {47.0,50.8}, {46.8,54.8}, {43.7,54.8}, {42.3,46.2}, {45.2,42.5}, {48.1,42.1}, {48.1,36.5}, {47.2,34.4}, {44.3,34.4}, {44.3,27.1}, {42.5,25.8}, {42.5,21.4}, {45.0,21.1}, {45.0,14.7}, {47.2,14.4} } },
+        { x1 = 41.3, y1 = 9.2, x2 = 58.0, y2 = 51.6, cx = 51.2, cy = 43.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ferocious_grizzled_bear_forever_1", poly = { {49.7,10.0}, {53.9,12.4}, {54.1,21.1}, {51.0,26.1}, {51.0,31.1}, {53.7,35.1}, {55.7,35.1}, {57.2,44.8}, {54.8,50.2}, {50.1,50.8}, {49.0,49.2}, {45.0,49.2}, {42.5,50.2}, {42.1,46.5}, {46.1,40.8}, {46.1,35.8}, {44.5,33.4}, {44.5,27.8}, {43.4,26.1}, {43.2,21.7}, {45.4,18.4}, {45.4,16.1}, {47.4,13.0}, {47.4,10.4} } },
     },
     ["Fire Roc"] = {
-        { x1 = 71.8, y1 = 40.1, x2 = 79.8, y2 = 49.2, cx = 75.2, cy = 45.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\fire_roc_1", poly = { {76.0,40.9}, {78.7,40.9}, {79.0,44.6}, {75.8,48.4}, {72.6,48.4}, {72.6,44.6} } },
-        { x1 = 48.2, y1 = 34.0, x2 = 63.2, y2 = 56.7, cx = 53.0, cy = 40.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\fire_roc_2", poly = { {52.8,34.8}, {56.6,34.8}, {57.0,39.1}, {61.0,39.8}, {59.2,44.5}, {59.2,50.2}, {62.4,51.2}, {61.0,55.9}, {56.6,55.2}, {56.6,50.5}, {54.8,50.2}, {54.8,44.8}, {50.8,44.5}, {49.0,42.5}, {49.0,38.8} } },
+        { x1 = 71.8, y1 = 39.3, x2 = 79.6, y2 = 48.3, cx = 76.2, cy = 43.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\fire_roc_forever_1", poly = { {75.7,40.1}, {78.8,40.5}, {78.6,45.2}, {72.8,47.5}, {72.6,44.5} } },
+        { x1 = 43.5, y1 = 30.3, x2 = 62.5, y2 = 56.0, cx = 56.0, cy = 40.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\fire_roc_forever_2", poly = { {56.3,31.1}, {61.7,32.8}, {60.6,43.8}, {60.6,49.5}, {61.5,50.8}, {61.7,53.8}, {56.8,55.2}, {56.8,52.5}, {54.6,49.2}, {54.3,46.8}, {51.4,42.5}, {44.3,42.5}, {44.3,38.8}, {49.4,39.1}, {53.0,36.5} } },
     },
     ["Firetail Scorpid"] = {
-        { x1 = 13.0, y1 = 42.7, x2 = 35.5, y2 = 74.0, cx = 20.1, cy = 52.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\firetail_scorpid_1", poly = { {23.4,43.5}, {26.3,43.8}, {26.3,52.5}, {34.7,52.5}, {34.7,57.9}, {28.1,61.5}, {27.8,66.6}, {26.1,67.2}, {26.1,73.2}, {19.6,72.2}, {19.6,59.2}, {14.3,58.9}, {13.8,48.2}, {17.1,45.8}, {23.2,45.8} } },
+        { x1 = 14.6, y1 = 40.7, x2 = 35.3, y2 = 64.3, cx = 25.4, cy = 55.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\firetail_scorpid_forever_1", poly = { {15.4,41.5}, {26.3,43.1}, {26.3,44.1}, {29.8,49.5}, {33.2,49.5}, {34.5,58.5}, {26.5,63.5}, {19.8,61.9}, {19.8,59.9}, {15.8,54.2} } },
     },
     ["Flatland Cougar"] = {
-        { x1 = 29.6, y1 = 20.1, x2 = 65.5, y2 = 75.7, cx = 47.5, cy = 43.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\flatland_cougar_1", poly = { {32.2,20.9}, {35.1,21.2}, {35.7,29.3}, {40.2,34.6}, {42.7,34.3}, {43.7,28.4}, {57.7,32.4}, {58.3,40.2}, {61.8,43.4}, {61.8,47.4}, {59.5,49.0}, {64.7,49.9}, {62.4,63.3}, {63.0,73.6}, {55.0,74.9}, {51.3,54.0}, {47.6,55.5}, {47.2,58.7}, {41.3,59.9}, {39.4,52.1}, {38.0,52.1}, {38.2,58.0}, {32.4,53.7}, {32.6,46.2}, {34.1,45.9}, {30.4,44.3}, {30.4,39.9}, {33.7,38.4}, {31.4,30.9} } },
+        { x1 = 31.0, y1 = 30.6, x2 = 60.5, y2 = 75.7, cx = 45.8, cy = 48.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\flatland_cougar_forever_1", poly = { {33.6,31.4}, {36.3,31.8}, {36.3,36.1}, {39.0,40.1}, {42.5,40.1}, {48.8,37.8}, {50.6,40.5}, {53.9,41.5}, {53.9,43.8}, {56.6,47.8}, {58.1,47.8}, {58.1,55.5}, {59.7,57.9}, {58.8,74.9}, {52.3,73.9}, {52.3,61.9}, {49.7,57.9}, {46.5,57.9}, {43.9,59.9}, {41.0,59.9}, {39.4,57.5}, {35.6,57.5}, {34.1,58.5}, {34.1,53.2}, {32.1,50.2}, {31.8,48.2}, {31.8,46.5}, {34.1,43.1} } },
+    },
+    ["Flatland Prowler"] = {
+        { x1 = 35.5, y1 = 15.3, x2 = 58.0, y2 = 44.6, cx = 48.8, cy = 32.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\flatland_prowler_1", poly = { {41.0,16.1}, {43.9,16.4}, {44.5,20.1}, {47.7,24.7}, {55.9,26.1}, {55.9,29.8}, {57.2,31.8}, {57.2,35.5}, {56.3,36.8}, {55.9,43.8}, {53.2,43.8}, {50.3,39.5}, {42.1,39.5}, {41.9,32.8}, {38.8,28.1}, {36.3,27.4}, {37.0,20.4} } },
     },
     ["Fleeting Plainstrider"] = {
-        { x1 = 39.3, y1 = 7.9, x2 = 66.3, y2 = 41.3, cx = 53.4, cy = 27.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\fleeting_plainstrider_1", poly = { {48.8,8.7}, {52.8,9.7}, {54.3,15.4}, {63.7,15.4}, {63.7,24.7}, {65.3,25.1}, {65.5,36.8}, {57.9,36.8}, {55.9,40.5}, {46.8,40.5}, {43.0,36.8}, {43.0,29.1}, {40.1,27.1}, {40.3,20.1}, {44.5,20.1} } },
+        { x1 = 39.7, y1 = 8.6, x2 = 64.5, y2 = 40.9, cx = 50.4, cy = 24.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\fleeting_plainstrider_forever_1", poly = { {48.6,9.4}, {52.6,9.7}, {52.8,11.4}, {55.5,15.4}, {58.8,15.4}, {60.8,12.4}, {63.3,13.0}, {63.7,18.4}, {59.0,24.4}, {58.1,35.8}, {55.5,40.1}, {45.7,39.1}, {42.1,35.5}, {42.3,29.4}, {40.5,26.8}, {40.5,20.1}, {43.2,20.1}, {45.0,17.4}, {45.7,17.4}, {48.3,13.4} } },
+    },
+    ["Fleshripper"] = {
+        { x1 = 47.5, y1 = 17.6, x2 = 54.5, y2 = 26.9, cx = 51.1, cy = 21.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\fleshripper_1", poly = { {51.0,18.4}, {53.0,18.4}, {53.7,22.4}, {52.6,25.8}, {49.7,26.1}, {48.3,19.4} } },
+        { x1 = 33.7, y1 = 34.0, x2 = 63.6, y2 = 73.4, cx = 48.6, cy = 49.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\fleshripper_2", poly = { {41.9,34.8}, {48.3,38.8}, {49.9,41.1}, {56.1,41.1}, {57.0,39.8}, {58.4,39.5}, {61.9,41.8}, {62.8,42.5}, {62.1,49.2}, {60.1,49.2}, {55.7,55.9}, {55.7,62.9}, {44.5,66.6}, {41.6,70.9}, {34.5,72.6}, {34.5,68.6}, {37.9,63.5}, {38.5,57.9}, {39.6,55.5}, {39.6,46.2}, {35.2,39.5}, {34.5,39.5}, {35.0,35.5}, {41.0,35.5} } },
     },
     ["Foothills Duskbat"] = {
-        { x1 = 30.4, y1 = 9.2, x2 = 46.5, y2 = 27.6, cx = 39.2, cy = 17.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\foothills_duskbat_1", poly = { {35.2,10.0}, {43.0,13.7}, {45.7,26.8}, {39.2,26.8}, {36.5,24.4}, {36.5,21.7}, {34.7,19.1}, {32.7,19.1}, {31.2,11.7}, {34.3,11.4} } },
-        { x1 = 52.0, y1 = 3.9, x2 = 67.2, y2 = 20.5, cx = 57.2, cy = 11.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\foothills_duskbat_2", poly = { {55.0,4.7}, {58.1,4.7}, {59.0,6.0}, {63.7,6.0}, {66.1,4.7}, {66.4,12.0}, {61.2,12.4}, {58.4,16.7}, {57.7,19.7}, {54.8,19.7}, {52.8,17.7}, {52.8,10.4}, {55.0,7.0} } },
+        { x1 = 30.4, y1 = 9.6, x2 = 45.1, y2 = 27.9, cx = 38.4, cy = 17.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\foothills_duskbat_1", poly = { {35.2,10.4}, {38.8,10.4}, {40.8,13.4}, {42.5,13.4}, {44.3,23.7}, {41.6,27.1}, {32.3,18.4}, {31.2,11.7}, {34.3,11.7} } },
+        { x1 = 51.1, y1 = 3.9, x2 = 67.6, y2 = 18.5, cx = 56.4, cy = 13.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\foothills_duskbat_2", poly = { {59.5,4.7}, {66.8,7.7}, {66.8,12.0}, {62.1,11.7}, {58.8,16.7}, {58.8,17.7}, {53.2,17.7}, {51.9,9.4}, {56.3,9.4} } },
     },
     ["Forest Lurker"] = {
-        { x1 = 17.8, y1 = 69.8, x2 = 22.4, y2 = 80.6, cx = 20.1, cy = 78.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\forest_lurker_1", poly = { {18.6,70.6}, {21.4,70.6}, {21.6,79.8}, {18.6,79.8} } },
-        { x1 = 34.5, y1 = 71.3, x2 = 40.4, y2 = 78.5, cx = 37.5, cy = 74.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\forest_lurker_2", poly = { {35.3,72.1}, {39.6,73.3}, {39.6,77.7}, {35.3,76.7} } },
-        { x1 = 24.7, y1 = 12.1, x2 = 40.8, y2 = 57.5, cx = 32.8, cy = 31.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\forest_lurker_3", poly = { {25.5,15.1}, {28.3,12.9}, {33.6,13.6}, {40.0,29.3}, {40.0,33.6}, {36.9,50.5}, {35.7,56.7}, {32.8,56.7}, {25.7,53.0} } },
+        { x1 = 16.1, y1 = 68.8, x2 = 22.2, y2 = 82.4, cx = 18.9, cy = 78.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\forest_lurker_forever_1", poly = { {18.9,69.6}, {21.4,69.9}, {20.7,81.6}, {18.0,81.6}, {16.9,78.6} } },
+        { x1 = 34.2, y1 = 71.1, x2 = 40.0, y2 = 78.1, cx = 37.1, cy = 74.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\forest_lurker_forever_2", poly = { {35.2,71.9}, {39.2,73.2}, {39.2,77.3}, {35.0,76.6} } },
+        { x1 = 23.9, y1 = 11.2, x2 = 40.7, y2 = 58.7, cx = 32.3, cy = 32.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\forest_lurker_forever_3", poly = { {28.3,12.0}, {33.4,13.4}, {33.2,24.1}, {36.3,28.8}, {39.9,29.1}, {39.9,33.1}, {39.0,33.1}, {35.9,37.8}, {35.6,48.8}, {36.5,50.5}, {34.5,57.5}, {25.8,57.9}, {25.4,50.8}, {25.8,41.5}, {25.4,40.5}, {26.5,38.8}, {26.3,23.1}, {25.2,21.4}, {24.7,14.4} } },
     },
     ["Forest Moss Creeper"] = {
-        { x1 = 50.9, y1 = 4.4, x2 = 75.4, y2 = 48.6, cx = 62.6, cy = 15.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\forest_moss_creeper_1", poly = { {51.7,10.2}, {55.4,5.2}, {72.5,5.2}, {74.6,45.7}, {72.7,47.8}, {70.1,47.8}, {61.1,41.7}, {55.0,32.1}, {51.7,14.5} } },
-        { x1 = 15.1, y1 = 36.2, x2 = 28.2, y2 = 55.4, cx = 22.5, cy = 46.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\forest_moss_creeper_2", poly = { {15.9,50.0}, {24.5,37.0}, {27.4,37.0}, {27.4,41.7}, {25.7,47.8}, {18.8,54.6}, {15.9,54.6} } },
+        { x1 = 22.8, y1 = 35.3, x2 = 30.9, y2 = 49.6, cx = 26.9, cy = 44.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\forest_moss_creeper_forever_1", poly = { {26.1,36.1}, {28.7,36.1}, {29.0,41.1}, {30.1,42.8}, {30.1,48.8}, {24.5,48.5}, {23.6,43.5}, {24.3,41.8}, {24.3,37.5} } },
+        { x1 = 51.1, y1 = 3.9, x2 = 81.0, y2 = 54.0, cx = 65.3, cy = 33.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\forest_moss_creeper_forever_2", poly = { {55.2,4.7}, {58.1,4.7}, {59.0,6.0}, {65.3,6.0}, {66.1,4.7}, {72.4,5.4}, {72.6,9.7}, {69.0,15.1}, {69.0,24.4}, {73.7,31.4}, {74.2,41.8}, {78.8,48.8}, {80.0,48.8}, {80.2,52.8}, {77.5,53.2}, {74.4,48.5}, {69.3,48.5}, {65.7,43.1}, {60.1,42.8}, {59.9,40.5}, {56.8,35.8}, {55.2,31.1}, {55.5,19.1}, {51.9,13.7}, {51.9,9.4} } },
     },
     ["Forest Spider"] = {
-        { x1 = 25.5, y1 = 52.1, x2 = 45.9, y2 = 82.3, cx = 35.7, cy = 66.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\forest_spider_1", poly = { {26.3,64.3}, {30.6,55.1}, {34.9,52.9}, {37.8,53.5}, {44.7,57.5}, {45.1,67.4}, {44.3,80.6}, {36.5,81.5}, {31.4,77.2}, {26.5,70.2} } },
+        { x1 = 29.3, y1 = 51.0, x2 = 45.8, y2 = 82.1, cx = 37.6, cy = 68.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\forest_spider_forever_1", poly = { {35.0,51.8}, {37.6,52.2}, {37.6,53.5}, {40.5,57.9}, {45.0,59.2}, {44.5,60.5}, {45.0,68.6}, {43.9,80.9}, {36.5,81.3}, {34.7,78.6}, {31.2,78.6}, {31.2,72.6}, {30.1,70.9}, {30.1,66.9}, {30.7,65.9}, {30.5,55.2}, {32.7,55.2} } },
+    },
+    ["Foreststrider"] = {
+        { x1 = 35.3, y1 = 66.8, x2 = 42.2, y2 = 79.4, cx = 38.9, cy = 71.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\foreststrider_1", poly = { {37.2,67.6}, {41.4,69.6}, {39.6,78.6}, {36.1,76.6} } },
+        { x1 = 44.2, y1 = 21.6, x2 = 56.3, y2 = 38.6, cx = 50.5, cy = 29.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\foreststrider_2", poly = { {47.0,22.4}, {54.8,23.1}, {55.5,31.1}, {53.2,34.4}, {53.2,37.1}, {47.0,37.8}, {45.0,31.8} } },
     },
     ["Foreststrider Fledgling"] = {
-        { x1 = 30.4, y1 = 17.6, x2 = 51.4, y2 = 98.8, cx = 42.8, cy = 36.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\foreststrider_fledgling_1", poly = { {47.4,18.4}, {50.6,18.4}, {50.6,20.7}, {50.3,23.7}, {49.4,24.7}, {49.4,42.1}, {47.2,44.8}, {47.2,55.2}, {46.1,55.9}, {46.1,60.9}, {45.2,61.2}, {45.0,73.6}, {40.8,73.9}, {40.8,95.0}, {35.9,98.0}, {35.4,91.6}, {31.2,89.0}, {31.2,86.0}, {35.9,85.6}, {35.4,46.5}, {36.5,45.5}, {36.5,30.4}, {41.6,29.8}, {41.6,18.7} } },
+        { x1 = 34.4, y1 = 17.6, x2 = 51.1, y2 = 73.4, cx = 41.2, cy = 55.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\foreststrider_fledgling_forever_1", poly = { {44.5,18.4}, {50.3,18.4}, {50.1,23.4}, {46.5,28.1}, {46.5,34.1}, {48.6,37.1}, {48.6,41.1}, {46.5,44.1}, {47.2,55.9}, {45.7,60.5}, {43.2,60.5}, {40.1,65.2}, {39.9,72.6}, {37.2,71.9}, {37.2,68.6}, {35.9,66.6}, {35.2,51.2}, {35.2,48.5}, {37.2,45.5}, {37.0,31.4}, {39.0,30.8}, {42.1,26.1}, {42.5,21.1} } },
+    },
+    ["Freshwater Crocolisk"] = {
+        { x1 = 39.3, y1 = 27.3, x2 = 66.3, y2 = 86.1, cx = 47.7, cy = 52.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\freshwater_crocolisk_1", poly = { {57.2,28.1}, {60.8,29.4}, {63.3,33.1}, {65.5,33.4}, {63.3,42.8}, {60.6,43.5}, {56.8,49.2}, {56.3,51.5}, {52.3,56.9}, {52.3,64.2}, {55.5,68.9}, {55.2,80.6}, {54.8,85.3}, {50.3,85.3}, {50.1,77.6}, {45.4,70.2}, {40.1,65.9}, {40.1,62.5}, {41.6,60.2}, {42.5,45.8}, {45.7,46.8}, {50.6,46.8}, {56.3,38.1} } },
+    },
+    ["Frostsaber"] = {
+        { x1 = 58.0, y1 = 7.2, x2 = 72.3, y2 = 25.2, cx = 67.4, cy = 12.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\frostsaber_1", poly = { {68.4,8.0}, {71.3,8.7}, {71.5,16.4}, {67.7,16.7}, {65.0,20.7}, {65.0,21.7}, {61.2,24.4}, {58.8,20.1}, {59.7,15.4}, {65.0,9.0} } },
     },
     ["Frostsaber Cub"] = {
-        { x1 = 57.3, y1 = 3.9, x2 = 71.2, y2 = 20.2, cx = 63.3, cy = 10.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\frostsaber_cub_1", poly = { {58.1,4.7}, {69.3,7.4}, {70.4,14.7}, {64.1,15.1}, {63.5,18.4}, {58.8,19.4}, {58.8,10.7} } },
+        { x1 = 57.1, y1 = 3.9, x2 = 70.7, y2 = 20.5, cx = 63.0, cy = 11.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\frostsaber_cub_forever_1", poly = { {57.9,4.7}, {68.6,7.4}, {69.9,15.1}, {65.7,15.1}, {58.8,19.7} } },
     },
     ["Frostsaber Huntress"] = {
-        { x1 = 57.2, y1 = 4.2, x2 = 70.7, y2 = 19.2, cx = 63.7, cy = 11.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\frostsaber_huntress_1", poly = { {59.2,5.0}, {69.6,7.2}, {69.9,11.2}, {66.8,16.2}, {63.5,18.4}, {59.0,17.5}, {58.0,5.6} } },
+        { x1 = 57.1, y1 = 3.9, x2 = 70.1, y2 = 18.9, cx = 63.3, cy = 10.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\frostsaber_huntress_forever_1", poly = { {57.9,4.7}, {69.0,6.7}, {69.3,11.4}, {63.7,18.1}, {58.8,17.7} } },
+    },
+    ["Frostsaber Pride Watcher"] = {
+        { x1 = 56.9, y1 = 3.9, x2 = 67.2, y2 = 13.8, cx = 61.6, cy = 8.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\frostsaber_pride_watcher_1", poly = { {58.8,4.7}, {65.0,5.4}, {66.4,10.4}, {57.7,13.0} } },
     },
     ["Frostsaber Stalker"] = {
-        { x1 = 57.2, y1 = 6.1, x2 = 73.0, y2 = 23.3, cx = 67.2, cy = 12.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\frostsaber_stalker_1", poly = { {63.5,6.9}, {71.9,8.4}, {72.2,17.2}, {65.1,18.1}, {64.8,22.5}, {61.5,22.5}, {59.5,20.9}, {58.0,10.9}, {58.5,9.0}, {63.0,10.0} } },
+        { x1 = 56.9, y1 = 5.9, x2 = 72.3, y2 = 22.9, cx = 64.6, cy = 12.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\frostsaber_stalker_forever_1", poly = { {63.3,6.7}, {71.3,8.0}, {71.5,16.4}, {67.0,17.4}, {64.1,22.1}, {61.2,22.1}, {58.8,20.4}, {57.7,10.4} } },
+    },
+    ["Frostwolf"] = {
+        { x1 = 43.3, y1 = 51.0, x2 = 57.4, y2 = 90.1, cx = 51.6, cy = 82.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\frostwolf_1", poly = { {45.4,51.8}, {49.4,53.5}, {50.8,61.5}, {53.7,65.9}, {53.7,70.2}, {55.5,72.9}, {55.5,79.3}, {56.6,80.9}, {56.3,88.3}, {51.9,89.3}, {46.8,84.9}, {47.0,76.3}, {45.9,74.6}, {45.9,70.9}, {46.5,69.2}, {46.5,62.9}, {44.1,59.2} } },
+    },
+    ["Fyodi"] = {
+        { x1 = 25.0, y1 = 29.0, x2 = 39.3, y2 = 48.3, cx = 30.2, cy = 37.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\fyodi_1", poly = { {33.4,29.8}, {38.5,32.1}, {38.5,36.1}, {34.3,38.5}, {31.6,42.5}, {30.1,47.5}, {26.5,46.8}, {25.8,35.5} } },
+    },
+    ["Galak Packhound"] = {
+        { x1 = 17.2, y1 = 27.0, x2 = 24.6, y2 = 34.9, cx = 21.0, cy = 30.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\galak_packhound_1", poly = { {20.5,27.8}, {23.8,28.1}, {23.8,32.8}, {18.0,34.1}, {18.0,29.4} } },
     },
     ["Galestrider"] = {
-        { x1 = 33.3, y1 = 31.3, x2 = 50.0, y2 = 66.4, cx = 41.6, cy = 51.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\galestrider_1", poly = { {46.1,32.1}, {49.0,33.4}, {49.2,40.5}, {48.6,42.5}, {49.0,54.5}, {48.1,54.8}, {48.1,59.9}, {44.3,60.5}, {43.9,65.2}, {41.0,65.6}, {39.2,64.9}, {39.0,59.9}, {34.3,59.9}, {34.1,44.8}, {40.8,32.8} } },
+        { x1 = 33.3, y1 = 32.0, x2 = 54.0, y2 = 72.4, cx = 42.7, cy = 52.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\galestrider_1", poly = { {40.3,32.8}, {48.8,33.4}, {48.1,37.8}, {48.1,45.2}, {51.2,49.8}, {52.8,49.8}, {52.8,53.8}, {51.7,55.5}, {51.7,61.5}, {53.0,63.5}, {53.2,67.6}, {47.4,67.9}, {45.0,71.6}, {42.5,71.6}, {42.1,66.2}, {37.9,59.5}, {34.1,59.5}, {34.7,43.1} } },
+    },
+    ["Gargantuan Plaguebat"] = {
+        { x1 = 8.6, y1 = 65.0, x2 = 14.2, y2 = 71.3, cx = 11.2, cy = 67.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\gargantuan_plaguebat_1", poly = { {11.2,65.8}, {9.6,65.8}, {9.4,69.6}, {12.3,70.5}, {13.4,66.4} } },
+        { x1 = 22.8, y1 = 57.2, x2 = 27.5, y2 = 63.1, cx = 25.2, cy = 60.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\gargantuan_plaguebat_2", poly = { {25.1,58.0}, {23.6,59.7}, {24.5,62.3}, {26.7,60.9}, {26.7,58.6} } },
+        { x1 = 33.5, y1 = 59.2, x2 = 37.6, y2 = 65.5, cx = 35.6, cy = 62.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\gargantuan_plaguebat_3", poly = { {36.2,60.0}, {34.3,60.0}, {34.7,64.7}, {36.8,63.2} } },
+    },
+    ["Gharrik"] = {
+        { x1 = 20.1, y1 = 65.0, x2 = 24.6, y2 = 70.4, cx = 22.4, cy = 68.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\gharrik_1", poly = { {21.9,65.8}, {20.9,69.0}, {23.2,69.6}, {23.8,66.4} } },
     },
     ["Ghost Saber"] = {
-        { x1 = 54.6, y1 = 10.1, x2 = 64.0, y2 = 27.0, cx = 59.3, cy = 21.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ghost_saber_1", poly = { {57.7,10.9}, {63.2,14.4}, {62.8,22.8}, {60.6,25.9}, {56.9,26.2}, {55.4,22.5} } },
+        { x1 = 53.1, y1 = 7.2, x2 = 63.6, y2 = 26.6, cx = 59.0, cy = 18.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ghost_saber_forever_1", poly = { {54.1,8.0}, {56.8,8.0}, {59.7,12.4}, {62.8,14.0}, {62.6,22.1}, {59.9,25.8}, {56.8,25.8}, {55.2,21.7}, {55.5,14.7}, {53.9,12.4} } },
+    },
+    ["Ghostfang"] = {
+        { x1 = 77.6, y1 = 39.3, x2 = 85.0, y2 = 58.3, cx = 80.9, cy = 43.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ghostfang_1", poly = { {78.4,40.1}, {81.7,40.1}, {83.1,42.8}, {83.1,51.8}, {84.0,53.2}, {84.2,56.9}, {80.6,57.5}, {80.6,50.5}, {79.3,47.8} } },
+    },
+    ["Ghostfang Alpha"] = {
+        { x1 = 23.0, y1 = 39.2, x2 = 27.8, y2 = 44.0, cx = 25.4, cy = 42.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ghostfang_alpha_1", poly = { {24.7,40.0}, {23.8,43.2}, {26.8,43.2}, {27.0,41.7} } },
+    },
+    ["Ghostmaw"] = {
+        { x1 = 44.9, y1 = 32.3, x2 = 67.2, y2 = 57.7, cx = 53.5, cy = 50.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ghostmaw_1", poly = { {62.8,33.1}, {66.1,33.4}, {66.4,37.5}, {65.3,37.8}, {62.4,42.1}, {62.4,43.8}, {59.2,44.1}, {56.6,48.2}, {56.3,52.2}, {45.7,56.9}, {45.7,53.2}, {50.3,49.8}, {53.0,45.8}, {55.5,39.1}, {59.5,39.1} } },
+        { x1 = 39.5, y1 = 60.4, x2 = 54.7, y2 = 78.1, cx = 50.2, cy = 68.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ghostmaw_2", poly = { {41.0,61.2}, {44.1,61.5}, {46.3,64.9}, {53.9,64.5}, {53.9,70.9}, {52.6,72.9}, {52.6,77.3}, {49.9,77.3}, {49.9,74.2}, {47.0,69.9}, {40.3,69.2} } },
     },
     ["Ghostpaw Alpha"] = {
-        { x1 = 63.1, y1 = 51.6, x2 = 81.5, y2 = 73.8, cx = 67.7, cy = 67.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ghostpaw_alpha_1", poly = { {75.2,52.4}, {80.7,53.7}, {80.7,58.0}, {72.9,60.5}, {73.7,66.1}, {71.5,67.7}, {70.6,72.7}, {63.9,73.0}, {64.1,65.2}, {69.2,60.8}, {71.3,53.4} } },
+        { x1 = 52.0, y1 = 25.0, x2 = 64.7, y2 = 47.3, cx = 58.9, cy = 39.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ghostpaw_alpha_forever_1", poly = { {52.8,25.8}, {55.7,26.1}, {56.6,32.8}, {59.2,36.8}, {63.3,38.8}, {63.9,46.5}, {60.6,45.2}, {59.0,42.8}, {56.8,42.8} } },
+        { x1 = 62.9, y1 = 51.4, x2 = 81.4, y2 = 74.4, cx = 67.9, cy = 68.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ghostpaw_alpha_forever_2", poly = { {75.1,52.2}, {80.4,53.2}, {80.6,57.2}, {76.2,57.9}, {73.5,61.9}, {73.5,65.9}, {71.5,68.9}, {71.5,71.2}, {69.3,73.6}, {63.9,72.6}, {63.7,68.6}, {69.0,60.5}, {69.3,56.2} } },
+    },
+    ["Ghostpaw Howler"] = {
+        { x1 = 51.1, y1 = 62.7, x2 = 64.5, y2 = 80.4, cx = 57.8, cy = 70.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ghostpaw_howler_1", poly = { {56.6,63.5}, {63.5,67.9}, {63.7,72.6}, {61.2,76.3}, {61.2,78.3}, {57.7,77.9}, {56.6,79.6}, {53.9,79.6}, {51.9,68.9} } },
     },
     ["Ghostpaw Runner"] = {
-        { x1 = 21.6, y1 = 45.1, x2 = 37.1, y2 = 64.0, cx = 30.4, cy = 54.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ghostpaw_runner_1", poly = { {23.4,45.9}, {26.3,45.9}, {27.5,49.3}, {28.1,46.2}, {31.0,46.2}, {35.5,51.8}, {36.3,63.2}, {28.3,61.6}, {25.5,56.1}, {22.4,57.0} } },
-        { x1 = 58.7, y1 = 63.6, x2 = 78.7, y2 = 84.3, cx = 64.6, cy = 78.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ghostpaw_runner_2", poly = { {74.6,64.4}, {77.7,64.4}, {77.9,69.0}, {75.0,76.4}, {72.6,77.0}, {74.4,78.0}, {74.2,82.3}, {69.5,78.9}, {69.1,81.0}, {59.5,83.5}, {62.0,75.5}, {71.8,74.6}, {72.0,68.7}, {74.6,67.5} } },
-        { x1 = 12.7, y1 = 9.4, x2 = 32.6, y2 = 46.4, cx = 22.6, cy = 27.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ghostpaw_runner_3", poly = { {13.5,32.4}, {14.7,16.3}, {24.5,11.4}, {27.9,10.2}, {30.8,10.2}, {31.8,28.7}, {28.7,36.4}, {21.8,45.6}, {19.0,45.6}, {15.3,41.9} } },
+        { x1 = 11.9, y1 = 14.6, x2 = 31.5, y2 = 46.3, cx = 22.1, cy = 25.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ghostpaw_runner_forever_1", poly = { {16.3,15.4}, {19.2,15.7}, {20.5,17.7}, {24.5,17.7}, {26.1,15.4}, {30.5,15.7}, {30.3,26.8}, {30.7,31.1}, {27.8,31.1}, {24.7,35.8}, {24.5,39.8}, {21.6,44.1}, {21.4,45.5}, {18.9,45.2}, {18.9,41.5}, {12.7,31.4}, {13.8,24.4}, {16.3,20.7} } },
+        { x1 = 25.3, y1 = 44.7, x2 = 36.9, y2 = 62.3, cx = 30.9, cy = 54.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ghostpaw_runner_forever_2", poly = { {27.8,45.5}, {31.6,46.8}, {31.8,48.8}, {34.7,53.2}, {36.1,53.2}, {36.1,59.5}, {30.7,61.5}, {28.3,57.9}, {26.3,57.9}, {26.1,53.5}, {27.8,50.8} } },
+        { x1 = 65.3, y1 = 63.1, x2 = 78.5, y2 = 81.7, cx = 69.6, cy = 75.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ghostpaw_runner_forever_3", poly = { {74.8,63.9}, {77.5,63.9}, {77.7,73.6}, {76.2,73.6}, {74.4,76.3}, {66.4,80.9}, {66.1,71.6}, {71.7,71.6}, {74.6,67.2} } },
+    },
+    ["Giant Ashenvale Bear"] = {
+        { x1 = 78.0, y1 = 41.7, x2 = 96.1, y2 = 71.7, cx = 87.9, cy = 50.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\giant_ashenvale_bear_1", poly = { {84.0,42.5}, {94.0,43.8}, {95.3,55.2}, {92.9,58.9}, {91.8,70.9}, {88.4,70.6}, {88.4,68.6}, {84.9,63.2}, {80.4,63.2}, {80.2,58.9}, {81.1,57.5}, {81.1,50.2}, {78.8,46.8}, {79.1,42.8} } },
+    },
+    ["Giant Buzzard"] = {
+        { x1 = 7.4, y1 = 43.7, x2 = 38.9, y2 = 84.4, cx = 22.4, cy = 64.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\giant_buzzard_1", poly = { {16.3,44.5}, {19.8,44.8}, {20.3,45.5}, {27.2,45.5}, {27.4,52.2}, {34.5,62.2}, {38.1,62.9}, {37.2,68.6}, {37.2,72.6}, {34.7,72.9}, {33.4,74.9}, {26.3,74.9}, {21.4,81.3}, {21.4,83.6}, {16.7,83.6}, {14.7,81.6}, {14.5,77.6}, {10.9,72.2}, {8.5,71.9}, {8.2,67.6}, {11.8,62.2}, {12.7,56.9}, {13.8,54.8}, {13.8,45.8} } },
+    },
+    ["Giant Darkfang Spider"] = {
+        { x1 = 55.5, y1 = 42.0, x2 = 69.6, y2 = 69.4, cx = 65.0, cy = 53.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\giant_darkfang_spider_1", poly = { {57.5,42.8}, {65.3,47.2}, {68.8,51.8}, {68.8,59.5}, {65.5,63.9}, {65.5,68.6}, {62.4,68.6}, {60.1,64.5}, {61.5,58.5}, {61.5,53.5}, {58.8,49.5}, {56.3,47.8} } },
+    },
+    ["Giant Ember Worg"] = {
+        { x1 = 19.9, y1 = 54.0, x2 = 32.0, y2 = 62.7, cx = 28.8, cy = 57.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\giant_ember_worg_1", poly = { {28.3,54.8}, {31.2,55.2}, {31.2,59.2}, {20.9,61.9}, {20.7,56.9}, {25.6,57.2} } },
     },
     ["Giant Foreststrider"] = {
-        { x1 = 30.6, y1 = 78.1, x2 = 45.4, y2 = 99.4, cx = 38.3, cy = 85.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\giant_foreststrider_1", poly = { {41.5,78.9}, {44.6,78.9}, {43.5,92.7}, {40.5,93.3}, {39.8,98.6}, {35.5,98.3}, {33.9,89.5}, {31.4,89.2}, {32.6,81.4} } },
-        { x1 = 55.3, y1 = 3.9, x2 = 65.3, y2 = 17.0, cx = 59.9, cy = 11.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\giant_foreststrider_2", poly = { {60.4,4.7}, {64.5,4.7}, {62.8,16.2}, {56.1,14.7}, {56.3,9.7} } },
+        { x1 = 32.4, y1 = 77.5, x2 = 45.1, y2 = 93.4, cx = 37.6, cy = 85.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\giant_foreststrider_forever_1", poly = { {41.6,78.3}, {44.3,78.6}, {44.1,85.3}, {42.5,88.3}, {40.8,88.3}, {38.1,92.6}, {35.2,92.6}, {35.2,89.3}, {33.2,86.3}, {33.2,82.3} } },
+        { x1 = 55.5, y1 = 3.9, x2 = 64.1, y2 = 16.2, cx = 59.6, cy = 11.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\giant_foreststrider_forever_2", poly = { {59.9,4.7}, {63.3,4.7}, {62.4,15.1}, {56.8,15.4}, {56.3,9.7}, {57.0,9.7} } },
+    },
+    ["Giant Grizzled Bear"] = {
+        { x1 = 31.9, y1 = 9.2, x2 = 49.6, y2 = 24.9, cx = 42.4, cy = 18.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\giant_grizzled_bear_1", poly = { {37.4,10.0}, {41.2,14.0}, {47.9,14.4}, {48.8,19.7}, {46.1,19.7}, {43.2,24.1}, {41.0,24.1}, {37.2,17.7}, {33.2,18.1}, {32.7,11.7} } },
+        { x1 = 46.2, y1 = 48.4, x2 = 58.0, y2 = 77.7, cx = 52.6, cy = 68.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\giant_grizzled_bear_2", poly = { {51.4,49.2}, {56.8,49.8}, {55.5,55.9}, {55.5,61.5}, {56.3,62.9}, {57.2,69.6}, {55.9,71.6}, {55.7,76.9}, {53.0,76.3}, {50.8,72.9}, {47.0,73.2}, {49.4,63.9}, {49.7,50.8} } },
+    },
+    ["Giant Moonstrider"] = {
+        { x1 = 29.7, y1 = 28.3, x2 = 38.4, y2 = 37.9, cx = 34.2, cy = 32.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\giant_moonstrider_1", poly = { {30.7,29.1}, {37.4,29.8}, {37.6,35.1}, {33.6,37.1}, {30.5,33.8} } },
+        { x1 = 60.0, y1 = 38.7, x2 = 68.3, y2 = 50.6, cx = 64.5, cy = 44.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\giant_moonstrider_2", poly = { {61.7,39.5}, {67.5,42.8}, {67.0,49.8}, {60.8,45.2} } },
+        { x1 = 27.3, y1 = 50.0, x2 = 36.4, y2 = 65.3, cx = 30.4, cy = 55.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\giant_moonstrider_3", poly = { {29.0,50.8}, {31.6,51.2}, {32.3,55.5}, {35.2,59.9}, {35.6,63.9}, {33.0,64.5}, {33.0,62.5}, {29.8,57.9}, {28.1,57.9} } },
     },
     ["Giant Moss Creeper"] = {
-        { x1 = 21.0, y1 = 44.2, x2 = 45.6, y2 = 69.2, cx = 33.3, cy = 54.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\giant_moss_creeper_1", poly = { {21.8,51.2}, {24.2,45.3}, {38.1,45.0}, {40.9,45.0}, {44.8,58.6}, {42.2,65.9}, {37.3,67.2}, {33.6,68.1}, {30.5,68.4}, {21.8,55.5} } },
-        { x1 = 58.7, y1 = 16.5, x2 = 88.6, y2 = 67.1, cx = 72.9, cy = 45.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\giant_moss_creeper_2", poly = { {59.5,49.6}, {59.9,43.8}, {69.5,17.3}, {72.5,17.3}, {87.4,28.4}, {87.8,34.5}, {87.6,38.8}, {83.7,55.5}, {72.9,66.3}, {69.9,66.3}, {61.5,57.9} } },
-        { x1 = 28.7, y1 = 14.9, x2 = 40.1, y2 = 37.8, cx = 33.9, cy = 28.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\giant_moss_creeper_3", poly = { {29.5,23.7}, {31.4,15.7}, {34.4,15.7}, {38.7,30.2}, {39.3,37.0}, {36.3,37.0}, {29.9,30.5} } },
+        { x1 = 23.9, y1 = 14.3, x2 = 41.1, y2 = 38.9, cx = 32.9, cy = 29.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\giant_moss_creeper_forever_1", poly = { {31.6,15.1}, {34.1,15.1}, {34.1,20.7}, {37.6,26.1}, {40.3,27.4}, {39.2,31.8}, {38.1,35.5}, {29.8,34.8}, {27.8,37.8}, {25.2,38.1}, {24.7,32.1}, {25.2,28.1}, {26.9,28.1}, {31.2,21.7} } },
+        { x1 = 21.7, y1 = 44.7, x2 = 47.3, y2 = 63.3, cx = 31.5, cy = 55.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\giant_moss_creeper_forever_2", poly = { {25.2,45.5}, {31.8,49.2}, {37.2,49.2}, {39.0,46.5}, {41.4,46.8}, {41.4,52.8}, {45.0,58.2}, {46.5,58.5}, {46.5,62.5}, {41.0,61.2}, {40.1,59.9}, {35.0,59.9}, {34.1,61.2}, {28.7,61.5}, {22.5,52.8} } },
+        { x1 = 60.9, y1 = 16.6, x2 = 88.6, y2 = 67.4, cx = 74.8, cy = 45.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\giant_moss_creeper_forever_3", poly = { {69.3,17.4}, {73.3,18.4}, {75.5,21.7}, {76.6,21.7}, {76.6,26.4}, {80.2,31.8}, {86.4,32.1}, {86.2,42.1}, {87.8,45.5}, {87.3,51.5}, {86.4,53.8}, {83.5,57.5}, {76.6,57.5}, {73.1,62.9}, {72.2,66.6}, {69.3,65.9}, {69.3,63.5}, {65.5,57.9}, {61.7,56.2}, {61.7,51.8}, {63.5,41.8}, {66.4,37.5}, {66.6,34.8}, {67.9,32.8}, {68.4,24.7}, {69.3,22.1} } },
     },
     ["Giant Plains Creeper"] = {
-        { x1 = 41.8, y1 = 28.5, x2 = 64.0, y2 = 73.2, cx = 53.9, cy = 58.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\giant_plains_creeper_1", poly = { {42.6,37.6}, {42.8,29.3}, {45.9,29.3}, {63.2,68.1}, {63.0,72.4}, {60.1,72.1}, {50.6,62.9} } },
+        { x1 = 37.3, y1 = 28.6, x2 = 47.3, y2 = 37.6, cx = 42.1, cy = 32.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\giant_plains_creeper_forever_1", poly = { {38.1,29.4}, {43.9,29.8}, {45.9,32.8}, {46.5,32.8}, {46.5,36.8}, {38.1,33.8} } },
+        { x1 = 41.3, y1 = 52.0, x2 = 61.8, y2 = 70.0, cx = 52.5, cy = 61.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\giant_plains_creeper_forever_2", poly = { {53.7,52.8}, {56.3,52.8}, {56.3,54.2}, {59.7,59.2}, {61.0,59.2}, {61.0,63.5}, {57.7,63.5}, {54.3,69.2}, {51.4,68.6}, {49.9,66.2}, {45.0,66.6}, {42.1,65.6}, {43.0,59.9}, {46.1,59.9}, {47.9,57.2} } },
     },
     ["Giant Webwood Spider"] = {
-        { x1 = 34.8, y1 = 20.5, x2 = 50.1, y2 = 33.2, cx = 41.8, cy = 26.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\giant_webwood_spider_1", poly = { {35.6,21.6}, {40.1,21.3}, {44.2,21.6}, {48.9,22.5}, {49.3,27.8}, {47.3,32.4}, {35.6,32.1} } },
+        { x1 = 36.2, y1 = 20.6, x2 = 48.2, y2 = 32.6, cx = 40.9, cy = 26.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\giant_webwood_spider_forever_1", poly = { {37.0,21.4}, {41.4,23.1}, {47.4,23.4}, {47.4,27.4}, {44.5,27.4}, {42.1,31.1}, {37.4,31.8} } },
     },
     ["Giant Wetlands Crocolisk"] = {
-        { x1 = 12.6, y1 = 14.9, x2 = 30.8, y2 = 32.0, cx = 20.0, cy = 21.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\giant_wetlands_crocolisk_1", poly = { {26.2,15.7}, {30.0,16.7}, {30.0,21.3}, {27.8,21.9}, {27.6,25.0}, {23.9,23.1}, {18.1,31.2}, {13.4,31.2}, {13.4,26.5}, {17.4,18.2} } },
+        { x1 = 11.9, y1 = 14.3, x2 = 30.0, y2 = 31.6, cx = 19.7, cy = 21.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\giant_wetlands_crocolisk_forever_1", poly = { {26.5,15.1}, {29.2,15.4}, {29.0,22.4}, {22.7,23.1}, {19.8,27.4}, {18.9,30.1}, {12.7,30.8}, {12.7,26.8}, {16.9,18.4}, {19.8,16.1}, {21.8,17.1}, {24.9,17.1} } },
+    },
+    ["Giggler"] = {
+        { x1 = 64.5, y1 = 21.5, x2 = 67.8, y2 = 25.7, cx = 66.1, cy = 24.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\giggler_1", poly = { {66.1,22.3}, {65.3,24.6}, {67.0,24.9} } },
+        { x1 = 64.7, y1 = 14.2, x2 = 68.4, y2 = 19.3, cx = 66.7, cy = 17.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\giggler_2", poly = { {66.6,15.0}, {65.5,18.5}, {67.6,17.6} } },
+        { x1 = 55.7, y1 = 5.5, x2 = 59.4, y2 = 10.3, cx = 57.5, cy = 7.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\giggler_3", poly = { {57.1,6.3}, {56.5,8.9}, {58.0,9.5}, {58.6,6.9} } },
+        { x1 = 48.8, y1 = 3.2, x2 = 51.8, y2 = 7.1, cx = 50.6, cy = 5.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\giggler_4", poly = { {49.6,4.0}, {50.8,6.3}, {51.0,4.9} } },
+    },
+    ["Githyiss the Vile"] = {
+        { x1 = 54.0, y1 = 20.9, x2 = 59.6, y2 = 29.6, cx = 56.7, cy = 25.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\githyiss_the_vile_1", poly = { {55.5,21.7}, {58.1,22.1}, {58.8,28.8}, {54.8,26.8} } },
+    },
+    ["Glassweb Spider"] = {
+        { x1 = 56.0, y1 = 29.3, x2 = 74.1, y2 = 60.3, cx = 65.5, cy = 51.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\glassweb_spider_1", poly = { {65.5,30.1}, {70.4,31.1}, {73.3,38.8}, {71.3,41.8}, {71.7,48.8}, {70.2,56.2}, {67.3,56.2}, {65.0,59.5}, {62.4,59.5}, {60.1,56.2}, {56.8,55.2}, {56.8,50.2}, {61.5,48.2}, {64.1,44.1}, {64.1,39.1}, {62.6,32.8} } },
+        { x1 = 68.9, y1 = 11.2, x2 = 78.1, y2 = 21.2, cx = 73.7, cy = 15.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\glassweb_spider_2", poly = { {73.5,12.0}, {76.4,12.4}, {77.3,17.7}, {71.7,20.4}, {69.7,13.7} } },
+        { x1 = 56.0, y1 = 65.1, x2 = 69.8, y2 = 83.7, cx = 62.3, cy = 71.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\glassweb_spider_3", poly = { {62.1,65.9}, {68.6,66.6}, {69.0,70.9}, {67.0,73.9}, {67.0,82.9}, {64.1,82.6}, {61.0,77.3}, {59.9,77.3}, {57.7,73.9}, {56.8,73.9}, {56.8,69.9} } },
+    },
+    ["Gloomrise Hatchling"] = {
+        { x1 = 29.9, y1 = 3.9, x2 = 36.9, y2 = 15.2, cx = 33.4, cy = 10.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\gloomrise_hatchling_1", poly = { {30.7,4.7}, {35.2,5.4}, {36.1,11.7}, {31.2,14.4} } },
+    },
+    ["Gloomrise Soldier"] = {
+        { x1 = 55.1, y1 = 89.2, x2 = 62.0, y2 = 99.1, cx = 58.9, cy = 93.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\gloomrise_soldier_1", poly = { {55.9,90.0}, {61.2,92.6}, {61.0,98.3}, {57.7,98.0} } },
+    },
+    ["Gloomrise Spinner"] = {
+        { x1 = 54.4, y1 = 88.5, x2 = 61.8, y2 = 98.8, cx = 57.8, cy = 93.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\gloomrise_spinner_1", poly = { {56.3,89.3}, {59.2,89.3}, {61.0,98.0}, {55.2,95.3} } },
+    },
+    ["Gorefang"] = {
+        { x1 = 57.2, y1 = 4.1, x2 = 61.9, y2 = 9.7, cx = 59.5, cy = 6.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\gorefang_1", poly = { {59.0,4.9}, {58.0,8.6}, {60.1,8.9}, {61.1,5.2} } },
+        { x1 = 43.7, y1 = 12.9, x2 = 53.8, y2 = 28.6, cx = 48.8, cy = 16.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\gorefang_2", poly = { {45.7,13.7}, {52.8,14.4}, {53.0,19.1}, {50.8,19.1}, {47.9,23.4}, {47.9,27.8}, {44.5,27.4}, {45.7,21.4} } },
     },
     ["Goretusk"] = {
-        { x1 = 56.0, y1 = 39.9, x2 = 64.2, y2 = 52.5, cx = 60.3, cy = 45.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\goretusk_1", poly = { {58.3,40.7}, {63.4,43.5}, {62.2,51.7}, {58.1,50.8}, {56.8,41.6} } },
-        { x1 = 27.7, y1 = 19.6, x2 = 59.8, y2 = 87.1, cx = 45.3, cy = 59.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\goretusk_2", poly = { {40.1,20.4}, {43.0,20.4}, {44.8,24.1}, {44.1,26.4}, {44.1,36.5}, {50.8,49.5}, {50.8,56.2}, {59.0,57.2}, {55.9,70.9}, {53.5,70.9}, {51.9,66.6}, {44.1,66.6}, {41.4,69.6}, {39.2,69.6}, {38.8,76.6}, {36.5,77.6}, {36.5,86.3}, {33.2,86.3}, {33.0,83.6}, {29.6,83.3}, {28.5,79.3}, {31.2,68.9}, {33.6,68.6}, {33.6,59.2}, {33.0,55.2}, {39.6,55.5}, {39.9,45.5}, {39.0,43.5}, {34.3,42.5}, {31.2,31.1}, {36.1,22.4}, {39.6,22.4} } },
+        { x1 = 36.4, y1 = 32.6, x2 = 56.3, y2 = 65.3, cx = 46.4, cy = 57.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\goretusk_forever_1", poly = { {40.5,33.4}, {45.0,35.5}, {45.7,39.8}, {48.1,43.8}, {49.4,51.5}, {52.6,56.2}, {55.2,56.2}, {55.5,60.9}, {48.3,63.2}, {47.4,64.5}, {42.8,63.9}, {42.5,62.5}, {39.9,58.5}, {40.1,53.8}, {42.1,50.8}, {42.1,46.2}, {39.4,42.1}, {37.2,41.8} } },
     },
     ["Gray Bear"] = {
-        { x1 = 51.3, y1 = 3.9, x2 = 72.3, y2 = 41.3, cx = 61.3, cy = 16.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\gray_bear_1", poly = { {53.7,4.7}, {56.8,4.7}, {58.1,7.7}, {61.7,7.7}, {61.9,6.7}, {64.1,4.7}, {67.5,4.7}, {67.9,6.7}, {71.5,6.7}, {71.5,12.7}, {69.5,13.7}, {68.6,36.8}, {66.1,40.5}, {58.1,39.8}, {57.9,36.5}, {55.9,36.1}, {54.8,21.1}, {53.0,20.7}, {52.1,15.4} } },
-        { x1 = 13.9, y1 = 34.0, x2 = 32.0, y2 = 55.0, cx = 24.2, cy = 45.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\gray_bear_2", poly = { {26.1,34.8}, {29.0,35.5}, {28.3,39.1}, {28.3,45.2}, {31.2,45.5}, {31.2,51.2}, {28.3,51.2}, {27.8,49.5}, {20.9,49.5}, {20.5,50.2}, {20.5,54.2}, {17.6,54.2}, {15.6,51.5}, {14.7,42.5}, {21.2,41.8}, {21.4,36.5}, {25.4,36.5} } },
+        { x1 = 52.2, y1 = 3.9, x2 = 72.3, y2 = 40.6, cx = 61.3, cy = 18.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\gray_bear_forever_1", poly = { {62.1,4.7}, {71.5,6.0}, {70.6,13.4}, {69.0,15.7}, {69.5,29.4}, {68.2,31.4}, {68.2,35.8}, {65.5,39.8}, {56.3,34.8}, {54.1,30.8}, {54.3,22.1}, {53.0,20.1}, {53.7,11.0}, {59.2,9.7} } },
+        { x1 = 13.9, y1 = 34.7, x2 = 32.6, y2 = 50.6, cx = 25.4, cy = 44.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\gray_bear_forever_2", poly = { {25.2,35.5}, {28.1,35.8}, {28.1,39.1}, {31.8,44.5}, {31.8,48.5}, {28.5,48.5}, {27.6,49.8}, {14.7,47.8}, {15.1,42.8}, {18.9,42.8}, {20.7,40.1}, {22.0,40.1} } },
     },
     ["Gray Forest Wolf"] = {
-        { x1 = 56.1, y1 = 53.7, x2 = 77.1, y2 = 74.3, cx = 69.0, cy = 64.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\gray_forest_wolf_1", poly = { {67.6,54.5}, {70.4,54.5}, {70.6,58.5}, {76.3,60.9}, {76.3,71.4}, {72.7,72.3}, {71.4,69.2}, {58.6,73.5}, {56.9,61.2}, {59.0,57.2}, {61.8,57.2}, {63.5,61.5}, {63.7,57.2} } },
+        { x1 = 55.8, y1 = 55.4, x2 = 78.5, y2 = 86.1, cx = 68.7, cy = 67.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\gray_forest_wolf_forever_1", poly = { {64.6,56.2}, {67.0,56.2}, {69.3,59.5}, {72.4,59.9}, {73.7,61.2}, {76.2,61.2}, {76.4,71.6}, {77.5,73.2}, {77.7,80.6}, {74.4,85.3}, {68.2,83.3}, {68.2,78.3}, {64.6,72.9}, {57.2,71.9}, {56.6,61.9}, {61.2,61.2} } },
     },
     ["Gray Fox"] = {
-        { x1 = 10.4, y1 = 24.4, x2 = 19.7, y2 = 56.7, cx = 15.0, cy = 50.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\gray_fox_1", poly = { {15.9,25.2}, {12.3,29.6}, {11.2,33.1}, {11.5,50.8}, {14.3,55.9}, {17.0,55.5}, {18.9,51.3}, {18.2,49.0}, {15.3,46.4}, {14.4,42.7}, {14.3,35.0}, {17.8,28.7} } },
+        { x1 = 8.8, y1 = 28.3, x2 = 14.8, y2 = 37.9, cx = 11.4, cy = 35.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\gray_fox_1", poly = { {11.4,29.1}, {14.0,29.1}, {12.5,37.1}, {9.6,36.1} } },
+        { x1 = 12.1, y1 = 47.0, x2 = 19.7, y2 = 60.0, cx = 16.8, cy = 51.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\gray_fox_2", poly = { {15.6,47.8}, {18.3,47.8}, {18.9,52.2}, {16.0,56.2}, {15.4,59.2}, {12.9,59.2} } },
+        { x1 = 28.4, y1 = 60.4, x2 = 34.9, y2 = 67.7, cx = 31.6, cy = 63.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\gray_fox_3", poly = { {31.2,61.2}, {34.1,61.9}, {34.1,65.9}, {29.4,66.9}, {29.2,62.9} } },
     },
     ["Great Goretusk"] = {
-        { x1 = 47.0, y1 = 36.6, x2 = 58.5, y2 = 46.4, cx = 50.5, cy = 40.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\great_goretusk_1", poly = { {51.7,37.4}, {57.5,38.4}, {57.7,42.7}, {52.8,42.1}, {52.6,45.6}, {47.8,45.6}, {47.8,38.7} } },
-        { x1 = 2.1, y1 = 35.0, x2 = 40.7, y2 = 91.8, cx = 26.9, cy = 71.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\great_goretusk_2", poly = { {12.9,35.8}, {15.8,35.8}, {16.5,38.1}, {19.2,38.1}, {21.4,36.5}, {21.4,41.5}, {18.0,48.8}, {18.0,52.2}, {22.7,56.5}, {27.8,58.9}, {34.5,58.2}, {37.2,62.9}, {37.2,70.2}, {39.9,71.6}, {39.0,78.6}, {35.9,78.6}, {35.2,76.9}, {33.0,76.9}, {29.4,83.3}, {17.6,82.6}, {18.0,74.6}, {14.7,73.9}, {11.8,80.9}, {9.6,82.3}, {9.4,89.3}, {6.0,89.3}, {5.8,91.0}, {2.9,91.0}, {2.9,79.3}, {8.5,76.9}, {9.8,68.9}, {13.6,69.2}, {14.5,65.6}, {16.9,66.9}, {19.8,66.9}, {21.8,65.2}, {21.8,61.9}, {18.3,61.2}, {17.4,57.5}, {13.6,57.5}, {12.7,59.2}, {8.5,57.2}, {9.6,40.8} } },
-        { x1 = 33.5, y1 = 5.6, x2 = 50.9, y2 = 30.9, cx = 43.0, cy = 13.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\great_goretusk_3", poly = { {45.0,6.4}, {47.9,6.7}, {47.4,22.7}, {48.1,24.7}, {49.9,24.7}, {50.1,30.1}, {42.3,30.1}, {42.3,23.4}, {39.2,23.1}, {39.2,16.1}, {34.3,15.7}, {35.0,9.7}, {39.9,9.7}, {40.1,7.4}, {44.8,7.4} } },
+        { x1 = 50.0, y1 = 65.1, x2 = 57.4, y2 = 72.0, cx = 54.0, cy = 68.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\great_goretusk_forever_1", poly = { {53.9,65.9}, {55.9,65.9}, {56.6,69.9}, {51.2,71.2}, {50.8,67.2} } },
+        { x1 = 56.2, y1 = 46.4, x2 = 63.6, y2 = 70.4, cx = 59.3, cy = 50.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\great_goretusk_forever_2", poly = { {57.0,47.2}, {61.7,49.2}, {61.0,53.5}, {61.0,62.5}, {62.8,65.2}, {62.6,69.6}, {59.9,68.9}, {59.9,63.9}, {57.7,60.5} } },
     },
     ["Greater Duskbat"] = {
-        { x1 = 37.1, y1 = 36.3, x2 = 72.7, y2 = 68.4, cx = 56.6, cy = 55.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\greater_duskbat_1", poly = { {59.7,37.1}, {64.6,39.5}, {66.8,54.8}, {71.7,54.8}, {71.9,59.2}, {70.4,59.9}, {70.4,64.5}, {58.8,64.2}, {52.1,67.6}, {51.0,61.5}, {45.7,59.9}, {45.0,54.8}, {37.9,54.5}, {38.1,50.2}, {45.9,50.2}, {46.3,42.1}, {52.3,47.2}, {58.6,47.2} } },
+        { x1 = 33.7, y1 = 35.3, x2 = 73.2, y2 = 69.4, cx = 60.1, cy = 54.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\greater_duskbat_forever_1", poly = { {62.4,36.1}, {65.0,36.8}, {65.7,46.5}, {71.5,54.2}, {71.3,60.2}, {72.4,61.9}, {72.4,66.6}, {64.6,65.6}, {63.5,63.9}, {60.1,63.9}, {53.7,68.6}, {53.0,65.6}, {50.3,61.5}, {45.4,61.5}, {44.8,57.9}, {42.1,53.8}, {38.5,53.8}, {35.9,49.2}, {34.5,49.2}, {34.7,44.8}, {38.1,44.8}, {39.4,46.8}, {42.5,46.8}, {48.3,41.8}, {51.0,45.8}, {56.1,46.2}, {58.8,42.1}, {58.8,40.1} } },
+    },
+    ["Greater Firebird"] = {
+        { x1 = 46.6, y1 = 28.6, x2 = 67.8, y2 = 41.9, cx = 57.2, cy = 35.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\greater_firebird_1", poly = { {53.7,29.4}, {60.1,31.8}, {62.6,35.5}, {64.4,35.5}, {67.0,41.1}, {55.7,41.1}, {54.1,38.8}, {51.0,38.8}, {48.6,39.8}, {47.4,31.8}, {52.1,31.8} } },
     },
     ["Greater Fleshripper"] = {
-        { x1 = 23.6, y1 = 38.5, x2 = 29.3, y2 = 47.6, cx = 26.7, cy = 41.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\greater_fleshripper_1", poly = { {25.3,39.3}, {28.5,39.9}, {27.3,46.8}, {24.4,46.5} } },
-        { x1 = 55.5, y1 = 44.1, x2 = 66.3, y2 = 68.2, cx = 60.9, cy = 60.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\greater_fleshripper_2", poly = { {60.2,44.9}, {63.0,44.9}, {64.5,48.4}, {65.5,64.9}, {57.1,67.4}, {56.3,57.1} } },
+        { x1 = 55.1, y1 = 43.7, x2 = 67.8, y2 = 68.0, cx = 61.7, cy = 55.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\greater_fleshripper_forever_1", poly = { {62.1,44.5}, {64.8,44.5}, {64.8,50.5}, {66.8,53.5}, {67.0,57.9}, {57.0,67.2}, {55.9,55.2}, {58.6,51.2}, {59.5,45.8} } },
+    },
+    ["Greater Plainstrider"] = {
+        { x1 = 45.7, y1 = 8.9, x2 = 58.0, y2 = 35.9, cx = 51.9, cy = 24.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\greater_plainstrider_1", poly = { {48.8,9.7}, {51.4,9.7}, {51.9,15.1}, {55.5,20.4}, {57.2,21.1}, {57.2,25.1}, {55.7,27.4}, {55.7,33.4}, {49.7,35.1}, {47.2,31.4}, {46.5,23.1}, {47.9,21.1}, {47.9,14.0} } },
     },
     ["Greater Tarantula"] = {
-        { x1 = 40.1, y1 = 33.2, x2 = 58.8, y2 = 51.7, cx = 50.7, cy = 41.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\greater_tarantula_1", poly = { {45.2,34.0}, {53.6,34.0}, {58.0,38.9}, {58.0,49.1}, {54.0,50.0}, {53.6,47.2}, {52.7,50.9}, {49.7,50.9}, {45.6,47.2}, {43.0,40.4}, {40.9,40.4}, {40.9,36.1}, {44.0,36.1}, {44.4,38.9} } },
+        { x1 = 43.1, y1 = 32.6, x2 = 54.5, y2 = 50.0, cx = 48.8, cy = 41.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\greater_tarantula_forever_1", poly = { {45.0,33.4}, {49.9,34.1}, {53.7,40.5}, {52.3,49.2}, {45.0,47.2}, {43.9,40.8} } },
     },
     ["Greater Thunderhawk"] = {
-        { x1 = 41.5, y1 = 71.3, x2 = 51.1, y2 = 86.0, cx = 46.5, cy = 76.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\greater_thunderhawk_1", poly = { {43.5,72.1}, {50.3,74.3}, {48.9,85.2}, {42.3,83.9} } },
+        { x1 = 41.1, y1 = 70.8, x2 = 50.9, y2 = 85.4, cx = 46.0, cy = 78.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\greater_thunderhawk_forever_1", poly = { {45.4,71.6}, {50.1,74.9}, {49.9,82.3}, {42.8,84.6}, {41.9,77.6} } },
     },
     ["Green Recluse"] = {
-        { x1 = 47.7, y1 = 14.3, x2 = 78.3, y2 = 29.8, cx = 71.0, cy = 23.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\green_recluse_1", poly = { {49.5,15.1}, {77.3,19.1}, {77.5,24.7}, {72.4,29.0}, {59.7,23.7}, {55.0,25.9}, {48.5,20.6} } },
-        { x1 = 5.7, y1 = 34.0, x2 = 17.4, y2 = 76.9, cx = 11.8, cy = 55.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\green_recluse_2", poly = { {6.5,39.4}, {7.6,34.8}, {11.2,35.7}, {13.3,44.4}, {16.6,64.7}, {16.2,76.1}, {13.1,76.1}, {8.8,57.6} } },
+        { x1 = 47.5, y1 = 13.6, x2 = 78.5, y2 = 29.9, cx = 71.8, cy = 23.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\green_recluse_forever_1", poly = { {48.3,14.4}, {58.4,17.1}, {63.5,17.1}, {70.8,15.1}, {72.8,18.1}, {77.5,17.7}, {77.7,22.1}, {74.6,28.8}, {69.5,29.1}, {66.4,24.1}, {58.8,24.4}, {48.8,20.4} } },
+        { x1 = 6.1, y1 = 32.0, x2 = 15.7, y2 = 70.7, cx = 12.3, cy = 48.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\green_recluse_forever_2", poly = { {9.6,32.8}, {12.0,33.1}, {11.8,42.8}, {14.9,47.5}, {14.9,51.2}, {13.6,53.2}, {13.1,57.2}, {13.1,64.5}, {14.0,65.9}, {14.0,69.9}, {11.1,69.6}, {11.1,63.2}, {9.6,60.9}, {9.6,48.2}, {6.9,39.1}, {6.9,34.8} } },
+    },
+    ["Gretheer"] = {
+        { x1 = 57.3, y1 = 58.1, x2 = 65.4, y2 = 70.0, cx = 61.2, cy = 65.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\gretheer_1", poly = { {60.1,58.9}, {64.6,61.5}, {62.8,69.2}, {58.1,67.9} } },
+        { x1 = 25.7, y1 = 37.3, x2 = 51.8, y2 = 65.7, cx = 40.0, cy = 54.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\gretheer_2", poly = { {27.2,38.1}, {31.2,39.1}, {31.2,43.8}, {35.2,49.8}, {42.1,50.2}, {46.1,56.2}, {47.4,56.2}, {51.0,59.2}, {49.9,64.9}, {45.4,64.5}, {42.3,59.9}, {38.1,59.9}, {34.7,54.8}, {31.2,54.8}, {30.7,50.8}, {26.5,44.8} } },
+    },
+    ["Grizzled Black Bear"] = {
+        { x1 = 36.6, y1 = 49.0, x2 = 45.8, y2 = 70.0, cx = 41.6, cy = 62.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\grizzled_black_bear_1", poly = { {38.5,49.8}, {44.5,54.2}, {45.0,63.2}, {41.0,69.2}, {38.1,68.6}, {38.5,57.2}, {37.4,55.2} } },
+        { x1 = 65.6, y1 = 43.7, x2 = 70.5, y2 = 52.0, cx = 67.8, cy = 48.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\grizzled_black_bear_2", poly = { {66.4,44.5}, {68.6,44.8}, {69.7,51.2}, {66.4,49.8} } },
+        { x1 = 72.3, y1 = 46.7, x2 = 79.2, y2 = 58.3, cx = 75.6, cy = 54.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\grizzled_black_bear_3", poly = { {73.3,47.5}, {77.5,48.5}, {78.4,57.5}, {73.1,57.2} } },
+    },
+    ["Grizzled Ironfur Bear"] = {
+        { x1 = 47.8, y1 = 42.7, x2 = 64.1, y2 = 54.3, cx = 52.3, cy = 47.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\grizzled_ironfur_bear_1", poly = { {51.0,43.5}, {61.7,47.5}, {63.3,53.5}, {49.0,50.2}, {48.6,45.2} } },
+        { x1 = 66.2, y1 = 54.4, x2 = 77.0, y2 = 66.0, cx = 70.7, cy = 60.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\grizzled_ironfur_bear_2", poly = { {73.5,55.2}, {76.2,55.5}, {73.7,63.9}, {69.5,65.2}, {67.0,62.9}, {67.0,56.9}, {72.4,56.9} } },
+    },
+    ["Grizzled Thistle Bear"] = {
+        { x1 = 34.4, y1 = 66.8, x2 = 46.2, y2 = 90.1, cx = 40.3, cy = 83.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\grizzled_thistle_bear_1", poly = { {36.5,67.6}, {40.1,67.9}, {40.1,72.9}, {43.0,77.3}, {45.0,78.9}, {45.4,86.3}, {44.5,86.3}, {42.5,89.3}, {35.2,87.0} } },
+    },
+    ["Groddoc Ape"] = {
+        { x1 = 47.1, y1 = 44.7, x2 = 60.9, y2 = 64.0, cx = 56.7, cy = 54.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\groddoc_ape_1", poly = { {47.9,45.5}, {51.4,47.2}, {53.2,49.8}, {60.1,52.2}, {59.5,63.2}, {55.9,62.9}, {55.9,58.9}, {50.8,51.2}, {47.9,49.8} } },
     },
     ["Groddoc Thunderer"] = {
-        { x1 = 35.1, y1 = 3.9, x2 = 52.7, y2 = 37.6, cx = 42.7, cy = 19.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\groddoc_thunderer_1", poly = { {42.1,4.7}, {45.0,4.7}, {45.4,6.0}, {46.1,8.4}, {46.1,15.7}, {47.9,20.4}, {47.9,23.1}, {51.7,24.1}, {51.9,33.8}, {47.0,36.8}, {47.0,31.1}, {44.3,30.8}, {43.9,26.4}, {41.2,24.1}, {35.9,24.1}, {35.9,19.4}, {37.9,19.4}, {38.3,18.7} } },
+        { x1 = 37.7, y1 = 3.9, x2 = 52.7, y2 = 37.9, cx = 42.5, cy = 20.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\groddoc_thunderer_forever_1", poly = { {41.9,4.7}, {44.5,4.7}, {45.0,8.0}, {44.8,16.1}, {50.6,25.8}, {51.9,25.8}, {51.9,31.1}, {49.9,37.1}, {47.4,37.1}, {47.4,31.4}, {44.1,26.4}, {42.1,26.1}, {38.5,21.4}, {39.0,11.0}, {41.9,6.7} } },
+    },
+    ["Grunter"] = {
+        { x1 = 50.2, y1 = 18.3, x2 = 64.7, y2 = 34.9, cx = 56.5, cy = 27.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\grunter_1", poly = { {60.6,19.1}, {63.5,19.4}, {63.9,28.8}, {60.8,28.8}, {58.1,32.8}, {55.5,34.1}, {51.2,33.8}, {51.0,29.8}, {51.9,28.4}, {51.9,24.4} } },
+    },
+    ["Hayoc"] = {
+        { x1 = 58.9, y1 = 55.4, x2 = 69.8, y2 = 71.7, cx = 63.9, cy = 65.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\hayoc_1", poly = { {64.6,56.2}, {67.5,56.2}, {67.5,63.5}, {69.0,65.9}, {67.7,70.9}, {63.7,70.9}, {59.7,66.9}, {60.6,59.5} } },
+    },
+    ["Head Scratcher"] = {
+        { x1 = 31.0, y1 = 68.1, x2 = 38.4, y2 = 80.4, cx = 34.8, cy = 74.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\head_scratcher_1", poly = { {32.7,68.9}, {37.6,69.9}, {37.6,75.6}, {34.5,79.6}, {31.8,79.6} } },
+    },
+    ["Hecklefang Hyena"] = {
+        { x1 = 37.3, y1 = 3.9, x2 = 66.1, y2 = 49.6, cx = 51.0, cy = 26.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\hecklefang_hyena_1", poly = { {53.7,4.7}, {65.3,4.7}, {65.3,8.0}, {62.4,12.4}, {62.4,19.4}, {63.9,21.7}, {64.8,28.1}, {62.6,32.1}, {62.6,39.5}, {63.5,42.8}, {60.8,42.8}, {57.9,47.2}, {54.8,48.8}, {48.8,47.2}, {47.0,44.5}, {43.4,44.5}, {40.3,39.1}, {38.1,26.1}, {38.8,17.4}, {42.8,15.1}, {46.8,15.1} } },
+    },
+    ["Hecklefang Snarler"] = {
+        { x1 = 42.0, y1 = 43.0, x2 = 52.7, y2 = 62.3, cx = 47.3, cy = 52.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\hecklefang_snarler_1", poly = { {45.9,43.8}, {48.6,43.8}, {48.8,46.8}, {51.9,50.8}, {51.0,61.5}, {43.4,58.9}, {42.8,51.2}, {45.9,46.8} } },
+    },
+    ["Hecklefang Stalker"] = {
+        { x1 = 41.7, y1 = 70.1, x2 = 51.8, y2 = 89.4, cx = 46.8, cy = 79.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\hecklefang_stalker_1", poly = { {45.0,70.9}, {50.1,73.6}, {51.0,81.6}, {45.9,88.6}, {43.2,88.6}, {42.5,73.9} } },
+    },
+    ["High Plains Buzzard"] = {
+        { x1 = 22.4, y1 = 33.3, x2 = 41.3, y2 = 74.4, cx = 28.4, cy = 63.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\high_plains_buzzard_1", poly = { {27.8,34.1}, {32.1,34.8}, {35.0,39.5}, {40.5,38.8}, {39.9,47.8}, {35.9,48.8}, {32.7,54.2}, {32.7,61.2}, {36.5,66.6}, {35.2,73.6}, {31.0,69.6}, {23.6,68.9}, {23.2,61.5}, {24.3,57.5}, {26.1,54.8}, {25.8,47.5}, {27.8,44.5} } },
+    },
+    ["Highland Fleshstalker"] = {
+        { x1 = 42.4, y1 = 56.4, x2 = 57.8, y2 = 86.4, cx = 52.5, cy = 66.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\highland_fleshstalker_1", poly = { {48.3,57.2}, {51.4,57.5}, {54.1,61.9}, {56.6,61.9}, {57.0,68.9}, {52.8,72.2}, {49.9,76.6}, {49.9,83.6}, {46.5,85.6}, {43.2,83.6}, {43.2,77.9}, {43.4,75.6}, {47.9,69.9} } },
+    },
+    ["Highland Lashtail"] = {
+        { x1 = 27.0, y1 = 14.9, x2 = 37.3, y2 = 25.9, cx = 31.3, cy = 20.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\highland_lashtail_1", poly = { {28.3,15.7}, {35.6,19.1}, {36.5,25.1}, {27.8,23.1} } },
+        { x1 = 48.0, y1 = 14.3, x2 = 64.1, y2 = 36.9, cx = 57.9, cy = 25.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\highland_lashtail_2", poly = { {48.8,15.1}, {51.4,15.1}, {54.8,20.1}, {56.3,20.1}, {58.1,21.4}, {63.3,21.1}, {58.8,36.1}, {55.7,35.8}, {55.7,29.8}, {51.0,22.7}, {49.4,22.4} } },
+    },
+    ["Highland Lurker"] = {
+        { x1 = 46.0, y1 = 52.0, x2 = 51.6, y2 = 64.0, cx = 48.9, cy = 59.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\highland_lurker_1", poly = { {47.9,52.8}, {50.8,53.2}, {50.8,63.2}, {46.8,61.2} } },
+    },
+    ["Highland Raptor"] = {
+        { x1 = 32.4, y1 = 17.3, x2 = 43.6, y2 = 27.6, cx = 37.8, cy = 24.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\highland_raptor_1", poly = { {33.4,18.1}, {35.9,18.1}, {38.1,21.4}, {42.5,21.4}, {42.8,25.4}, {36.5,26.8}, {33.9,22.1}, {33.2,22.1} } },
+        { x1 = 47.8, y1 = 17.6, x2 = 58.9, y2 = 39.6, cx = 53.4, cy = 27.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\highland_raptor_2", poly = { {49.4,18.4}, {58.1,21.1}, {57.9,38.8}, {54.8,38.1}, {54.3,35.8}, {51.4,31.4}, {48.6,31.4} } },
+    },
+    ["Highland Razormaw"] = {
+        { x1 = 31.9, y1 = 13.6, x2 = 37.8, y2 = 22.5, cx = 34.9, cy = 16.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\highland_razormaw_1", poly = { {33.0,14.4}, {37.0,15.1}, {36.3,21.7}, {32.7,19.7} } },
+        { x1 = 63.1, y1 = 23.3, x2 = 73.4, y2 = 38.9, cx = 67.8, cy = 29.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\highland_razormaw_2", poly = { {66.8,24.1}, {72.6,27.8}, {69.7,38.1}, {66.4,38.1}, {63.9,31.4}, {63.9,27.8} } },
+    },
+    ["Highland Scytheclaw"] = {
+        { x1 = 28.4, y1 = 10.9, x2 = 39.3, y2 = 24.9, cx = 34.5, cy = 17.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\highland_scytheclaw_1", poly = { {29.2,11.7}, {38.1,15.4}, {38.5,24.1}, {33.4,23.1}, {29.2,15.7} } },
+        { x1 = 48.9, y1 = 17.6, x2 = 63.2, y2 = 36.6, cx = 57.6, cy = 24.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\highland_scytheclaw_2", poly = { {49.7,18.4}, {54.8,20.4}, {58.8,20.4}, {61.0,18.4}, {62.4,29.8}, {59.2,33.8}, {58.8,35.8}, {56.3,35.8}, {56.3,30.1}, {53.7,26.1}, {49.9,23.1} } },
+    },
+    ["Highland Spider"] = {
+        { x1 = 46.0, y1 = 52.7, x2 = 53.8, y2 = 68.4, cx = 49.4, cy = 57.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\highland_spider_1", poly = { {47.2,53.5}, {51.9,56.2}, {53.0,67.6}, {49.7,65.6}, {46.8,57.9} } },
+    },
+    ["Highland Strider"] = {
+        { x1 = 19.9, y1 = 14.6, x2 = 33.1, y2 = 28.2, cx = 27.1, cy = 19.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\highland_strider_1", poly = { {26.3,15.4}, {31.6,17.4}, {32.3,24.1}, {25.4,24.1}, {23.6,26.8}, {20.9,27.4}, {20.7,23.1}, {23.2,19.4}, {23.2,17.7} } },
+        { x1 = 16.6, y1 = 31.0, x2 = 35.3, y2 = 44.6, cx = 22.5, cy = 37.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\highland_strider_2", poly = { {17.4,31.8}, {25.2,33.1}, {30.5,33.1}, {31.2,32.1}, {34.3,32.1}, {34.5,36.1}, {31.2,37.5}, {27.4,37.5}, {23.8,43.8}, {21.4,43.8}, {20.9,42.1}, {17.6,37.8} } },
+        { x1 = 37.3, y1 = 70.4, x2 = 46.2, y2 = 85.1, cx = 43.2, cy = 80.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\highland_strider_3", poly = { {38.8,71.2}, {41.0,71.6}, {41.0,73.6}, {44.1,78.3}, {45.4,78.3}, {45.0,84.3}, {41.0,81.3}, {41.0,79.6}, {38.1,75.3} } },
+        { x1 = 32.2, y1 = 23.3, x2 = 79.2, y2 = 67.7, cx = 63.6, cy = 44.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\highland_strider_4", poly = { {68.2,24.1}, {70.8,24.1}, {73.1,27.4}, {77.7,27.4}, {78.4,31.4}, {74.2,37.1}, {74.2,43.8}, {75.5,45.8}, {75.5,49.8}, {72.4,49.8}, {69.0,54.8}, {68.6,57.5}, {65.7,57.5}, {64.4,55.5}, {57.9,55.2}, {57.0,53.8}, {52.3,53.8}, {48.6,59.5}, {48.6,66.6}, {42.8,66.9}, {42.8,65.6}, {39.4,60.5}, {38.1,60.5}, {34.5,54.5}, {33.0,54.2}, {34.3,46.8}, {37.9,41.8}, {38.1,40.1}, {40.5,36.8}, {43.2,36.8}, {46.5,31.1}, {49.0,31.1}, {52.3,36.5}, {56.8,36.5}, {57.9,34.8}, {64.4,33.4}, {67.9,28.1} } },
+    },
+    ["Highland Thrasher"] = {
+        { x1 = 26.4, y1 = 50.0, x2 = 43.8, y2 = 74.4, cx = 32.3, cy = 61.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\highland_thrasher_1", poly = { {27.6,50.8}, {33.4,51.8}, {35.0,57.9}, {37.6,61.9}, {43.0,63.2}, {41.0,73.6}, {33.4,66.9}, {29.2,66.9}, {27.2,58.9} } },
+        { x1 = 31.5, y1 = 20.6, x2 = 49.1, y2 = 46.6, cx = 39.1, cy = 34.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\highland_thrasher_2", poly = { {35.0,21.4}, {37.4,21.4}, {39.4,24.4}, {40.5,24.4}, {41.4,27.4}, {44.1,31.4}, {48.3,32.1}, {45.7,41.5}, {42.8,41.5}, {39.9,45.8}, {37.2,45.8}, {37.2,42.8}, {34.5,38.8}, {32.3,38.1} } },
+        { x1 = 16.6, y1 = 42.0, x2 = 23.1, y2 = 57.0, cx = 20.0, cy = 46.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\highland_thrasher_3", poly = { {17.6,42.8}, {22.3,45.5}, {21.8,56.2}, {19.2,56.2}, {19.2,49.8}, {17.4,47.2} } },
+        { x1 = 51.1, y1 = 52.0, x2 = 64.9, y2 = 72.4, cx = 58.0, cy = 66.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\highland_thrasher_4", poly = { {53.7,52.8}, {56.6,53.2}, {56.6,57.9}, {60.1,63.2}, {64.1,63.5}, {64.1,67.2}, {58.1,71.2}, {54.1,71.6}, {54.1,64.5}, {51.9,61.2}, {51.9,55.2} } },
+    },
+    ["Highland Tortoise"] = {
+        { x1 = 45.7, y1 = 53.0, x2 = 52.7, y2 = 62.0, cx = 49.1, cy = 57.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\highland_tortoise_1", poly = { {47.0,53.8}, {51.9,56.2}, {51.4,61.2}, {46.5,58.5} } },
     },
     ["Highlands Ursera"] = {
-        { x1 = 40.9, y1 = 66.0, x2 = 46.2, y2 = 73.5, cx = 43.6, cy = 68.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\highlands_ursera_1", poly = { {42.3,66.8}, {45.4,66.8}, {44.6,72.7}, {41.7,72.7} } },
-        { x1 = 47.3, y1 = 53.4, x2 = 60.0, y2 = 66.4, cx = 52.3, cy = 63.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\highlands_ursera_2", poly = { {56.6,54.2}, {59.2,54.5}, {59.2,58.9}, {57.9,59.2}, {57.9,65.2}, {50.1,65.6}, {50.1,61.5}, {48.1,60.9}, {48.8,56.2}, {51.4,56.2}, {52.3,60.9}, {56.1,60.9} } },
+        { x1 = 40.6, y1 = 52.4, x2 = 60.9, y2 = 73.4, cx = 52.6, cy = 59.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\highlands_ursera_1", poly = { {57.2,53.2}, {59.9,53.5}, {60.1,61.2}, {55.2,65.2}, {47.9,65.2}, {44.3,70.6}, {44.1,72.6}, {41.4,71.9}, {42.5,66.6}, {45.0,62.9}, {45.0,57.2}, {47.2,57.2}, {49.4,53.8}, {56.1,54.2} } },
+    },
+    ["Hulking Mountain Lion"] = {
+        { x1 = 35.3, y1 = 17.3, x2 = 46.9, y2 = 33.6, cx = 41.9, cy = 24.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\hulking_mountain_lion_1", poly = { {43.2,18.1}, {46.1,18.4}, {45.0,31.8}, {40.5,32.8}, {36.1,19.1}, {38.3,20.4}, {41.6,20.4} } },
+    },
+    ["Humar The Pridelord"] = {
+        { x1 = 60.5, y1 = 30.5, x2 = 64.8, y2 = 37.0, cx = 62.6, cy = 33.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\humar_the_pridelord_1", poly = { {61.3,33.6}, {61.3,35.9}, {62.2,36.2}, {64.0,34.5}, {64.0,32.1}, {61.7,31.3} } },
+    },
+    ["Hungry Crocolisk"] = {
+        { x1 = 44.2, y1 = 68.5, x2 = 48.3, y2 = 74.5, cx = 46.2, cy = 70.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\hungry_crocolisk_1", poly = { {45.2,69.3}, {45.0,72.5}, {46.9,73.7}, {47.5,69.9} } },
+    },
+    ["Hyjal Bear"] = {
+        { x1 = 48.6, y1 = 86.8, x2 = 53.6, y2 = 94.8, cx = 51.3, cy = 89.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\hyjal_bear_1", poly = { {50.1,87.6}, {52.8,87.6}, {51.9,94.0}, {49.4,93.3} } },
+        { x1 = 54.9, y1 = 60.7, x2 = 88.6, y2 = 91.4, cx = 65.3, cy = 75.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\hyjal_bear_2", poly = { {57.9,61.5}, {60.6,61.5}, {62.1,63.9}, {64.8,63.9}, {66.6,66.6}, {69.3,66.6}, {72.6,69.6}, {76.6,69.6}, {78.4,66.9}, {83.5,66.9}, {86.0,70.6}, {87.8,70.6}, {87.8,73.9}, {81.3,74.9}, {77.7,80.3}, {69.3,83.6}, {65.3,83.6}, {62.4,88.3}, {57.7,90.6}, {57.2,85.3}, {55.7,82.3}, {57.9,68.6} } },
+    },
+    ["Hyjal Owl"] = {
+        { x1 = 15.7, y1 = 59.7, x2 = 38.9, y2 = 87.1, cx = 30.5, cy = 75.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\hyjal_owl_1", poly = { {17.6,60.5}, {24.3,62.9}, {24.5,64.2}, {27.2,68.2}, {30.3,68.2}, {32.3,65.2}, {38.1,65.9}, {37.4,82.6}, {31.2,86.3}, {26.7,81.3}, {23.4,81.3}, {22.5,75.6}, {19.6,71.2}, {16.5,69.6} } },
+        { x1 = 55.5, y1 = 79.8, x2 = 72.5, y2 = 93.1, cx = 65.9, cy = 83.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\hyjal_owl_2", poly = { {63.3,80.6}, {71.7,81.6}, {71.5,87.0}, {64.1,86.6}, {56.6,92.3}, {56.3,88.3}, {59.5,87.0} } },
+        { x1 = 63.3, y1 = 60.7, x2 = 72.7, y2 = 71.4, cx = 69.2, cy = 63.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\hyjal_owl_3", poly = { {68.2,61.5}, {71.5,61.5}, {71.9,65.6}, {70.2,65.6}, {67.0,70.6}, {64.1,69.9}, {64.6,65.9}, {65.3,65.9} } },
     },
     ["Ice Claw Bear"] = {
-        { x1 = 56.9, y1 = 48.5, x2 = 62.2, y2 = 55.1, cx = 59.5, cy = 52.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ice_claw_bear_1", poly = { {57.7,49.3}, {60.8,49.3}, {61.4,54.3}, {58.1,54.3} } },
-        { x1 = 22.4, y1 = 26.0, x2 = 45.8, y2 = 58.0, cx = 33.0, cy = 42.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ice_claw_bear_2", poly = { {41.9,26.8}, {45.0,26.8}, {45.0,30.8}, {40.1,30.8}, {39.2,31.8}, {39.2,44.5}, {36.5,48.5}, {34.3,48.5}, {33.2,52.2}, {24.3,57.2}, {24.1,49.2}, {23.2,48.5}, {23.2,43.8}, {25.6,43.8}, {34.1,28.1}, {39.2,28.1}, {39.4,27.1} } },
-        { x1 = 43.1, y1 = 39.7, x2 = 53.6, y2 = 66.4, cx = 48.8, cy = 62.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ice_claw_bear_3", poly = { {49.9,40.5}, {52.8,40.8}, {52.8,46.5}, {51.4,46.8}, {51.2,57.2}, {52.1,57.9}, {50.8,64.2}, {50.6,64.9}, {43.9,65.6}, {43.9,61.2}, {47.0,61.2}, {48.1,58.9}, {48.6,49.8}, {49.9,49.5} } },
+        { x1 = 22.6, y1 = 26.0, x2 = 45.8, y2 = 58.0, cx = 32.6, cy = 42.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ice_claw_bear_forever_1", poly = { {41.9,26.8}, {44.5,26.8}, {45.0,30.1}, {41.9,30.8}, {39.0,35.1}, {39.2,42.5}, {36.7,48.5}, {33.2,48.8}, {24.9,57.2}, {25.2,51.2}, {23.8,49.2}, {23.4,43.5}, {26.1,41.1}, {29.0,36.8}, {29.0,31.8}, {35.6,32.1}, {36.3,31.1}, {37.4,31.1}, {39.9,27.4} } },
+        { x1 = 42.2, y1 = 39.7, x2 = 53.6, y2 = 66.4, cx = 47.7, cy = 47.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ice_claw_bear_forever_2", poly = { {49.7,40.5}, {52.3,41.1}, {52.6,42.8}, {52.8,46.5}, {51.4,48.5}, {51.4,56.2}, {52.3,57.5}, {51.9,61.5}, {45.0,65.6}, {44.5,61.2}, {46.1,58.9}, {46.1,52.2}, {43.0,47.5}, {44.5,43.5}, {47.7,43.5} } },
+    },
+    ["Ironback"] = {
+        { x1 = 71.6, y1 = 40.3, x2 = 85.7, y2 = 96.8, cx = 76.5, cy = 87.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ironback_1", poly = { {80.8,41.1}, {83.5,41.1}, {84.9,45.2}, {81.7,57.9}, {81.7,64.9}, {79.1,70.2}, {79.1,76.3}, {80.6,78.6}, {80.2,90.6}, {78.4,90.6}, {75.3,95.3}, {72.6,96.0}, {72.4,88.6}, {74.8,81.6}, {74.6,72.9}, {75.5,58.9}, {76.6,58.9}, {79.7,54.2} } },
     },
     ["Ironbeak Hunter"] = {
-        { x1 = 35.7, y1 = 33.3, x2 = 47.1, y2 = 73.7, cx = 40.4, cy = 50.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ironbeak_hunter_1", poly = { {37.4,34.1}, {40.5,34.1}, {40.5,47.5}, {43.2,47.8}, {43.2,60.9}, {44.5,61.2}, {46.3,72.9}, {43.2,72.9}, {43.2,67.9}, {40.5,67.2}, {40.5,59.5}, {37.9,59.2}, {37.9,51.8}, {36.5,51.5}, {36.7,46.8}, {37.4,46.5} } },
+        { x1 = 35.5, y1 = 46.0, x2 = 46.9, y2 = 73.4, cx = 39.7, cy = 50.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ironbeak_hunter_forever_1", poly = { {36.5,46.8}, {43.0,47.8}, {42.5,59.2}, {46.1,65.9}, {45.9,72.6}, {43.2,72.6}, {43.2,70.9}, {40.5,66.9}, {40.5,62.2}, {37.2,57.2}, {36.3,57.2} } },
     },
     ["Ironbeak Owl"] = {
-        { x1 = 36.6, y1 = 67.1, x2 = 55.6, y2 = 91.1, cx = 44.8, cy = 79.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ironbeak_owl_1", poly = { {37.4,67.9}, {40.8,67.9}, {41.2,72.6}, {48.6,72.6}, {49.7,80.3}, {52.1,80.6}, {53.0,83.3}, {54.8,83.3}, {54.8,88.3}, {44.3,90.3}, {43.7,86.0}, {40.1,84.3}, {40.1,72.6}, {37.4,71.9} } },
+        { x1 = 39.5, y1 = 71.8, x2 = 55.6, y2 = 90.8, cx = 47.2, cy = 83.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ironbeak_owl_forever_1", poly = { {45.7,72.6}, {48.3,72.9}, {48.8,75.9}, {54.1,83.6}, {54.8,83.6}, {54.8,87.6}, {50.1,89.6}, {44.3,90.0}, {41.2,84.6}, {40.5,84.6}, {40.3,80.3}, {42.5,79.9}, {45.7,75.3} } },
     },
     ["Ironbeak Screecher"] = {
-        { x1 = 53.5, y1 = 5.6, x2 = 65.8, y2 = 24.2, cx = 62.1, cy = 14.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ironbeak_screecher_1", poly = { {54.6,6.4}, {57.5,6.7}, {57.7,12.4}, {64.1,13.0}, {65.0,23.4}, {61.9,23.4}, {61.2,16.7}, {56.6,16.4}, {56.6,11.4}, {54.3,11.0} } },
+        { x1 = 51.8, y1 = 5.6, x2 = 65.6, y2 = 28.6, cx = 59.0, cy = 18.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ironbeak_screecher_forever_1", poly = { {54.8,6.4}, {57.2,6.7}, {57.2,8.7}, {62.1,16.1}, {64.8,16.1}, {64.8,23.4}, {57.9,23.1}, {54.8,27.8}, {52.6,27.8}, {54.8,18.7}, {54.8,11.7}, {54.3,11.0} } },
     },
     ["Ironfur Bear"] = {
-        { x1 = 52.9, y1 = 33.0, x2 = 89.9, y2 = 64.0, cx = 78.5, cy = 41.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ironfur_bear_1", poly = { {74.6,33.8}, {78.0,34.8}, {89.1,34.8}, {89.1,46.2}, {78.0,48.5}, {72.6,48.5}, {67.5,50.5}, {63.3,50.5}, {62.6,51.2}, {62.6,63.2}, {55.7,62.9}, {53.7,56.5}, {54.1,50.2}, {62.6,50.2}, {63.3,46.5}, {67.0,46.5}, {67.5,42.5}, {72.4,39.8} } },
+        { x1 = 52.9, y1 = 32.6, x2 = 89.9, y2 = 66.4, cx = 77.6, cy = 41.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ironfur_bear_forever_1", poly = { {75.1,33.4}, {85.3,35.8}, {89.1,41.8}, {89.1,45.8}, {67.0,50.2}, {63.0,56.2}, {63.3,65.6}, {55.7,62.9}, {53.7,55.9}, {54.3,49.8}, {60.8,50.2}, {67.7,40.5}, {67.7,37.1}, {72.6,37.1} } },
     },
     ["Ironfur Patriarch"] = {
-        { x1 = 35.7, y1 = 4.9, x2 = 52.9, y2 = 40.3, cx = 40.8, cy = 20.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ironfur_patriarch_1", poly = { {41.2,5.7}, {46.1,7.7}, {46.1,12.0}, {44.3,12.4}, {44.3,17.7}, {48.6,21.1}, {48.6,24.7}, {52.1,28.4}, {49.7,39.5}, {46.8,39.1}, {47.0,28.1}, {46.5,27.4}, {41.2,23.7}, {36.5,24.1}, {36.5,19.7}, {41.4,13.0} } },
+        { x1 = 35.7, y1 = 13.2, x2 = 52.7, y2 = 39.9, cx = 41.1, cy = 19.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ironfur_patriarch_forever_1", poly = { {40.1,14.0}, {42.5,14.0}, {46.8,21.4}, {48.3,21.4}, {51.0,25.4}, {51.9,32.4}, {49.7,39.1}, {46.1,37.5}, {46.5,29.4}, {43.7,25.1}, {41.0,23.4}, {36.5,24.1}, {36.5,19.7} } },
+    },
+    ["Ishamuhale"] = {
+        { x1 = 58.4, y1 = 27.9, x2 = 61.7, y2 = 32.1, cx = 60.0, cy = 30.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ishamuhale_1", poly = { {60.3,28.7}, {59.2,30.4}, {60.9,31.3} } },
     },
     ["Jaguero Stalker"] = {
-        { x1 = 33.7, y1 = 75.6, x2 = 40.6, y2 = 90.3, cx = 37.1, cy = 79.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\jaguero_stalker_1", poly = { {37.2,76.4}, {39.8,76.8}, {39.8,86.1}, {34.9,89.5}, {34.5,77.1} } },
+        { x1 = 33.5, y1 = 75.8, x2 = 40.4, y2 = 89.8, cx = 37.1, cy = 83.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\jaguero_stalker_forever_1", poly = { {35.0,76.6}, {39.6,76.6}, {39.6,85.6}, {37.4,89.0}, {34.3,87.0} } },
+    },
+    ["Jai'vhanel"] = {
+        { x1 = 41.2, y1 = 55.7, x2 = 46.6, y2 = 61.4, cx = 43.9, cy = 58.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\jai_vhanel_1", poly = { {44.5,56.5}, {42.0,57.4}, {42.2,60.0}, {43.3,60.6}, {45.8,60.3}, {45.8,58.0} } },
+    },
+    ["Jorul"] = {
+        { x1 = 32.6, y1 = 38.7, x2 = 40.4, y2 = 46.3, cx = 36.2, cy = 42.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\jorul_1", poly = { {35.6,39.5}, {38.5,39.5}, {39.6,45.2}, {33.6,45.5}, {33.4,41.1} } },
+    },
+    ["Jungle Stalker"] = {
+        { x1 = 20.1, y1 = 32.6, x2 = 38.2, y2 = 54.0, cx = 32.5, cy = 39.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\jungle_stalker_1", poly = { {30.7,33.4}, {37.4,34.8}, {36.3,42.8}, {31.6,45.2}, {29.0,49.2}, {28.1,52.8}, {20.9,53.2}, {21.4,45.8}, {22.5,45.8}, {25.2,41.8}, {25.2,40.5}, {27.4,39.8}, {30.1,35.8} } },
     },
     ["Jungle Thunderer"] = {
-        { x1 = 37.8, y1 = 20.4, x2 = 49.9, y2 = 40.7, cx = 43.3, cy = 29.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\jungle_thunderer_1", poly = { {40.0,21.2}, {43.1,21.2}, {47.2,26.2}, {49.1,39.9}, {42.7,39.3}, {42.7,34.6}, {38.6,31.5} } },
+        { x1 = 37.7, y1 = 20.3, x2 = 49.8, y2 = 40.9, cx = 43.2, cy = 30.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\jungle_thunderer_forever_1", poly = { {40.3,21.1}, {43.9,21.1}, {47.0,26.1}, {49.0,40.1}, {42.8,39.1}, {42.3,36.1}, {38.5,31.1} } },
+    },
+    ["Juvenile Paletusk"] = {
+        { x1 = 67.1, y1 = 21.3, x2 = 73.2, y2 = 28.9, cx = 70.2, cy = 25.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\juvenile_paletusk_1", poly = { {69.5,22.1}, {72.4,22.4}, {71.5,28.1}, {67.9,27.1} } },
     },
     ["Juvenile Snow Leopard"] = {
-        { x1 = 32.7, y1 = 53.5, x2 = 47.2, y2 = 66.0, cx = 41.9, cy = 59.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\juvenile_snow_leopard_1", poly = { {40.7,54.3}, {46.4,55.5}, {46.4,61.5}, {41.9,65.2}, {33.5,63.0}, {33.7,57.4}, {38.4,57.4} } },
+        { x1 = 32.6, y1 = 52.7, x2 = 47.6, y2 = 64.7, cx = 42.1, cy = 59.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\juvenile_snow_leopard_forever_1", poly = { {41.6,53.5}, {46.5,56.9}, {46.8,60.9}, {41.0,63.9}, {33.4,61.9}, {33.6,57.5}, {38.1,57.9} } },
     },
     ["Juvenile Vuldren"] = {
-        { x1 = 40.6, y1 = 17.5, x2 = 48.7, y2 = 30.9, cx = 44.6, cy = 21.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\juvenile_vuldren_1", poly = { {41.8,18.3}, {47.9,18.9}, {46.9,30.1}, {41.4,29.1} } },
+        { x1 = 40.8, y1 = 17.3, x2 = 47.8, y2 = 30.9, cx = 44.3, cy = 26.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\juvenile_vuldren_1", poly = { {42.1,18.1}, {47.0,19.4}, {46.8,30.1}, {41.6,28.8} } },
+    },
+    ["Kackle"] = {
+        { x1 = 47.1, y1 = 49.0, x2 = 60.3, y2 = 67.7, cx = 53.7, cy = 56.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\kackle_1", poly = { {53.0,49.8}, {56.8,49.8}, {59.5,57.9}, {58.8,58.9}, {58.8,66.9}, {55.7,66.6}, {53.2,62.9}, {47.9,62.5}, {48.6,58.2}, {48.6,51.8} } },
+    },
+    ["Kamuro"] = {
+        { x1 = 70.7, y1 = 5.6, x2 = 76.3, y2 = 12.8, cx = 73.5, cy = 8.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\kamuro_1", poly = { {71.5,6.4}, {75.5,7.4}, {75.3,11.7}, {71.5,12.0} } },
     },
     ["King Bangalash"] = {
-        { x1 = 35.5, y1 = 30.7, x2 = 40.6, y2 = 39.5, cx = 38.0, cy = 33.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\king_bangalash_1", poly = { {36.3,31.5}, {39.8,31.8}, {39.2,38.7}, {36.3,38.4} } },
+        { x1 = 33.9, y1 = 28.3, x2 = 41.3, y2 = 38.6, cx = 37.5, cy = 32.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\king_bangalash_forever_1", poly = { {37.0,29.1}, {40.5,31.8}, {38.8,37.8}, {34.7,36.1}, {34.7,31.1} } },
+    },
+    ["Koartul"] = {
+        { x1 = 58.9, y1 = 30.3, x2 = 64.2, y2 = 35.6, cx = 61.4, cy = 33.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\koartul_1", poly = { {60.9,31.1}, {59.9,31.4}, {59.7,34.2}, {62.4,34.8}, {63.4,32.0} } },
+    },
+    ["Kolkar Packhound"] = {
+        { x1 = 42.4, y1 = 36.3, x2 = 59.2, y2 = 49.6, cx = 52.7, cy = 43.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\kolkar_packhound_1", poly = { {52.6,37.1}, {58.4,40.1}, {56.3,48.8}, {48.3,47.5}, {44.8,42.1}, {43.2,41.8}, {43.4,38.1}, {51.7,38.5} } },
+    },
+    ["Konda"] = {
+        { x1 = 32.6, y1 = 58.6, x2 = 36.8, y2 = 66.3, cx = 34.9, cy = 62.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\konda_1", poly = { {34.3,59.4}, {33.4,64.9}, {35.3,65.5}, {36.0,61.5} } },
+    },
+    ["Krek the Noxious"] = {
+        { x1 = 56.0, y1 = 24.3, x2 = 62.0, y2 = 36.3, cx = 59.3, cy = 28.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\krek_the_noxious_1", poly = { {58.1,25.1}, {61.2,27.1}, {59.7,35.5}, {56.8,35.1} } },
+    },
+    ["Krellack"] = {
+        { x1 = 53.1, y1 = 10.9, x2 = 64.5, y2 = 22.5, cx = 59.3, cy = 16.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\krellack_1", poly = { {61.0,11.7}, {63.7,11.7}, {63.7,15.7}, {60.8,21.7}, {53.9,18.1}, {54.1,14.0}, {56.8,14.0}, {58.1,12.0} } },
+        { x1 = 56.2, y1 = 22.3, x2 = 74.3, y2 = 48.6, cx = 64.8, cy = 37.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\krellack_2", poly = { {65.5,23.1}, {72.6,25.4}, {73.1,29.8}, {71.9,31.4}, {71.9,37.1}, {73.5,42.8}, {57.9,47.8}, {57.0,43.5}, {57.7,42.1}, {57.7,36.8}, {57.2,36.1}, {57.7,32.8}, {60.4,32.8}, {63.3,28.4} } },
+    },
+    ["Krethis Shadowspinner"] = {
+        { x1 = 31.9, y1 = 3.9, x2 = 37.3, y2 = 12.2, cx = 34.6, cy = 6.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\krethis_shadowspinner_1", poly = { {33.2,4.7}, {36.5,4.7}, {35.2,11.4}, {32.7,11.4} } },
+    },
+    ["Kurmokk"] = {
+        { x1 = 28.2, y1 = 58.4, x2 = 39.6, y2 = 73.7, cx = 35.6, cy = 63.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\kurmokk_1", poly = { {35.9,59.2}, {38.8,59.5}, {38.5,65.2}, {35.4,66.6}, {31.6,72.9}, {29.0,72.9}, {29.2,65.6} } },
+    },
+    ["Kuroma"] = {
+        { x1 = 70.5, y1 = 5.6, x2 = 76.1, y2 = 12.8, cx = 73.2, cy = 8.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\kuroma_1", poly = { {71.3,6.4}, {75.3,6.7}, {74.8,12.0}, {71.5,12.0} } },
+    },
+    ["Kurzen War Panther"] = {
+        { x1 = 42.3, y1 = 4.6, x2 = 47.7, y2 = 12.1, cx = 45.0, cy = 7.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\kurzen_war_panther_1", poly = { {46.2,5.4}, {43.5,6.0}, {43.1,10.4}, {44.1,11.3}, {46.4,10.1}, {46.9,5.7} } },
     },
     ["Kurzen War Tiger"] = {
-        { x1 = 42.9, y1 = 4.8, x2 = 48.0, y2 = 12.3, cx = 45.5, cy = 9.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\kurzen_war_tiger_1", poly = { {43.9,5.6}, {47.0,5.9}, {47.2,11.5}, {43.7,11.2} } },
+        { x1 = 42.0, y1 = 3.9, x2 = 49.1, y2 = 12.8, cx = 45.7, cy = 9.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\kurzen_war_tiger_forever_1", poly = { {42.8,4.7}, {47.0,5.4}, {48.3,12.0}, {43.9,11.4} } },
+    },
+    ["Lady Sathrah"] = {
+        { x1 = 36.4, y1 = 20.9, x2 = 43.8, y2 = 27.9, cx = 40.1, cy = 24.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\lady_sathrah_1", poly = { {37.6,21.7}, {42.5,21.7}, {43.0,26.8}, {37.2,27.1} } },
     },
     ["Large Crag Boar"] = {
-        { x1 = 31.5, y1 = 26.0, x2 = 69.0, y2 = 67.0, cx = 44.0, cy = 51.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\large_crag_boar_1", poly = { {42.1,26.8}, {45.0,26.8}, {45.0,38.1}, {46.8,38.5}, {47.0,39.8}, {51.7,39.8}, {52.8,43.1}, {57.0,44.1}, {59.0,52.5}, {62.6,52.5}, {64.1,47.8}, {67.3,47.8}, {68.2,53.2}, {61.5,58.2}, {55.2,54.5}, {51.7,54.5}, {51.4,61.9}, {47.7,66.2}, {45.0,66.2}, {44.3,61.2}, {38.5,60.2}, {37.9,57.9}, {34.3,57.9}, {32.5,59.2}, {32.3,54.2}, {35.4,49.2}, {35.4,43.5}, {39.2,43.8}, {39.4,37.1}, {42.1,34.8} } },
+        { x1 = 32.8, y1 = 39.0, x2 = 62.5, y2 = 64.7, cx = 47.7, cy = 52.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\large_crag_boar_forever_1", poly = { {48.6,39.8}, {51.2,40.1}, {53.7,43.8}, {57.2,44.8}, {57.5,46.8}, {60.6,51.5}, {61.7,51.8}, {61.7,56.2}, {55.5,55.5}, {52.3,60.2}, {52.3,61.2}, {49.7,63.9}, {46.8,63.5}, {45.0,60.9}, {39.2,60.9}, {36.1,56.2}, {33.6,56.2}, {33.6,52.2}, {36.3,48.2}, {36.3,43.8}, {45.4,44.5} } },
     },
     ["Large Loch Crocolisk"] = {
-        { x1 = 50.8, y1 = 15.5, x2 = 66.7, y2 = 54.7, cx = 58.8, cy = 30.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\large_loch_crocolisk_1", poly = { {54.5,16.3}, {63.5,20.3}, {62.4,31.4}, {64.1,32.7}, {63.5,39.1}, {65.5,39.8}, {65.5,44.4}, {63.9,45.0}, {65.9,53.9}, {63.1,53.9}, {62.0,48.1}, {56.7,43.1}, {56.9,35.7}, {54.9,31.1}, {51.6,32.7}, {51.6,28.0}, {56.7,26.5} } },
+        { x1 = 55.8, y1 = 25.3, x2 = 62.0, y2 = 41.9, cx = 58.3, cy = 31.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\large_loch_crocolisk_forever_1", poly = { {57.0,26.1}, {60.1,26.8}, {60.1,35.5}, {61.2,37.1}, {61.2,41.1}, {58.4,40.5}, {58.4,34.4}, {56.6,31.8} } },
+    },
+    ["Lashtail Raptor"] = {
+        { x1 = 27.3, y1 = 14.9, x2 = 41.1, y2 = 28.6, cx = 34.8, cy = 22.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\lashtail_raptor_1", poly = { {37.4,15.7}, {40.3,16.1}, {39.2,27.8}, {28.1,25.8}, {28.7,18.4}, {34.7,17.7}, {35.6,16.4} } },
+    },
+    ["Leech Stalker"] = {
+        { x1 = 43.3, y1 = 54.4, x2 = 60.3, y2 = 71.4, cx = 49.1, cy = 61.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\leech_stalker_1", poly = { {48.6,55.2}, {51.9,55.9}, {54.6,59.9}, {58.1,59.5}, {59.5,66.9}, {57.9,70.6}, {51.4,68.6}, {49.9,66.2}, {44.5,66.9}, {44.1,58.9} } },
     },
     ["Leech Widow"] = {
-        { x1 = 43.2, y1 = 58.6, x2 = 49.1, y2 = 68.5, cx = 46.1, cy = 65.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\leech_widow_1", poly = { {45.4,59.4}, {48.3,59.4}, {47.9,67.7}, {44.0,66.2} } },
+        { x1 = 44.4, y1 = 58.9, x2 = 49.5, y2 = 67.5, cx = 47.0, cy = 63.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\leech_widow_forever_1", poly = { {46.7,59.7}, {45.2,63.2}, {45.6,66.7}, {47.5,66.7}, {48.5,65.2}, {48.7,62.0} } },
     },
     ["Loch Crocolisk"] = {
-        { x1 = 47.9, y1 = 17.3, x2 = 65.6, y2 = 62.9, cx = 57.2, cy = 45.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\loch_crocolisk_1", poly = { {48.7,30.4}, {56.3,18.1}, {59.9,20.6}, {64.8,45.5}, {63.6,55.0}, {59.7,62.1}, {56.9,62.1}, {50.8,57.8}, {48.7,35.0} } },
+        { x1 = 47.8, y1 = 18.3, x2 = 65.6, y2 = 57.7, cx = 57.1, cy = 39.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\loch_crocolisk_forever_1", poly = { {57.0,19.1}, {59.9,19.7}, {59.9,30.4}, {60.4,32.4}, {64.1,38.1}, {64.8,38.1}, {64.8,39.1}, {63.9,47.5}, {63.9,53.5}, {58.4,53.2}, {55.9,56.9}, {53.2,56.2}, {53.5,46.5}, {49.4,40.5}, {48.6,40.1}, {50.1,32.1}, {53.0,32.1}, {56.8,26.4} } },
     },
     ["Longsnout"] = {
-        { x1 = 22.0, y1 = 77.2, x2 = 27.3, y2 = 92.2, cx = 24.8, cy = 81.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\longsnout_1", poly = { {23.6,78.0}, {26.5,78.3}, {25.7,91.4}, {22.8,91.4} } },
+        { x1 = 21.2, y1 = 77.5, x2 = 27.3, y2 = 91.4, cx = 23.8, cy = 86.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\longsnout_forever_1", poly = { {23.4,78.3}, {26.5,78.9}, {24.9,90.6}, {22.7,90.6}, {22.0,87.0} } },
     },
     ["Longtooth Howler"] = {
-        { x1 = 49.3, y1 = 43.7, x2 = 77.4, y2 = 65.7, cx = 71.3, cy = 53.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\longtooth_howler_1", poly = { {50.1,44.5}, {58.4,44.8}, {59.2,48.2}, {61.2,48.8}, {67.0,48.8}, {67.3,47.8}, {70.2,48.2}, {70.4,49.2}, {76.6,49.2}, {75.7,60.2}, {73.9,60.5}, {73.9,64.9}, {69.5,64.9}, {67.3,62.5}, {66.8,53.8}, {63.3,53.8}, {51.0,51.2} } },
+        { x1 = 50.4, y1 = 42.3, x2 = 64.1, y2 = 54.3, cx = 57.2, cy = 49.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\longtooth_howler_forever_1", poly = { {51.2,43.1}, {53.9,45.8}, {57.0,45.8}, {58.4,44.8}, {60.1,47.5}, {61.7,47.5}, {63.3,53.5}, {51.2,51.2} } },
+        { x1 = 66.2, y1 = 47.7, x2 = 77.4, y2 = 64.7, cx = 71.6, cy = 53.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\longtooth_howler_forever_2", poly = { {67.5,48.5}, {76.6,49.5}, {76.6,53.2}, {73.9,57.2}, {73.7,63.9}, {67.5,61.2}, {67.0,57.9} } },
     },
     ["Longtooth Runner"] = {
-        { x1 = 23.0, y1 = 40.4, x2 = 33.0, y2 = 56.3, cx = 28.0, cy = 48.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\longtooth_runner_1", poly = { {25.5,41.2}, {29.6,41.8}, {31.8,46.2}, {32.2,55.5}, {29.2,55.5}, {23.8,49.6} } },
-        { x1 = 62.0, y1 = 31.0, x2 = 91.9, y2 = 52.0, cx = 76.2, cy = 41.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\longtooth_runner_2", poly = { {70.4,31.8}, {78.0,34.8}, {89.8,34.8}, {91.1,41.5}, {88.2,47.5}, {73.3,48.5}, {65.9,51.2}, {62.8,50.5}, {63.7,45.5}, {66.4,45.5}, {66.8,41.8}, {70.4,37.8} } },
+        { x1 = 23.0, y1 = 40.7, x2 = 33.5, y2 = 56.0, cx = 28.0, cy = 47.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\longtooth_runner_forever_1", poly = { {24.9,41.5}, {29.4,41.8}, {32.1,46.5}, {32.7,48.5}, {31.8,54.8}, {29.2,55.2}, {26.1,50.2}, {23.8,49.2} } },
+        { x1 = 62.5, y1 = 31.3, x2 = 90.8, y2 = 51.6, cx = 82.0, cy = 41.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\longtooth_runner_forever_2", poly = { {70.8,32.1}, {82.4,35.1}, {89.1,35.1}, {89.1,39.1}, {90.0,40.5}, {90.0,45.5}, {82.0,48.5}, {78.4,46.8}, {74.8,46.8}, {73.7,48.5}, {63.5,50.8}, {63.3,45.8}, {64.6,45.8}, {70.8,36.8} } },
+    },
+    ["Lord Condar"] = {
+        { x1 = 60.0, y1 = 74.8, x2 = 66.1, y2 = 82.1, cx = 63.0, cy = 77.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\lord_condar_1", poly = { {62.6,75.6}, {65.0,75.6}, {65.3,79.6}, {61.2,81.3}, {60.8,76.3} } },
+        { x1 = 72.9, y1 = 62.7, x2 = 80.8, y2 = 78.4, cx = 77.8, cy = 72.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\lord_condar_2", poly = { {73.7,63.5}, {76.4,63.5}, {76.8,66.9}, {80.0,71.6}, {79.1,77.6}, {76.4,76.9}, {76.4,73.6}, {73.7,69.6} } },
+    },
+    ["Low Plains Buzzard"] = {
+        { x1 = 52.9, y1 = 42.0, x2 = 72.5, y2 = 70.0, cx = 65.0, cy = 57.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\low_plains_buzzard_1", poly = { {64.6,42.8}, {68.6,43.1}, {70.8,48.2}, {71.7,59.5}, {69.0,63.5}, {68.6,69.2}, {63.3,66.9}, {60.1,61.5}, {54.8,61.2}, {53.7,58.9}, {54.1,53.8}, {55.2,54.8}, {58.6,54.8}, {61.2,50.8}, {61.2,49.2}, {61.9,49.2}, {64.6,45.2} } },
+    },
+    ["Lupos"] = {
+        { x1 = 19.2, y1 = 22.4, x2 = 25.5, y2 = 29.2, cx = 21.8, cy = 25.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\lupos_1", poly = { {21.3,23.2}, {20.0,23.4}, {20.1,27.2}, {24.7,28.4}, {24.7,26.6} } },
+    },
+    ["Maddened Rotclaw"] = {
+        { x1 = 51.8, y1 = 19.6, x2 = 73.4, y2 = 56.0, cx = 62.6, cy = 43.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\maddened_rotclaw_1", poly = { {52.8,20.4}, {60.1,22.4}, {61.7,28.8}, {64.6,33.1}, {66.6,34.1}, {66.6,36.5}, {69.5,40.8}, {71.7,41.1}, {71.7,46.2}, {72.4,47.2}, {72.6,51.2}, {67.7,51.5}, {65.3,55.2}, {62.6,54.8}, {62.4,53.5}, {59.5,49.2}, {55.7,49.2}, {54.8,39.1}, {54.8,37.8}, {55.7,36.5}, {55.7,29.4}, {52.6,25.1} } },
     },
     ["Magram Bonepaw"] = {
-        { x1 = 63.3, y1 = 65.8, x2 = 78.5, y2 = 87.8, cx = 71.2, cy = 75.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\magram_bonepaw_1", poly = { {70.4,66.6}, {77.5,67.2}, {77.7,78.6}, {76.2,81.6}, {70.4,81.3}, {70.2,87.0}, {67.0,87.0}, {64.1,83.6}, {64.1,74.2} } },
+        { x1 = 63.3, y1 = 62.4, x2 = 78.3, y2 = 85.1, cx = 71.1, cy = 75.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\magram_bonepaw_forever_1", poly = { {72.4,63.2}, {77.5,66.9}, {77.5,78.3}, {74.6,80.9}, {72.4,80.9}, {70.2,84.3}, {64.1,83.6}, {65.7,71.2}, {69.5,69.9}, {72.2,65.9} } },
     },
     ["Mangeclaw"] = {
-        { x1 = 76.8, y1 = 32.9, x2 = 82.5, y2 = 40.1, cx = 79.9, cy = 36.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mangeclaw_1", poly = { {78.6,33.7}, {81.7,33.7}, {81.7,38.4}, {77.6,39.3} } },
+        { x1 = 76.7, y1 = 32.6, x2 = 82.5, y2 = 39.9, cx = 79.9, cy = 36.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mangeclaw_forever_1", poly = { {78.8,33.4}, {81.5,33.4}, {81.7,37.5}, {77.5,39.1} } },
+    },
+    ["Mangy Duskbat"] = {
+        { x1 = 30.4, y1 = 53.4, x2 = 39.8, y2 = 70.4, cx = 35.1, cy = 62.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mangy_duskbat_1", poly = { {33.4,54.2}, {39.0,57.5}, {38.8,63.5}, {35.6,69.6}, {32.1,67.9}, {31.2,64.2}, {31.8,55.5} } },
     },
     ["Mangy Mountain Boar"] = {
-        { x1 = 71.5, y1 = 47.8, x2 = 78.4, y2 = 55.9, cx = 74.9, cy = 52.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mangy_mountain_boar_1", poly = { {73.5,48.6}, {76.4,48.6}, {77.6,54.8}, {72.3,55.1} } },
-        { x1 = 72.5, y1 = 68.5, x2 = 80.7, y2 = 81.0, cx = 76.6, cy = 73.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mangy_mountain_boar_2", poly = { {73.7,69.3}, {79.7,71.8}, {79.9,80.2}, {73.3,75.5} } },
-        { x1 = 35.7, y1 = 41.7, x2 = 69.0, y2 = 78.1, cx = 61.9, cy = 62.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mangy_mountain_boar_3", poly = { {61.7,42.5}, {67.5,46.5}, {67.3,58.5}, {68.2,70.9}, {63.3,68.6}, {54.1,68.6}, {53.9,77.3}, {49.7,77.3}, {47.7,72.6}, {43.9,72.6}, {41.4,66.9}, {41.4,59.2}, {39.9,58.9}, {37.0,54.2}, {36.5,45.5}, {41.0,46.2}, {43.4,62.2}, {47.0,64.5}, {53.7,64.5}, {54.1,61.5}, {61.5,54.2} } },
+        { x1 = 34.8, y1 = 45.0, x2 = 43.6, y2 = 58.3, cx = 38.5, cy = 49.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mangy_mountain_boar_forever_1", poly = { {38.1,45.8}, {41.0,46.5}, {42.8,57.5}, {39.6,57.2}, {36.7,52.2}, {35.6,52.2}, {35.6,48.5} } },
+        { x1 = 70.9, y1 = 45.7, x2 = 76.7, y2 = 55.6, cx = 73.7, cy = 51.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mangy_mountain_boar_forever_2", poly = { {72.2,46.5}, {75.1,46.8}, {75.9,54.8}, {71.7,52.8} } },
+        { x1 = 42.4, y1 = 55.4, x2 = 68.5, y2 = 77.7, cx = 59.7, cy = 64.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mangy_mountain_boar_forever_3", poly = { {60.1,56.2}, {62.8,56.2}, {63.5,61.2}, {67.5,66.6}, {67.7,70.9}, {63.9,70.6}, {62.4,68.2}, {57.5,68.2}, {53.9,73.6}, {53.7,76.9}, {49.0,75.3}, {45.2,68.9}, {43.9,68.9}, {43.2,63.2}, {47.7,65.6}, {52.6,65.6} } },
+    },
+    ["Mangy Nightsaber"] = {
+        { x1 = 57.3, y1 = 30.3, x2 = 64.9, y2 = 40.6, cx = 61.1, cy = 35.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mangy_nightsaber_1", poly = { {58.1,31.1}, {64.1,33.1}, {64.1,39.8}, {58.1,39.1} } },
+    },
+    ["Mangy Silvermane"] = {
+        { x1 = 9.0, y1 = 44.0, x2 = 25.3, y2 = 60.7, cx = 18.3, cy = 51.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mangy_silvermane_1", poly = { {16.9,44.8}, {22.3,44.8}, {24.5,49.8}, {24.5,53.8}, {20.7,59.9}, {9.8,54.2}, {10.0,48.8} } },
+    },
+    ["Mangy Wolf"] = {
+        { x1 = 19.5, y1 = 51.0, x2 = 58.9, y2 = 80.4, cx = 45.8, cy = 63.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mangy_wolf_1", poly = { {45.0,51.8}, {47.4,52.8}, {50.3,57.2}, {58.1,57.2}, {57.9,73.2}, {52.1,72.9}, {50.3,74.6}, {48.1,71.2}, {39.6,71.2}, {35.2,78.3}, {30.3,79.6}, {27.4,78.6}, {20.3,78.3}, {20.5,73.9}, {24.5,73.9}, {28.3,68.2}, {28.3,65.2}, {29.4,65.2}, {32.7,60.2}, {32.7,54.8}, {36.5,57.9}, {41.2,57.9} } },
+    },
+    ["Maraudine Bonepaw"] = {
+        { x1 = 36.8, y1 = 58.4, x2 = 43.3, y2 = 65.7, cx = 39.8, cy = 61.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\maraudine_bonepaw_1", poly = { {39.6,59.2}, {42.5,59.5}, {41.4,64.9}, {37.6,63.5}, {37.6,59.5} } },
+    },
+    ["Marsh Owl"] = {
+        { x1 = 29.3, y1 = 3.9, x2 = 38.4, y2 = 14.5, cx = 35.4, cy = 11.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\marsh_owl_1", poly = { {30.1,4.7}, {37.6,9.7}, {37.6,13.7}, {34.1,13.4}, {31.2,8.7}, {30.1,8.7} } },
+        { x1 = 22.4, y1 = 23.3, x2 = 36.4, y2 = 49.6, cx = 30.0, cy = 36.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\marsh_owl_2", poly = { {32.7,24.1}, {35.6,24.4}, {35.6,25.1}, {35.0,29.1}, {32.3,33.1}, {32.3,37.5}, {29.8,39.8}, {26.9,44.1}, {26.1,48.8}, {23.4,48.8}, {23.2,42.5}, {24.9,41.5}, {27.8,37.1}, {29.4,30.1}, {32.5,25.8} } },
+    },
+    ["Matriarch Bristlefur"] = {
+        { x1 = 57.3, y1 = 73.1, x2 = 67.8, y2 = 84.4, cx = 63.7, cy = 77.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\matriarch_bristlefur_1", poly = { {62.6,73.9}, {66.6,75.6}, {67.0,80.9}, {62.8,80.6}, {60.8,83.6}, {58.1,83.3}, {58.4,78.6}, {59.5,78.6} } },
+    },
+    ["Mature Paletusk"] = {
+        { x1 = 61.6, y1 = 21.3, x2 = 74.5, y2 = 34.9, cx = 68.6, cy = 27.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mature_paletusk_1", poly = { {63.9,22.1}, {68.6,22.1}, {69.3,23.1}, {73.7,23.4}, {73.5,34.1}, {65.3,31.8}, {62.4,27.4} } },
+        { x1 = 67.8, y1 = 58.1, x2 = 73.0, y2 = 66.0, cx = 70.4, cy = 63.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mature_paletusk_2", poly = { {69.7,58.9}, {72.2,59.2}, {71.7,65.2}, {68.6,64.9} } },
+        { x1 = 76.7, y1 = 16.3, x2 = 85.2, y2 = 34.9, cx = 80.8, cy = 26.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mature_paletusk_3", poly = { {79.1,17.1}, {81.7,17.1}, {84.4,23.4}, {84.2,27.4}, {81.3,31.4}, {80.8,34.1}, {78.4,34.1}, {77.5,30.4}, {77.5,26.1}, {79.3,23.4} } },
+        { x1 = 35.7, y1 = 37.3, x2 = 46.5, y2 = 44.6, cx = 43.6, cy = 41.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mature_paletusk_4", poly = { {43.0,38.1}, {45.7,38.8}, {45.7,42.8}, {36.5,43.8}, {37.0,39.5}, {42.1,39.5} } },
+        { x1 = 69.6, y1 = 46.0, x2 = 80.8, y2 = 63.3, cx = 74.7, cy = 51.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mature_paletusk_5", poly = { {70.4,46.8}, {76.4,49.2}, {79.3,54.2}, {80.0,54.2}, {78.4,62.5}, {75.9,61.9}, {75.9,57.2}, {73.1,52.8}, {71.0,52.8} } },
+    },
+    ["Mazzranache"] = {
+        { x1 = 32.4, y1 = 40.3, x2 = 46.9, y2 = 52.3, cx = 38.7, cy = 45.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mazzranache_1", poly = { {36.5,41.1}, {41.0,41.5}, {44.1,46.5}, {46.1,46.5}, {46.1,50.8}, {38.8,51.5}, {37.4,49.8}, {33.4,49.5}, {33.2,45.2}, {33.9,45.2} } },
     },
     ["Mesa Buzzard"] = {
-        { x1 = 30.6, y1 = 18.9, x2 = 53.4, y2 = 45.7, cx = 41.5, cy = 35.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mesa_buzzard_1", poly = { {36.3,19.7}, {39.0,19.7}, {41.1,25.3}, {52.6,34.9}, {52.4,43.7}, {47.6,44.9}, {44.6,42.4}, {40.0,44.9}, {34.9,40.2}, {33.5,34.3}, {31.4,34.0}, {31.4,29.6}, {33.1,29.3}, {33.9,21.2} } },
-        { x1 = 15.9, y1 = 46.0, x2 = 67.8, y2 = 83.4, cx = 55.7, cy = 67.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mesa_buzzard_2", poly = { {16.7,46.8}, {21.6,50.2}, {31.6,50.2}, {40.3,59.2}, {49.7,59.2}, {51.2,58.5}, {51.4,51.2}, {61.7,51.2}, {62.4,58.9}, {66.1,59.2}, {67.0,62.2}, {66.1,71.2}, {62.4,77.6}, {61.0,76.9}, {51.0,76.9}, {49.9,78.6}, {47.4,78.9}, {47.2,82.6}, {44.3,82.6}, {44.3,77.9}, {43.7,77.6}, {43.4,75.6}, {37.9,75.6}, {33.2,70.2}, {26.7,70.2}, {26.5,58.5}, {17.6,58.5} } },
+        { x1 = 28.8, y1 = 52.4, x2 = 38.0, y2 = 66.7, cx = 34.7, cy = 62.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mesa_buzzard_forever_1", poly = { {29.6,53.2}, {32.3,53.2}, {32.3,54.2}, {36.1,59.9}, {37.0,59.9}, {37.2,63.9}, {32.3,65.9}, {32.3,61.5}, {29.6,57.5} } },
+        { x1 = 35.7, y1 = 26.0, x2 = 45.8, y2 = 41.9, cx = 39.9, cy = 32.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mesa_buzzard_forever_2", poly = { {38.1,26.8}, {43.2,28.1}, {43.2,33.1}, {45.0,35.8}, {45.0,41.1}, {42.1,40.5}, {41.0,38.8}, {38.8,38.8}, {38.5,35.8}, {36.5,32.8} } },
+        { x1 = 44.6, y1 = 54.0, x2 = 64.5, y2 = 78.1, cx = 54.5, cy = 67.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mesa_buzzard_forever_3", poly = { {54.1,54.8}, {56.8,54.8}, {56.8,55.9}, {59.9,60.5}, {63.7,63.9}, {63.7,67.9}, {61.2,67.9}, {58.4,72.2}, {58.4,73.9}, {55.9,74.6}, {55.0,73.2}, {51.2,73.2}, {46.1,77.3}, {45.4,68.6}, {49.0,62.5}, {51.2,62.5}, {54.1,58.2} } },
+    },
+    ["Methuselah Crab"] = {
+        { x1 = 71.1, y1 = 77.5, x2 = 91.0, y2 = 100.8, cx = 80.1, cy = 93.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\methuselah_crab_1", poly = { {80.6,78.3}, {83.3,78.6}, {83.3,86.6}, {87.8,92.6}, {90.2,100.0}, {71.9,100.0}, {71.9,96.3}, {73.5,94.0}, {73.5,88.3}, {74.6,88.3}, {76.8,85.3}, {80.6,79.6} } },
+    },
+    ["Mine Spider"] = {
+        { x1 = 58.0, y1 = 43.7, x2 = 64.3, y2 = 52.3, cx = 61.3, cy = 48.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mine_spider_1", poly = { {59.5,44.5}, {63.5,44.8}, {63.5,49.2}, {61.2,51.5}, {58.8,51.2} } },
+    },
+    ["Mirrorscale"] = {
+        { x1 = 46.9, y1 = 43.8, x2 = 51.0, y2 = 48.9, cx = 48.9, cy = 46.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mirrorscale_1", poly = { {48.3,44.6}, {47.7,46.7}, {50.2,48.1}, {49.8,45.2} } },
+    },
+    ["Mist Creeper"] = {
+        { x1 = 31.5, y1 = 3.9, x2 = 37.8, y2 = 15.2, cx = 34.8, cy = 6.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mist_creeper_1", poly = { {32.3,4.7}, {37.0,4.7}, {36.3,14.4}, {33.6,14.0} } },
+    },
+    ["Mist Howler"] = {
+        { x1 = 13.9, y1 = 24.3, x2 = 25.3, y2 = 39.6, cx = 20.1, cy = 29.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mist_howler_1", poly = { {20.3,25.1}, {23.6,25.4}, {24.5,38.8}, {19.8,37.1}, {19.8,35.8}, {16.9,31.4}, {14.7,31.4}, {14.9,27.1} } },
+        { x1 = 22.8, y1 = 10.6, x2 = 30.9, y2 = 21.2, cx = 27.0, cy = 16.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mist_howler_2", poly = { {24.5,11.4}, {29.6,13.4}, {30.1,18.1}, {23.6,20.4} } },
     },
     ["Mistvale Gorilla"] = {
-        { x1 = 33.5, y1 = 11.1, x2 = 41.0, y2 = 20.5, cx = 37.4, cy = 16.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mistvale_gorilla_1", poly = { {35.3,11.9}, {40.2,12.8}, {39.8,19.7}, {34.3,19.7} } },
+        { x1 = 33.3, y1 = 10.2, x2 = 40.9, y2 = 21.2, cx = 37.1, cy = 15.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mistvale_gorilla_forever_1", poly = { {35.9,11.0}, {40.1,13.0}, {40.1,20.4}, {34.5,19.1}, {34.1,13.7} } },
+    },
+    ["Mokwa"] = {
+        { x1 = 32.4, y1 = 52.4, x2 = 39.6, y2 = 60.7, cx = 36.0, cy = 56.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mokwa_1", poly = { {36.3,53.2}, {38.8,53.5}, {38.8,58.9}, {33.6,59.9}, {33.2,55.5} } },
+    },
+    ["Mongress"] = {
+        { x1 = 37.3, y1 = 74.1, x2 = 48.7, y2 = 89.4, cx = 42.3, cy = 79.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mongress_1", poly = { {41.6,74.9}, {45.0,74.9}, {46.1,80.3}, {47.9,82.9}, {47.9,88.6}, {44.1,88.3}, {41.0,82.9}, {38.1,82.9}, {38.1,78.6} } },
     },
     ["Monstrous Crawler"] = {
-        { x1 = 72.7, y1 = 5.6, x2 = 100.8, y2 = 100.8, cx = 94.0, cy = 88.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\monstrous_crawler_1", poly = { {87.1,6.4}, {93.1,7.4}, {93.1,27.8}, {96.0,28.8}, {97.3,33.1}, {100.0,33.1}, {100.0,77.9}, {98.9,81.9}, {98.9,89.6}, {96.9,97.0}, {93.3,97.0}, {93.1,100.0}, {73.5,100.0}, {73.5,97.0}, {78.0,97.0}, {78.4,94.0}, {87.3,94.0}, {87.8,92.0}, {89.1,91.6}, {89.1,83.6}, {90.4,83.3}, {90.4,67.2}, {91.5,59.9}, {91.5,38.8}, {90.2,28.8}, {90.2,23.1}, {88.9,22.4}, {88.9,11.4}, {87.1,10.7} } },
+        { x1 = 88.1, y1 = 26.6, x2 = 100.8, y2 = 97.5, cx = 93.9, cy = 86.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\monstrous_crawler_forever_1", poly = { {90.4,27.4}, {96.0,29.1}, {98.0,32.1}, {99.8,32.1}, {99.6,48.8}, {98.4,50.5}, {98.4,58.2}, {100.0,60.5}, {100.0,68.6}, {99.6,69.2}, {100.0,81.3}, {98.9,82.9}, {98.7,93.3}, {94.0,96.7}, {92.9,93.6}, {88.9,88.3}, {89.1,84.3}, {92.9,78.9}, {92.9,72.2}, {91.8,68.2}, {92.7,54.8}, {93.3,52.5}, {93.3,44.5} } },
+        { x1 = 88.3, y1 = 6.6, x2 = 99.9, y2 = 22.2, cx = 93.6, cy = 10.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\monstrous_crawler_forever_2", poly = { {91.1,7.4}, {99.1,7.7}, {98.9,11.7}, {96.2,11.7}, {92.7,17.1}, {92.2,21.4}, {89.1,20.4}, {89.3,16.1}, {90.4,14.4} } },
     },
     ["Monstrous Plaguebat"] = {
-        { x1 = 45.1, y1 = 17.6, x2 = 74.3, y2 = 54.0, cx = 59.0, cy = 36.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\monstrous_plaguebat_1", poly = { {45.9,18.4}, {49.0,18.4}, {51.0,25.1}, {53.7,26.1}, {66.8,26.1}, {67.3,23.1}, {70.4,23.1}, {70.4,40.1}, {73.5,40.5}, {73.5,44.5}, {69.5,45.5}, {69.5,53.2}, {65.9,53.2}, {65.7,49.8}, {62.4,49.5}, {61.9,46.5}, {50.1,46.5}, {50.1,41.8}, {48.1,41.5}, {48.1,30.1}, {45.9,29.8} } },
+        { x1 = 12.1, y1 = 23.3, x2 = 20.6, y2 = 30.6, cx = 17.7, cy = 26.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\monstrous_plaguebat_forever_1", poly = { {16.9,24.1}, {19.6,24.1}, {19.8,28.1}, {16.5,28.8}, {15.8,29.8}, {12.9,29.4}, {13.4,25.4}, {16.0,25.4} } },
+        { x1 = 22.6, y1 = 10.6, x2 = 74.3, y2 = 54.3, cx = 45.9, cy = 26.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\monstrous_plaguebat_forever_2", poly = { {45.9,11.4}, {51.0,11.4}, {51.2,14.0}, {55.2,19.4}, {55.2,21.4}, {58.8,26.8}, {65.0,26.8}, {67.5,23.1}, {70.2,23.4}, {69.9,35.1}, {73.3,40.1}, {73.5,44.5}, {72.8,44.5}, {69.3,49.8}, {69.0,53.5}, {66.1,53.2}, {63.7,49.5}, {62.4,49.5}, {58.8,43.8}, {53.7,43.8}, {50.8,46.8}, {50.6,44.5}, {45.0,35.8}, {41.0,35.8}, {39.6,33.8}, {31.4,33.8}, {28.7,37.8}, {26.1,38.1}, {25.8,33.8}, {23.4,30.1}, {23.8,26.1}, {26.3,26.8}, {26.9,27.8}, {33.9,27.8}, {37.4,22.4}, {37.4,15.1}, {43.9,14.4} } },
+    },
+    ["Moonstalker"] = {
+        { x1 = 34.4, y1 = 49.0, x2 = 44.7, y2 = 83.1, cx = 40.0, cy = 66.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\moonstalker_1", poly = { {37.0,49.8}, {39.2,50.2}, {39.2,53.5}, {41.0,56.2}, {41.0,58.2}, {43.4,61.9}, {43.9,66.6}, {41.9,71.2}, {42.1,79.3}, {35.2,82.3} } },
+        { x1 = 40.8, y1 = 16.9, x2 = 57.4, y2 = 39.6, cx = 49.1, cy = 29.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\moonstalker_2", poly = { {52.8,17.7}, {56.6,17.7}, {56.6,24.1}, {55.5,25.8}, {55.9,33.1}, {53.0,37.1}, {46.8,38.8}, {42.5,31.8}, {41.6,20.4}, {50.3,21.4} } },
+    },
+    ["Moonstalker Matriarch"] = {
+        { x1 = 57.6, y1 = 3.9, x2 = 65.4, y2 = 14.8, cx = 61.7, cy = 7.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\moonstalker_matriarch_1", poly = { {59.5,4.7}, {64.6,4.7}, {62.4,14.0}, {58.4,13.7} } },
+        { x1 = 32.4, y1 = 79.5, x2 = 46.5, y2 = 97.8, cx = 39.5, cy = 91.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\moonstalker_matriarch_2", poly = { {34.3,80.3}, {37.4,80.3}, {37.4,82.3}, {40.5,87.0}, {43.4,87.3}, {45.7,96.0}, {35.9,97.0}, {33.2,88.0}, {34.1,86.3} } },
     },
     ["Moonstalker Runt"] = {
-        { x1 = 34.4, y1 = 17.6, x2 = 50.7, y2 = 61.7, cx = 42.9, cy = 38.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\moonstalker_runt_1", poly = { {44.1,18.4}, {49.9,21.1}, {49.9,25.1}, {49.0,25.8}, {49.0,35.1}, {49.9,35.5}, {49.7,43.5}, {47.9,44.5}, {47.9,50.8}, {46.3,60.9}, {39.2,59.2}, {39.2,53.5}, {35.2,51.2}, {36.3,45.5}, {36.1,34.1}, {37.6,30.1}, {40.5,29.8}, {40.5,22.7}, {41.9,18.7} } },
-        { x1 = 57.3, y1 = 3.9, x2 = 65.3, y2 = 15.5, cx = 61.0, cy = 11.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\moonstalker_runt_2", poly = { {60.0,4.7}, {64.5,4.7}, {62.8,14.7}, {58.1,13.4} } },
-        { x1 = 30.4, y1 = 79.5, x2 = 46.7, y2 = 97.8, cx = 38.5, cy = 92.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\moonstalker_runt_3", poly = { {34.1,80.3}, {37.4,80.3}, {38.1,87.0}, {43.7,87.0}, {45.9,96.0}, {35.4,97.0}, {31.2,86.0}, {34.1,85.3} } },
+        { x1 = 58.7, y1 = 3.9, x2 = 64.3, y2 = 10.8, cx = 61.5, cy = 7.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\moonstalker_runt_forever_1", poly = { {59.7,4.7}, {63.3,4.7}, {63.5,10.0}, {59.5,9.4} } },
+        { x1 = 32.6, y1 = 78.8, x2 = 43.6, y2 = 97.8, cx = 38.8, cy = 92.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\moonstalker_runt_forever_2", poly = { {34.3,79.6}, {37.4,80.3}, {37.6,84.6}, {41.2,90.0}, {42.5,90.0}, {42.8,94.6}, {35.9,97.0}, {35.0,87.3}, {33.4,84.9} } },
+        { x1 = 34.2, y1 = 17.6, x2 = 50.7, y2 = 60.0, cx = 42.5, cy = 42.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\moonstalker_runt_forever_3", poly = { {45.0,18.4}, {49.7,21.1}, {49.9,25.1}, {47.2,29.1}, {47.2,35.1}, {48.6,37.1}, {49.0,44.5}, {47.4,46.8}, {47.4,53.5}, {44.3,57.9}, {44.3,58.9}, {40.1,59.2}, {40.1,56.9}, {37.2,52.5}, {35.9,52.2}, {35.0,47.2}, {36.3,42.5}, {37.4,31.1}, {38.1,31.1}, {41.0,26.8}, {41.0,23.4} } },
     },
     ["Moonstalker Sire"] = {
-        { x1 = 30.4, y1 = 67.1, x2 = 46.2, y2 = 99.1, cx = 38.7, cy = 89.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\moonstalker_sire_1", poly = { {36.7,67.9}, {41.0,68.6}, {41.0,75.6}, {45.4,78.6}, {44.8,81.9}, {44.8,93.3}, {45.4,97.0}, {37.2,98.3}, {31.2,89.0}, {31.2,86.0}, {34.1,85.6}, {34.1,80.3}, {35.9,78.6} } },
-        { x1 = 57.7, y1 = 3.9, x2 = 65.3, y2 = 15.5, cx = 61.2, cy = 11.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\moonstalker_sire_2", poly = { {60.2,4.7}, {64.5,4.7}, {62.8,14.7}, {58.5,14.0} } },
+        { x1 = 32.4, y1 = 66.4, x2 = 46.5, y2 = 99.1, cx = 39.1, cy = 89.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\moonstalker_sire_forever_1", poly = { {37.0,67.2}, {41.0,69.2}, {40.8,74.6}, {43.7,78.9}, {45.4,78.9}, {45.2,91.3}, {45.7,92.6}, {45.0,96.7}, {37.0,98.3}, {33.2,91.3}, {33.2,87.6}, {34.3,86.0}, {34.1,80.6}, {36.1,77.6} } },
+        { x1 = 57.6, y1 = 3.9, x2 = 65.4, y2 = 15.2, cx = 61.7, cy = 7.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\moonstalker_sire_forever_2", poly = { {59.7,4.7}, {64.6,4.7}, {62.4,14.4}, {58.4,13.7} } },
+    },
+    ["Moonstrider"] = {
+        { x1 = 44.9, y1 = 66.8, x2 = 50.9, y2 = 74.4, cx = 47.9, cy = 70.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\moonstrider_1", poly = { {47.4,67.6}, {50.1,67.9}, {49.9,73.6}, {45.7,73.6}, {45.7,68.9} } },
+        { x1 = 56.2, y1 = 70.1, x2 = 61.8, y2 = 78.1, cx = 58.9, cy = 74.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\moonstrider_2", poly = { {58.1,70.9}, {61.0,70.9}, {59.9,77.3}, {57.0,76.9} } },
+        { x1 = 31.2, y1 = 39.2, x2 = 35.9, y2 = 45.1, cx = 33.4, cy = 41.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\moonstrider_3", poly = { {33.2,40.0}, {32.0,40.6}, {32.0,42.9}, {34.1,44.3}, {35.1,40.6} } },
+        { x1 = 54.4, y1 = 32.5, x2 = 59.8, y2 = 38.2, cx = 57.0, cy = 35.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\moonstrider_4", poly = { {56.7,33.3}, {55.4,34.2}, {55.2,36.2}, {58.2,37.4}, {59.0,33.9} } },
+        { x1 = 60.9, y1 = 49.6, x2 = 65.3, y2 = 57.0, cx = 63.0, cy = 53.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\moonstrider_5", poly = { {62.2,51.3}, {61.7,53.9}, {63.8,56.2}, {64.5,51.6}, {62.6,50.4} } },
+        { x1 = 29.5, y1 = 43.0, x2 = 44.7, y2 = 70.0, cx = 35.7, cy = 55.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\moonstrider_6", poly = { {41.0,43.8}, {43.9,43.8}, {43.9,50.2}, {41.4,53.8}, {41.0,57.9}, {39.6,59.9}, {39.6,63.9}, {38.8,69.2}, {30.3,68.9}, {30.3,51.5}, {34.3,49.8}, {37.4,49.8} } },
     },
     ["Moss Stalker"] = {
-        { x1 = 31.4, y1 = 7.6, x2 = 39.8, y2 = 18.9, cx = 35.4, cy = 14.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\moss_stalker_1", poly = { {33.5,8.4}, {36.6,8.4}, {39.0,16.5}, {32.2,18.1} } },
+        { x1 = 31.0, y1 = 7.9, x2 = 38.9, y2 = 18.5, cx = 35.1, cy = 14.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\moss_stalker_1", poly = { {33.4,8.7}, {37.6,11.0}, {38.1,16.4}, {31.8,17.7} } },
+    },
+    ["Mother Fang"] = {
+        { x1 = 58.0, y1 = 43.7, x2 = 64.1, y2 = 51.0, cx = 61.0, cy = 47.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mother_fang_1", poly = { {59.5,44.5}, {63.3,45.2}, {62.8,50.2}, {58.8,49.2} } },
     },
     ["Mottled Boar"] = {
-        { x1 = 38.4, y1 = 56.4, x2 = 49.1, y2 = 76.4, cx = 43.8, cy = 69.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mottled_boar_1", poly = { {42.8,57.2}, {47.0,59.9}, {48.3,71.2}, {45.0,75.6}, {40.3,75.6}, {39.4,70.6}, {39.2,62.5} } },
+        { x1 = 38.4, y1 = 56.4, x2 = 49.1, y2 = 76.4, cx = 43.8, cy = 66.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mottled_boar_forever_1", poly = { {43.0,57.2}, {46.5,58.5}, {48.3,66.9}, {45.0,75.3}, {40.5,75.6}, {39.2,66.9}, {39.2,63.5} } },
     },
     ["Mottled Drywallow Crocolisk"] = {
-        { x1 = 31.5, y1 = 43.4, x2 = 53.1, y2 = 68.2, cx = 42.3, cy = 54.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mottled_drywallow_crocolisk_1", poly = { {32.7,44.2}, {47.2,44.8}, {49.4,47.3}, {52.3,52.6}, {51.1,67.4}, {40.0,67.4}, {38.8,62.4}, {32.3,64.0} } },
+        { x1 = 37.3, y1 = 43.0, x2 = 64.3, y2 = 67.7, cx = 50.8, cy = 54.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mottled_drywallow_crocolisk_forever_1", poly = { {43.7,43.8}, {47.2,46.2}, {51.7,46.2}, {54.8,44.8}, {58.4,51.2}, {62.1,50.8}, {63.5,53.8}, {63.5,57.2}, {62.8,58.2}, {62.1,64.9}, {59.7,66.9}, {56.6,65.6}, {52.3,65.6}, {50.8,66.6}, {47.2,62.2}, {41.9,62.9}, {41.4,55.2}, {38.5,51.2}, {38.1,44.8} } },
+    },
+    ["Mottled Raptor"] = {
+        { x1 = 17.2, y1 = 37.3, x2 = 39.8, y2 = 57.0, cx = 30.6, cy = 43.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mottled_raptor_1", poly = { {30.3,38.1}, {33.4,39.5}, {38.1,39.5}, {38.1,45.8}, {39.0,52.2}, {36.3,52.2}, {33.9,48.5}, {27.2,48.5}, {24.1,53.2}, {23.6,56.2}, {18.0,52.2}, {19.4,44.5} } },
+    },
+    ["Mottled Razormaw"] = {
+        { x1 = 28.4, y1 = 39.7, x2 = 38.0, y2 = 51.0, cx = 33.4, cy = 46.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mottled_razormaw_1", poly = { {34.7,40.5}, {37.2,41.1}, {36.5,49.8}, {29.4,50.2}, {29.2,46.5} } },
+    },
+    ["Mottled Screecher"] = {
+        { x1 = 20.1, y1 = 39.7, x2 = 31.5, y2 = 58.0, cx = 24.6, cy = 48.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mottled_screecher_1", poly = { {27.8,40.5}, {30.7,41.5}, {30.3,48.5}, {28.3,48.5}, {25.4,52.8}, {23.6,57.2}, {20.9,57.2}, {21.4,47.5}, {24.9,44.8} } },
+    },
+    ["Mottled Scytheclaw"] = {
+        { x1 = 27.5, y1 = 38.7, x2 = 38.2, y2 = 54.6, cx = 32.9, cy = 48.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mottled_scytheclaw_1", poly = { {34.7,39.5}, {37.4,39.5}, {37.4,51.2}, {36.1,53.8}, {30.7,53.2}, {28.3,50.2}, {28.3,46.5}, {31.2,42.5}, {31.2,41.1} } },
+    },
+    ["Mottled Worg"] = {
+        { x1 = 42.4, y1 = 3.9, x2 = 65.8, y2 = 28.6, cx = 53.0, cy = 13.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mottled_worg_1", poly = { {54.8,4.7}, {64.8,4.7}, {65.0,11.7}, {61.0,11.7}, {56.3,18.1}, {53.5,18.1}, {50.8,22.1}, {49.0,27.1}, {43.2,27.8}, {45.4,17.7}, {48.3,13.7}, {48.3,10.0}, {52.1,9.7}, {54.8,5.7} } },
     },
     ["Mountain Boar"] = {
-        { x1 = 20.1, y1 = 7.9, x2 = 41.6, y2 = 52.3, cx = 32.3, cy = 34.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mountain_boar_1", poly = { {22.7,8.7}, {25.6,8.7}, {25.8,12.4}, {32.7,12.4}, {32.7,27.8}, {36.3,27.8}, {37.6,25.4}, {40.8,25.4}, {39.0,31.1}, {39.2,40.8}, {31.2,41.1}, {30.3,51.5}, {27.2,51.5}, {27.2,41.5}, {24.3,41.1}, {26.1,34.1}, {26.1,29.1}, {25.2,28.8}, {24.9,25.1}, {21.6,25.1}, {21.4,23.7}, {20.9,18.7}, {22.3,18.4} } },
+        { x1 = 24.1, y1 = 11.2, x2 = 40.7, y2 = 40.3, cx = 33.9, cy = 31.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mountain_boar_forever_1", poly = { {27.4,12.0}, {31.8,12.0}, {32.1,20.7}, {35.4,25.8}, {39.9,25.8}, {39.6,38.1}, {34.3,39.5}, {28.3,38.8}, {28.3,32.4}, {24.9,27.4}, {26.5,20.1}, {27.4,18.4} } },
+    },
+    ["Mountain Buzzard"] = {
+        { x1 = 69.4, y1 = 52.0, x2 = 83.7, y2 = 79.7, cx = 75.6, cy = 70.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mountain_buzzard_1", poly = { {76.4,52.8}, {79.1,52.8}, {82.9,57.9}, {79.3,78.9}, {76.6,78.9}, {74.2,75.3}, {70.2,75.6}, {70.4,69.2}, {73.3,65.2}, {73.3,62.5}, {75.5,59.2} } },
+        { x1 = 64.3, y1 = 47.6, x2 = 69.9, y2 = 55.9, cx = 66.9, cy = 52.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mountain_buzzard_2", poly = { {66.3,48.4}, {65.1,49.6}, {65.1,53.0}, {68.2,55.1}, {69.1,51.9} } },
+    },
+    ["Mountain Cougar"] = {
+        { x1 = 38.4, y1 = 80.1, x2 = 57.4, y2 = 95.8, cx = 44.0, cy = 90.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mountain_cougar_1", poly = { {39.6,80.9}, {43.4,81.6}, {46.3,86.6}, {48.3,87.6}, {56.6,87.3}, {56.6,92.0}, {42.8,95.0}, {39.2,91.0} } },
     },
     ["Mountain Lion"] = {
-        { x1 = 27.5, y1 = 72.1, x2 = 51.4, y2 = 97.8, cx = 36.7, cy = 86.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mountain_lion_1", poly = { {47.7,72.9}, {50.6,73.2}, {50.6,77.9}, {41.0,83.9}, {40.5,97.0}, {37.9,97.0}, {35.6,90.6}, {31.2,90.6}, {31.0,87.3}, {28.3,87.3}, {29.0,74.6}, {31.4,74.6}, {31.6,78.3}, {35.6,82.3}, {40.3,82.3}, {40.5,77.3} } },
+        { x1 = 32.2, y1 = 19.3, x2 = 46.2, y2 = 31.9, cx = 41.4, cy = 24.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mountain_lion_forever_1", poly = { {37.0,20.1}, {45.0,20.1}, {45.4,29.8}, {41.6,31.1}, {38.8,26.8}, {37.4,26.8}, {35.6,25.1}, {33.0,25.1}, {33.2,21.1}, {36.3,21.1} } },
+    },
+    ["Mowgh"] = {
+        { x1 = 43.7, y1 = 27.3, x2 = 50.7, y2 = 34.6, cx = 47.2, cy = 30.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mowgh_1", poly = { {47.0,28.1}, {49.4,28.1}, {49.9,32.1}, {45.0,33.8}, {44.5,29.8} } },
+    },
+    ["Mudrock Borer"] = {
+        { x1 = 66.0, y1 = 48.4, x2 = 76.5, y2 = 68.0, cx = 71.5, cy = 62.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mudrock_borer_1", poly = { {66.8,49.2}, {73.3,49.2}, {75.7,52.2}, {75.7,67.2}, {67.3,65.9}, {67.5,53.8}, {66.8,52.8} } },
+    },
+    ["Mudrock Burrower"] = {
+        { x1 = 61.6, y1 = 37.0, x2 = 71.4, y2 = 54.0, cx = 66.5, cy = 43.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mudrock_burrower_1", poly = { {66.6,37.8}, {69.5,37.8}, {69.7,38.5}, {70.6,47.5}, {69.5,53.2}, {66.6,52.8}, {66.6,50.2}, {63.0,45.5}, {62.4,38.1} } },
+    },
+    ["Mudrock Snapjaw"] = {
+        { x1 = 66.5, y1 = 48.4, x2 = 76.3, y2 = 68.4, cx = 71.2, cy = 62.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mudrock_snapjaw_1", poly = { {67.5,49.2}, {74.4,49.8}, {75.5,67.6}, {67.3,65.6} } },
+    },
+    ["Mudrock Spikeshell"] = {
+        { x1 = 62.2, y1 = 3.9, x2 = 80.8, y2 = 44.6, cx = 69.8, cy = 9.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mudrock_spikeshell_1", poly = { {67.5,4.7}, {74.2,4.7}, {74.4,11.7}, {77.5,16.4}, {78.4,16.4}, {78.4,21.4}, {80.0,23.7}, {80.0,29.4}, {79.1,30.8}, {79.3,43.8}, {76.2,43.5}, {72.6,32.8}, {72.6,22.7}, {70.8,18.4}, {67.3,13.0}, {63.5,13.0}, {63.0,7.7}, {65.5,7.7} } },
     },
     ["Mudrock Tortoise"] = {
-        { x1 = 51.5, y1 = 4.5, x2 = 67.0, y2 = 45.3, cx = 58.9, cy = 15.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mudrock_tortoise_1", poly = { {52.3,8.0}, {58.6,5.3}, {62.3,5.6}, {64.6,17.3}, {65.6,27.5}, {66.2,44.5}, {63.3,44.5}, {54.1,17.9} } },
+        { x1 = 62.9, y1 = 3.9, x2 = 81.2, y2 = 45.3, cx = 76.2, cy = 24.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mudrock_tortoise_forever_1", poly = { {71.0,4.7}, {74.4,5.4}, {73.9,13.0}, {77.3,17.4}, {77.3,19.4}, {80.4,23.7}, {80.2,29.1}, {79.1,30.8}, {79.3,44.5}, {76.2,43.8}, {72.4,31.8}, {72.4,21.4}, {69.5,17.1}, {65.3,16.4}, {64.6,13.7}, {63.7,9.0}, {68.2,9.4} } },
+    },
+    ["Murderous Blisterpaw"] = {
+        { x1 = 54.0, y1 = 20.3, x2 = 69.8, y2 = 38.6, cx = 58.3, cy = 29.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\murderous_blisterpaw_1", poly = { {55.7,21.1}, {58.4,21.4}, {59.5,25.4}, {62.4,29.8}, {66.8,29.4}, {69.0,37.5}, {63.7,37.8}, {61.2,34.1}, {54.8,31.4} } },
+    },
+    ["Mystmane"] = {
+        { x1 = 57.3, y1 = 30.6, x2 = 62.9, y2 = 38.9, cx = 60.2, cy = 35.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\mystmane_1", poly = { {58.8,31.4}, {62.1,31.8}, {62.1,37.5}, {58.1,38.1} } },
+    },
+    ["Naraxis"] = {
+        { x1 = 85.6, y1 = 45.6, x2 = 89.5, y2 = 52.7, cx = 87.6, cy = 49.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\naraxis_1", poly = { {86.6,46.7}, {86.4,51.0}, {88.5,51.9}, {88.7,47.5}, {87.9,46.4} } },
+    },
+    ["Needles Cougar"] = {
+        { x1 = 5.0, y1 = 4.6, x2 = 38.9, y2 = 57.7, cx = 20.3, cy = 29.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\needles_cougar_1", poly = { {6.9,5.4}, {9.6,6.0}, {12.9,11.4}, {16.5,14.4}, {19.8,19.4}, {23.8,20.1}, {26.9,24.4}, {31.6,24.1}, {29.0,32.8}, {29.0,38.8}, {33.4,45.5}, {35.6,45.5}, {38.1,48.5}, {36.3,55.9}, {31.8,56.9}, {28.1,53.5}, {24.5,48.5}, {23.2,48.5}, {22.0,47.2}, {11.4,33.1}, {11.4,27.4}, {7.8,22.1}, {7.8,20.7}, {5.8,17.7}, {6.7,13.0} } },
+        { x1 = 46.6, y1 = 39.3, x2 = 71.4, y2 = 66.4, cx = 60.7, cy = 50.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\needles_cougar_2", poly = { {52.3,40.1}, {56.3,43.1}, {64.6,43.8}, {69.3,48.8}, {69.5,54.5}, {70.6,56.5}, {68.6,65.6}, {59.7,61.9}, {56.6,57.2}, {52.1,57.2}, {50.8,59.2}, {47.4,59.5}, {47.9,55.2}, {48.6,54.2}, {49.0,41.8} } },
     },
     ["Night Web Matriarch"] = {
-        { x1 = 20.4, y1 = 55.2, x2 = 25.6, y2 = 62.9, cx = 23.0, cy = 57.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\night_web_matriarch_1", poly = { {21.4,56.0}, {24.8,56.3}, {24.2,62.1}, {21.2,62.1} } },
+        { x1 = 20.7, y1 = 56.3, x2 = 25.2, y2 = 61.7, cx = 22.8, cy = 59.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\night_web_matriarch_forever_1", poly = { {23.0,57.4}, {22.1,57.1}, {21.5,59.7}, {23.8,60.9}, {24.4,59.4} } },
     },
     ["Night Web Spider"] = {
-        { x1 = 21.0, y1 = 55.8, x2 = 29.5, y2 = 64.2, cx = 24.9, cy = 59.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\night_web_spider_1", poly = { {21.8,56.6}, {28.5,57.2}, {28.7,61.5}, {22.2,63.4} } },
+        { x1 = 20.6, y1 = 55.4, x2 = 28.2, y2 = 63.3, cx = 23.9, cy = 59.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\night_web_spider_forever_1", poly = { {21.4,56.2}, {27.2,57.2}, {27.4,61.2}, {21.4,62.5} } },
+    },
+    ["Nightmare Grizzly"] = {
+        { x1 = 77.6, y1 = 34.3, x2 = 96.8, y2 = 62.7, cx = 85.4, cy = 49.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\nightmare_grizzly_1", poly = { {93.1,35.1}, {96.0,35.8}, {96.0,39.8}, {94.4,40.1}, {91.8,44.1}, {91.8,48.8}, {90.4,50.8}, {90.6,59.9}, {83.3,61.9}, {82.2,53.8}, {80.2,50.8}, {78.4,43.8}, {80.0,44.8}, {84.0,44.8}, {86.9,40.5}, {87.3,38.1} } },
     },
     ["Nightsaber"] = {
-        { x1 = 46.0, y1 = 46.7, x2 = 72.3, y2 = 69.4, cx = 54.8, cy = 59.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\nightsaber_1", poly = { {46.8,47.5}, {49.9,48.5}, {51.2,52.5}, {55.7,52.5}, {57.0,53.5}, {63.3,53.5}, {65.5,48.5}, {68.6,49.2}, {71.5,52.5}, {71.5,57.2}, {66.6,57.2}, {64.6,63.2}, {58.8,65.9}, {57.0,65.9}, {56.6,68.6}, {49.0,63.9} } },
+        { x1 = 46.4, y1 = 45.7, x2 = 72.3, y2 = 68.7, cx = 55.7, cy = 58.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\nightsaber_forever_1", poly = { {47.2,46.5}, {49.9,46.8}, {53.5,52.2}, {63.0,52.2}, {65.3,48.8}, {68.6,48.8}, {71.5,57.2}, {67.9,57.2}, {64.1,62.9}, {57.7,65.2}, {55.9,67.9}, {49.0,63.5} } },
+    },
+    ["Nightsaber Guardian"] = {
+        { x1 = 67.8, y1 = 21.3, x2 = 81.6, y2 = 50.0, cx = 74.7, cy = 35.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\nightsaber_guardian_1", poly = { {71.9,22.1}, {76.6,22.4}, {80.8,35.8}, {80.8,40.1}, {75.1,49.2}, {70.2,46.8}, {70.4,38.8}, {68.6,34.8}, {68.6,30.8}, {69.9,28.8}, {69.7,23.4} } },
+    },
+    ["Nightsaber Stalker"] = {
+        { x1 = 35.3, y1 = 46.4, x2 = 71.2, y2 = 81.4, cx = 49.8, cy = 65.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\nightsaber_stalker_1", poly = { {43.9,47.2}, {46.5,47.5}, {49.0,51.2}, {52.3,51.2}, {55.7,56.2}, {61.0,56.2}, {64.1,51.5}, {67.7,50.2}, {70.4,50.8}, {70.4,54.8}, {69.3,54.8}, {65.5,60.5}, {65.0,74.9}, {53.7,76.3}, {50.8,80.6}, {44.1,77.6}, {41.2,73.2}, {38.5,73.2}, {38.8,63.5}, {36.1,59.2}, {39.0,51.8}, {39.0,47.8}, {43.4,47.8} } },
+    },
+    ["Nightscreech"] = {
+        { x1 = 37.7, y1 = 52.0, x2 = 42.2, y2 = 58.7, cx = 39.9, cy = 56.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\nightscreech_1", poly = { {38.5,52.8}, {41.0,52.8}, {41.4,57.9}, {38.5,57.9} } },
     },
     ["Noxious Plaguebat"] = {
-        { x1 = 42.4, y1 = 48.4, x2 = 80.5, y2 = 80.4, cx = 70.6, cy = 61.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\noxious_plaguebat_1", poly = { {53.7,49.2}, {56.6,49.5}, {56.8,52.2}, {61.9,52.5}, {62.1,55.2}, {69.5,54.2}, {72.6,51.8}, {78.4,52.8}, {78.0,63.2}, {79.3,63.9}, {79.7,75.3}, {76.6,76.3}, {76.2,79.6}, {71.7,79.6}, {71.3,76.9}, {68.6,76.9}, {67.3,77.9}, {67.3,72.2}, {63.7,71.6}, {64.1,64.5}, {61.2,64.2}, {60.6,64.9}, {60.1,61.5}, {54.3,61.5}, {54.1,66.2}, {49.9,69.9}, {43.2,69.9}, {43.2,63.2}, {47.0,60.2}, {47.7,54.8}, {53.0,53.8} } },
+        { x1 = 35.7, y1 = 38.7, x2 = 80.8, y2 = 80.1, cx = 49.5, cy = 54.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\noxious_plaguebat_forever_1", poly = { {45.7,39.5}, {53.7,41.8}, {53.7,42.8}, {56.6,47.2}, {60.8,47.2}, {63.7,42.5}, {69.0,43.5}, {69.0,47.5}, {71.9,51.8}, {78.4,52.8}, {78.0,65.6}, {80.0,74.9}, {78.0,75.6}, {75.5,79.3}, {71.9,79.3}, {70.8,77.6}, {67.5,77.6}, {67.5,75.9}, {64.6,71.6}, {63.7,71.6}, {63.7,69.2}, {60.8,64.9}, {59.7,64.2}, {55.2,64.2}, {53.7,66.6}, {49.7,69.6}, {48.6,68.6}, {44.5,68.6}, {43.4,69.6}, {43.2,63.2}, {40.3,58.9}, {36.5,57.9}, {36.5,56.9}, {37.2,51.2}, {40.5,46.8}, {40.5,43.8}, {43.2,43.1} } },
     },
     ["Oasis Snapjaw"] = {
-        { x1 = 44.0, y1 = 34.9, x2 = 50.2, y2 = 43.3, cx = 47.1, cy = 38.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\oasis_snapjaw_1", poly = { {44.8,35.7}, {49.4,37.2}, {49.4,42.5}, {45.0,42.5} } },
-        { x1 = 52.7, y1 = 38.0, x2 = 58.4, y2 = 46.4, cx = 55.5, cy = 42.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\oasis_snapjaw_2", poly = { {54.1,38.8}, {57.6,40.0}, {57.2,45.6}, {53.5,45.0} } },
+        { x1 = 44.2, y1 = 34.7, x2 = 50.5, y2 = 43.3, cx = 47.1, cy = 39.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\oasis_snapjaw_forever_1", poly = { {45.0,35.5}, {48.8,36.8}, {49.7,42.5}, {45.0,41.5} } },
+        { x1 = 52.9, y1 = 38.0, x2 = 57.8, y2 = 46.0, cx = 55.4, cy = 43.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\oasis_snapjaw_forever_2", poly = { {54.1,38.8}, {56.8,38.8}, {57.0,45.2}, {53.7,44.5} } },
     },
     ["Ol' Sooty"] = {
-        { x1 = 34.5, y1 = 58.8, x2 = 41.9, y2 = 66.3, cx = 38.2, cy = 62.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ol_sooty_1", poly = { {35.3,59.6}, {41.1,59.9}, {40.9,65.5}, {35.7,65.2} } },
+        { x1 = 34.2, y1 = 58.4, x2 = 41.3, y2 = 65.7, cx = 37.9, cy = 61.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ol_sooty_forever_1", poly = { {35.0,59.2}, {40.3,59.5}, {40.5,64.9}, {35.9,64.9} } },
+    },
+    ["Old Cliff Jumper"] = {
+        { x1 = 12.1, y1 = 44.7, x2 = 25.7, y2 = 58.7, cx = 19.2, cy = 51.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\old_cliff_jumper_1", poly = { {17.4,45.5}, {23.6,48.8}, {24.9,55.5}, {13.8,57.9}, {12.9,51.2}, {14.3,50.8} } },
+    },
+    ["Old Grizzlegut"] = {
+        { x1 = 55.5, y1 = 53.0, x2 = 62.9, y2 = 64.7, cx = 59.1, cy = 58.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\old_grizzlegut_1", poly = { {57.2,53.8}, {59.9,53.8}, {61.5,56.9}, {62.1,63.9}, {56.3,59.9} } },
+        { x1 = 64.2, y1 = 38.7, x2 = 72.3, y2 = 51.6, cx = 67.9, cy = 47.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\old_grizzlegut_2", poly = { {68.6,39.5}, {71.5,39.8}, {70.4,50.8}, {65.0,49.2}, {65.0,45.2}, {65.7,45.2}, {68.4,41.1} } },
+    },
+    ["Old Rusthowl"] = {
+        { x1 = 49.1, y1 = 64.1, x2 = 57.8, y2 = 74.7, cx = 53.5, cy = 68.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\old_rusthowl_1", poly = { {54.1,64.9}, {56.8,64.9}, {57.0,68.6}, {53.9,73.9}, {51.2,73.9}, {49.9,67.2} } },
+    },
+    ["Old Vicejaw"] = {
+        { x1 = 49.1, y1 = 48.4, x2 = 58.5, y2 = 66.7, cx = 54.0, cy = 60.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\old_vicejaw_1", poly = { {52.3,49.2}, {55.2,49.5}, {55.2,55.5}, {57.2,58.5}, {57.7,63.5}, {49.9,65.9}, {50.3,60.5}, {51.9,58.2} } },
+    },
+    ["Ombassa"] = {
+        { x1 = 58.0, y1 = 51.4, x2 = 61.5, y2 = 57.6, cx = 59.7, cy = 53.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ombassa_1", poly = { {58.8,52.2}, {58.8,56.2}, {60.0,56.8}, {60.7,53.3} } },
     },
     ["Ornery Galestrider"] = {
-        { x1 = 43.1, y1 = 64.1, x2 = 67.2, y2 = 86.1, cx = 50.1, cy = 76.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ornery_galestrider_1", poly = { {61.9,64.9}, {66.4,65.6}, {64.6,74.6}, {56.8,73.9}, {56.1,78.6}, {52.8,78.9}, {52.8,83.6}, {47.9,85.3}, {47.7,83.9}, {43.9,83.6}, {44.1,79.6}, {46.1,79.3}, {46.1,71.9}, {50.6,71.9}, {51.2,69.9}, {56.3,69.9} } },
+        { x1 = 43.1, y1 = 58.4, x2 = 68.3, y2 = 89.8, cx = 59.2, cy = 68.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ornery_galestrider_1", poly = { {56.6,59.2}, {61.0,59.9}, {63.7,64.5}, {66.1,64.5}, {67.5,70.6}, {55.7,77.9}, {53.0,81.9}, {51.4,88.3}, {47.0,89.0}, {43.9,84.3}, {43.9,79.6}, {44.5,78.6}, {44.5,71.2}, {49.2,71.9}, {51.9,67.6}, {53.5,67.6}, {56.1,63.5} } },
     },
     ["Ornery Plainstrider"] = {
-        { x1 = 33.5, y1 = 20.7, x2 = 41.9, y2 = 30.8, cx = 37.5, cy = 25.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ornery_plainstrider_1", poly = { {38.2,21.5}, {40.9,21.5}, {41.1,25.9}, {38.4,30.0}, {34.3,30.0}, {34.5,23.7} } },
-        { x1 = 39.7, y1 = 6.7, x2 = 50.3, y2 = 19.5, cx = 44.3, cy = 13.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ornery_plainstrider_2", poly = { {46.6,7.5}, {49.5,7.8}, {49.5,14.0}, {47.4,14.4}, {46.8,18.1}, {42.5,18.7}, {40.5,11.9} } },
-        { x1 = 41.7, y1 = 39.8, x2 = 64.5, y2 = 56.7, cx = 52.6, cy = 48.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ornery_plainstrider_3", poly = { {45.8,40.6}, {57.1,44.6}, {58.5,47.7}, {63.4,46.5}, {63.7,50.9}, {61.0,55.9}, {47.0,53.0}, {46.8,49.0}, {42.5,45.9}, {42.5,41.8} } },
-        { x1 = 56.3, y1 = 3.9, x2 = 63.4, y2 = 14.5, cx = 60.3, cy = 7.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ornery_plainstrider_4", poly = { {57.1,4.7}, {62.4,5.6}, {62.6,13.7}, {59.8,13.4} } },
-        { x1 = 56.9, y1 = 26.7, x2 = 65.5, y2 = 38.6, cx = 61.0, cy = 33.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ornery_plainstrider_5", poly = { {58.9,27.5}, {62.8,27.5}, {64.7,35.3}, {59.1,37.8}, {57.7,34.6} } },
+        { x1 = 57.3, y1 = 3.9, x2 = 63.2, y2 = 10.8, cx = 60.2, cy = 7.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ornery_plainstrider_forever_1", poly = { {58.1,4.7}, {61.7,4.7}, {62.4,10.0}, {58.8,9.7} } },
+        { x1 = 57.6, y1 = 26.6, x2 = 63.4, y2 = 36.3, cx = 60.6, cy = 33.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ornery_plainstrider_forever_2", poly = { {59.7,27.4}, {62.6,27.8}, {62.4,35.5}, {58.4,34.8} } },
+        { x1 = 36.2, y1 = 8.2, x2 = 49.6, y2 = 26.9, cx = 44.4, cy = 13.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ornery_plainstrider_forever_3", poly = { {45.9,9.0}, {48.8,9.4}, {46.8,16.1}, {44.1,16.7}, {39.9,23.1}, {39.6,26.1}, {37.0,25.4}, {37.2,21.7}, {40.3,17.1}, {40.3,11.7} } },
+        { x1 = 45.7, y1 = 39.3, x2 = 64.1, y2 = 55.6, cx = 54.9, cy = 50.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ornery_plainstrider_forever_4", poly = { {46.5,40.1}, {48.6,40.1}, {51.9,45.5}, {56.6,45.2}, {57.7,46.8}, {63.3,46.8}, {62.8,51.2}, {60.8,51.2}, {59.2,53.5}, {53.2,54.8}, {51.4,52.2}, {47.9,52.2} } },
     },
     ["Panther"] = {
-        { x1 = 24.9, y1 = 3.9, x2 = 32.6, y2 = 18.3, cx = 28.8, cy = 8.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\panther_1", poly = { {27.3,4.7}, {31.8,5.9}, {31.6,16.8}, {26.1,17.5}, {25.7,5.9} } },
+        { x1 = 25.0, y1 = 3.9, x2 = 32.4, y2 = 18.2, cx = 28.7, cy = 8.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\panther_forever_1", poly = { {27.4,4.7}, {31.6,5.7}, {31.2,16.4}, {26.3,17.4}, {25.8,5.7} } },
+        { x1 = 35.5, y1 = 27.3, x2 = 42.7, y2 = 38.6, cx = 38.7, cy = 32.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\panther_forever_2", poly = { {39.2,28.1}, {41.9,28.8}, {41.9,32.1}, {39.2,36.1}, {39.0,37.8}, {36.3,37.8}, {36.3,32.1} } },
+    },
+    ["Pesterhide Hyena"] = {
+        { x1 = 17.7, y1 = 18.3, x2 = 53.4, y2 = 63.3, cx = 27.9, cy = 39.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\pesterhide_hyena_1", poly = { {19.8,19.1}, {24.5,19.1}, {26.9,22.7}, {31.6,22.7}, {34.3,21.7}, {36.7,24.7}, {38.8,34.8}, {36.5,38.1}, {36.5,44.1}, {41.0,50.8}, {45.0,50.8}, {48.1,46.2}, {49.0,42.8}, {51.9,43.1}, {52.6,51.8}, {51.0,54.2}, {51.0,59.2}, {44.5,62.5}, {41.4,58.2}, {38.8,57.2}, {34.3,57.5}, {27.2,52.8}, {24.1,47.8}, {22.0,47.5}, {18.5,41.8}, {18.5,37.8}, {21.2,33.8}, {21.2,27.1} } },
+    },
+    ["Pesterhide Snarler"] = {
+        { x1 = 4.8, y1 = 7.9, x2 = 28.0, y2 = 41.3, cx = 18.0, cy = 28.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\pesterhide_snarler_1", poly = { {10.5,8.7}, {12.9,8.7}, {15.8,13.4}, {16.5,13.4}, {18.0,16.4}, {18.5,18.7}, {21.4,23.1}, {27.2,23.4}, {26.5,28.1}, {25.4,28.1}, {19.6,37.5}, {19.6,40.5}, {14.5,37.8}, {11.4,27.8}, {5.6,18.1}, {5.6,14.0} } },
+        { x1 = 48.2, y1 = 40.7, x2 = 70.1, y2 = 64.3, cx = 62.7, cy = 52.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\pesterhide_snarler_2", poly = { {51.9,41.5}, {55.5,41.8}, {57.2,44.5}, {62.8,44.8}, {69.3,48.8}, {69.3,52.8}, {66.1,57.5}, {66.1,63.5}, {57.0,59.2}, {57.0,53.2}, {53.9,48.5}, {49.0,45.8}, {49.0,41.8} } },
     },
     ["Plague Lurker"] = {
-        { x1 = 50.2, y1 = 41.2, x2 = 70.4, y2 = 68.1, cx = 57.0, cy = 52.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\plague_lurker_1", poly = { {61.8,42.0}, {69.6,42.9}, {68.8,58.0}, {64.9,59.9}, {62.7,53.4}, {60.2,55.9}, {60.2,62.7}, {58.0,66.0}, {52.0,67.3}, {51.0,56.5}, {53.9,56.5}, {54.1,59.9}, {54.9,58.0}, {52.0,54.6}, {53.5,42.9}, {56.3,42.9}, {56.1,47.8}, {58.0,48.5}, {61.8,45.7} } },
+        { x1 = 50.0, y1 = 41.0, x2 = 70.1, y2 = 66.7, cx = 60.0, cy = 52.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\plague_lurker_forever_1", poly = { {62.1,41.8}, {64.8,41.8}, {69.3,48.5}, {67.9,59.2}, {61.7,59.2}, {58.6,63.9}, {57.9,65.9}, {52.6,65.9}, {50.8,56.9}, {51.9,55.2}, {53.7,43.1}, {56.3,43.1}, {57.2,44.5}, {60.4,44.5} } },
     },
     ["Plaguebat"] = {
-        { x1 = 3.0, y1 = 38.7, x2 = 76.3, y2 = 93.1, cx = 30.7, cy = 76.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\plaguebat_1", poly = { {3.8,39.5}, {7.8,40.8}, {10.9,58.2}, {22.5,58.2}, {23.6,62.2}, {32.1,62.2}, {32.5,64.9}, {45.0,64.9}, {45.4,68.2}, {49.2,68.9}, {50.1,73.6}, {61.5,73.6}, {61.7,71.6}, {64.8,71.6}, {67.7,78.9}, {73.5,80.3}, {75.5,87.3}, {65.9,87.3}, {65.5,88.3}, {58.8,89.3}, {47.2,89.3}, {45.9,90.3}, {41.0,89.3}, {40.5,88.3}, {27.6,88.3}, {27.4,92.3}, {23.4,92.3}, {22.3,85.3}, {16.5,85.3}, {10.7,82.3}, {10.9,62.2}, {8.5,61.9}, {4.9,56.2} } },
+        { x1 = 66.7, y1 = 77.8, x2 = 74.5, y2 = 86.4, cx = 70.1, cy = 81.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\plaguebat_forever_1", poly = { {67.5,78.6}, {71.9,79.3}, {73.7,85.6}, {67.9,83.6} } },
+        { x1 = 0.1, y1 = 30.3, x2 = 65.4, y2 = 89.8, cx = 29.6, cy = 68.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\plaguebat_forever_2", poly = { {1.6,31.1}, {4.9,31.1}, {7.3,45.5}, {10.9,50.8}, {18.5,50.8}, {19.4,52.2}, {26.7,51.8}, {28.1,53.8}, {34.7,53.8}, {38.8,52.8}, {46.5,63.9}, {51.0,64.9}, {51.0,68.6}, {54.6,73.9}, {60.8,73.9}, {61.7,72.6}, {64.6,72.6}, {64.1,76.9}, {60.4,76.9}, {58.8,79.3}, {51.2,82.9}, {47.2,82.9}, {43.2,89.0}, {41.0,89.0}, {40.1,87.6}, {34.1,87.6}, {31.2,88.6}, {27.8,83.6}, {21.4,83.6}, {16.7,84.9}, {14.9,82.3}, {12.7,82.3}, {11.8,75.9}, {8.2,70.6}, {7.6,70.6}, {7.8,59.9}, {4.9,55.5}, {4.0,51.8}, {0.9,37.1} } },
     },
     ["Plagued Swine"] = {
-        { x1 = 11.3, y1 = 25.4, x2 = 19.7, y2 = 38.2, cx = 15.7, cy = 33.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\plagued_swine_1", poly = { {14.4,26.2}, {18.5,27.1}, {18.9,37.4}, {12.1,35.3} } },
+        { x1 = 8.8, y1 = 22.9, x2 = 20.4, y2 = 37.9, cx = 14.6, cy = 28.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\plagued_swine_forever_1", poly = { {9.6,23.7}, {15.4,23.7}, {17.6,26.4}, {19.6,31.1}, {18.5,37.1}, {12.2,35.1}, {12.2,31.8}, {9.8,28.1} } },
+    },
+    ["Plaguewing Vulture"] = {
+        { x1 = 30.4, y1 = 68.4, x2 = 37.1, y2 = 83.1, cx = 34.1, cy = 73.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\plaguewing_vulture_1", poly = { {31.2,69.2}, {36.3,71.9}, {36.3,82.3}, {33.4,82.3} } },
+        { x1 = 51.1, y1 = 62.4, x2 = 68.3, y2 = 89.4, cx = 55.8, cy = 82.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\plaguewing_vulture_2", poly = { {55.5,63.2}, {58.1,63.5}, {57.2,77.9}, {59.9,81.9}, {67.5,83.6}, {67.0,88.3}, {58.8,88.6}, {51.9,84.3}, {52.6,72.9}, {55.2,68.9} } },
+    },
+    ["Plains Coyote"] = {
+        { x1 = 50.2, y1 = 80.1, x2 = 56.7, y2 = 92.8, cx = 53.5, cy = 84.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\plains_coyote_1", poly = { {52.8,80.9}, {55.9,82.6}, {55.7,92.0}, {53.0,92.0}, {53.0,89.3}, {51.0,86.3}, {51.0,81.6} } },
     },
     ["Plains Creeper"] = {
-        { x1 = 13.3, y1 = 23.0, x2 = 31.4, y2 = 57.6, cx = 22.8, cy = 36.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\plains_creeper_1", poly = { {14.1,42.0}, {16.3,30.6}, {25.9,23.8}, {28.8,24.1}, {30.6,32.1}, {30.6,36.4}, {24.1,56.5}, {21.2,56.8}, {14.7,52.8} } },
-        { x1 = 30.0, y1 = 26.1, x2 = 76.5, y2 = 79.5, cx = 53.2, cy = 47.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\plains_creeper_2", poly = { {30.8,57.1}, {33.9,35.5}, {35.5,28.1}, {61.8,26.9}, {65.1,27.2}, {71.2,31.2}, {75.3,43.2}, {75.7,50.0}, {70.0,61.7}, {43.1,78.7}, {40.4,78.7}, {33.3,68.5} } },
+        { x1 = 15.7, y1 = 31.0, x2 = 22.6, y2 = 38.6, cx = 19.5, cy = 34.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\plains_creeper_forever_1", poly = { {16.5,31.8}, {21.8,32.8}, {21.8,37.8}, {16.7,36.1} } },
+        { x1 = 35.7, y1 = 29.0, x2 = 59.2, y2 = 75.4, cx = 42.5, cy = 54.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\plains_creeper_forever_2", poly = { {53.0,29.8}, {58.1,30.1}, {58.4,34.8}, {51.4,39.1}, {47.9,44.5}, {47.9,52.2}, {49.0,54.2}, {50.1,61.2}, {48.8,61.2}, {45.0,66.9}, {44.5,74.6}, {41.9,73.9}, {41.9,67.6}, {40.3,60.9}, {36.5,55.5}, {37.4,50.8}, {37.6,42.5}, {38.8,40.8}, {39.0,33.8}, {45.9,34.1}, {46.5,33.1}, {50.8,33.1} } },
+        { x1 = 55.5, y1 = 32.6, x2 = 73.4, y2 = 55.0, cx = 64.4, cy = 45.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\plains_creeper_forever_3", poly = { {66.1,33.4}, {70.4,34.8}, {70.6,43.1}, {72.6,50.8}, {71.3,50.8}, {69.3,53.8}, {66.6,54.2}, {65.3,52.2}, {60.1,52.2}, {56.6,53.5}, {56.3,42.5}, {59.5,41.8}, {60.8,39.8}, {62.8,39.8}, {65.9,35.1} } },
+    },
+    ["Plains Prowler"] = {
+        { x1 = 65.3, y1 = 31.3, x2 = 81.6, y2 = 43.9, cx = 73.1, cy = 37.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\plains_prowler_1", poly = { {69.3,32.1}, {75.1,32.1}, {76.4,34.1}, {80.0,33.8}, {80.8,42.5}, {70.2,43.1}, {67.3,38.1}, {66.1,37.8}, {66.1,34.1} } },
+    },
+    ["Plainstrider"] = {
+        { x1 = 39.7, y1 = 72.8, x2 = 51.8, y2 = 87.1, cx = 45.8, cy = 81.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\plainstrider_1", poly = { {42.1,73.6}, {48.6,74.9}, {51.0,83.6}, {47.9,86.3}, {40.5,84.6} } },
     },
     ["Porcine Entourage"] = {
-        { x1 = 67.2, y1 = 75.0, x2 = 73.9, y2 = 86.3, cx = 70.4, cy = 79.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\porcine_entourage_1", poly = { {68.0,75.8}, {73.1,78.6}, {71.0,85.5}, {68.2,85.2} } },
+        { x1 = 66.2, y1 = 71.1, x2 = 73.2, y2 = 84.4, cx = 69.8, cy = 77.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\porcine_entourage_forever_1", poly = { {67.0,71.9}, {69.7,71.9}, {72.4,76.9}, {70.8,83.6}, {67.9,82.9} } },
     },
     ["Prairie Stalker"] = {
-        { x1 = 29.8, y1 = 20.6, x2 = 65.0, y2 = 77.0, cx = 47.4, cy = 44.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\prairie_stalker_1", poly = { {32.2,21.4}, {35.1,21.4}, {35.9,30.0}, {40.4,34.7}, {43.0,34.4}, {43.6,28.5}, {57.3,32.5}, {58.1,40.6}, {61.4,42.7}, {60.8,49.8}, {64.2,49.2}, {62.6,73.4}, {59.7,73.4}, {58.9,76.2}, {53.4,74.6}, {54.4,68.4}, {53.0,68.1}, {53.4,60.1}, {51.2,55.4}, {44.6,58.2}, {40.4,57.3}, {39.6,52.3}, {32.6,53.9}, {32.8,45.8}, {34.7,45.2}, {30.6,44.3}, {30.6,39.9}, {34.0,38.4}, {31.4,29.4} } },
+        { x1 = 32.6, y1 = 34.0, x2 = 60.5, y2 = 75.4, cx = 43.3, cy = 49.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\prairie_stalker_forever_1", poly = { {33.6,34.8}, {39.2,38.8}, {41.0,41.5}, {44.1,41.5}, {47.0,39.5}, {50.3,44.8}, {51.9,44.8}, {53.5,47.2}, {55.9,47.2}, {55.7,52.8}, {59.7,58.5}, {59.7,74.6}, {53.9,72.9}, {53.7,68.2}, {49.2,61.5}, {47.9,61.5}, {41.6,57.9}, {35.0,57.5}, {35.2,51.8}, {34.5,50.8}, {35.0,41.5}, {33.4,39.1} } },
     },
     ["Prairie Wolf"] = {
-        { x1 = 32.1, y1 = 45.4, x2 = 58.8, y2 = 82.9, cx = 39.8, cy = 69.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\prairie_wolf_1", poly = { {37.1,46.2}, {43.2,49.5}, {44.6,65.2}, {49.8,56.4}, {55.2,55.2}, {57.0,57.3}, {58.0,71.8}, {55.6,73.9}, {47.4,72.1}, {39.4,76.9}, {35.9,82.1}, {32.9,82.1}, {33.5,50.4}, {36.7,49.2} } },
+        { x1 = 32.8, y1 = 56.4, x2 = 56.3, y2 = 83.1, cx = 41.3, cy = 67.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\prairie_wolf_forever_1", poly = { {36.3,57.2}, {39.2,57.5}, {40.5,59.5}, {42.5,59.5}, {45.2,63.5}, {48.3,63.5}, {53.0,59.2}, {55.5,66.6}, {54.8,73.9}, {50.3,75.6}, {47.2,72.2}, {44.1,72.2}, {41.9,75.6}, {34.1,82.3}, {33.6,78.3}, {36.1,74.6}, {36.1,69.9}, {35.0,62.5} } },
     },
     ["Prairie Wolf Alpha"] = {
-        { x1 = 56.7, y1 = 53.5, x2 = 71.4, y2 = 72.9, cx = 64.0, cy = 64.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\prairie_wolf_alpha_1", poly = { {61.0,54.3}, {69.6,56.8}, {70.6,66.8}, {68.8,67.7}, {68.8,71.5}, {58.3,72.1}, {57.5,59.6}, {60.0,59.3} } },
-        { x1 = 29.3, y1 = 3.9, x2 = 64.5, y2 = 42.3, cx = 48.6, cy = 20.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\prairie_wolf_alpha_2", poly = { {39.4,4.7}, {53.7,5.7}, {53.9,11.4}, {57.9,14.4}, {58.8,20.1}, {63.7,20.1}, {58.6,36.8}, {51.9,36.8}, {50.1,41.5}, {47.7,41.5}, {46.8,34.1}, {43.0,33.8}, {41.0,30.1}, {40.8,27.1}, {37.2,27.1}, {36.7,21.1}, {30.1,20.4}, {31.2,14.4}, {35.2,11.4}, {35.4,6.4} } },
+        { x1 = 30.4, y1 = 8.6, x2 = 61.8, y2 = 41.9, cx = 49.1, cy = 30.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\prairie_wolf_alpha_forever_1", poly = { {34.5,9.4}, {37.0,9.4}, {41.4,16.1}, {43.2,16.1}, {44.1,17.4}, {52.3,17.1}, {53.0,22.1}, {57.5,28.8}, {60.8,29.8}, {61.0,33.8}, {60.1,33.8}, {55.5,41.1}, {42.8,39.5}, {42.8,36.1}, {38.3,29.4}, {36.3,29.4}, {35.6,25.1}, {31.2,18.4} } },
+        { x1 = 55.8, y1 = 55.4, x2 = 68.5, y2 = 73.4, cx = 60.8, cy = 62.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\prairie_wolf_alpha_forever_2", poly = { {65.0,56.2}, {67.7,56.9}, {67.7,60.9}, {66.8,60.9}, {63.9,65.2}, {63.9,72.6}, {56.6,71.6}, {56.6,57.9}, {63.5,58.5} } },
     },
     ["Prideclaw"] = {
-        { x1 = 33.5, y1 = 31.0, x2 = 49.8, y2 = 58.7, cx = 42.0, cy = 43.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\prideclaw_1", poly = { {41.4,31.8}, {49.0,36.8}, {49.0,53.2}, {44.3,55.2}, {41.4,55.2}, {39.2,57.9}, {36.1,57.9}, {36.1,48.2}, {34.3,47.8}, {34.3,42.5} } },
-        { x1 = 38.4, y1 = 59.4, x2 = 53.8, y2 = 73.7, cx = 47.1, cy = 64.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\prideclaw_2", poly = { {50.1,60.2}, {53.0,60.2}, {52.8,66.9}, {49.2,66.9}, {49.0,71.9}, {45.0,72.9}, {44.5,65.9}, {39.4,65.9}, {39.2,60.9}, {49.9,60.9} } },
+        { x1 = 33.5, y1 = 31.3, x2 = 56.3, y2 = 73.7, cx = 44.4, cy = 54.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\prideclaw_1", poly = { {41.0,32.1}, {48.8,37.1}, {48.8,44.8}, {51.9,49.5}, {52.3,53.5}, {55.2,57.9}, {55.5,61.9}, {53.9,64.2}, {53.9,67.2}, {50.8,67.6}, {47.4,72.9}, {42.1,72.9}, {42.1,70.9}, {39.9,67.6}, {39.6,62.5}, {36.3,57.5}, {36.3,51.5}, {34.3,48.5}, {34.3,43.5} } },
     },
     ["Princess"] = {
-        { x1 = 66.6, y1 = 76.3, x2 = 73.5, y2 = 86.0, cx = 69.8, cy = 81.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\princess_1", poly = { {69.0,77.1}, {72.7,78.3}, {71.0,85.2}, {67.4,82.7} } },
+        { x1 = 66.2, y1 = 76.1, x2 = 73.2, y2 = 84.4, cx = 69.8, cy = 80.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\princess_forever_1", poly = { {68.2,76.9}, {72.4,78.6}, {71.7,83.6}, {67.0,82.3} } },
     },
     ["Prowler"] = {
-        { x1 = 64.1, y1 = 37.8, x2 = 92.8, y2 = 88.5, cx = 79.8, cy = 65.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\prowler_1", poly = { {64.9,41.7}, {69.2,39.2}, {79.2,38.6}, {82.0,38.9}, {88.2,58.3}, {92.0,73.5}, {92.0,82.7}, {87.8,85.8}, {84.7,87.7}, {77.1,85.5}, {74.3,79.3}, {70.2,67.6}, {65.3,46.9} } },
+        { x1 = 64.0, y1 = 37.3, x2 = 73.4, y2 = 44.3, cx = 67.1, cy = 41.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\prowler_forever_1", poly = { {70.2,38.1}, {72.6,38.8}, {72.4,42.8}, {64.8,43.5}, {65.0,39.1}, {69.5,39.1} } },
+        { x1 = 70.2, y1 = 56.7, x2 = 89.9, y2 = 86.1, cx = 80.0, cy = 67.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\prowler_forever_2", poly = { {79.5,57.5}, {86.0,59.2}, {87.1,64.5}, {89.1,67.6}, {88.4,69.9}, {88.4,76.6}, {89.1,79.6}, {84.9,79.6}, {82.4,83.3}, {78.4,85.3}, {74.4,78.3}, {74.4,72.6}, {71.0,67.6}, {71.0,66.6}, {71.5,63.2}, {73.5,63.2}, {76.2,59.2} } },
     },
     ["Pygmy Surf Crawler"] = {
-        { x1 = 49.1, y1 = 39.3, x2 = 66.5, y2 = 88.4, cx = 62.1, cy = 44.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\pygmy_surf_crawler_1", poly = { {61.9,40.1}, {64.8,40.5}, {65.7,45.8}, {64.1,64.9}, {62.6,65.2}, {62.6,68.2}, {59.7,80.6}, {56.6,86.6}, {55.9,87.6}, {50.1,87.6}, {49.9,82.6}, {53.0,81.3}, {59.2,68.2}, {60.1,67.6}, {60.6,55.2}, {58.8,52.8}, {58.8,41.5} } },
+        { x1 = 49.1, y1 = 67.1, x2 = 62.9, y2 = 87.4, cx = 56.9, cy = 79.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\pygmy_surf_crawler_forever_1", poly = { {59.5,67.9}, {62.1,67.9}, {62.1,72.2}, {59.2,81.3}, {50.1,86.6}, {49.9,82.9}, {54.1,78.9}, {57.2,74.2} } },
+    },
+    ["Pygmy Tide Crawler"] = {
+        { x1 = 32.4, y1 = 34.7, x2 = 38.4, y2 = 54.3, cx = 35.2, cy = 49.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\pygmy_tide_crawler_1", poly = { {34.7,35.5}, {37.6,35.8}, {37.0,53.5}, {33.2,50.8} } },
+    },
+    ["Pygmy Venom Web Spider"] = {
+        { x1 = 4.5, y1 = 35.3, x2 = 15.3, y2 = 71.7, cx = 8.8, cy = 48.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\pygmy_venom_web_spider_1", poly = { {6.9,36.1}, {9.8,36.8}, {12.0,44.5}, {12.9,63.5}, {14.5,65.9}, {13.6,70.9}, {7.6,68.9}, {7.6,64.2}, {6.7,61.9}, {5.3,48.2}, {5.3,37.8} } },
+        { x1 = 9.7, y1 = 7.9, x2 = 97.5, y2 = 32.6, cx = 51.4, cy = 13.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\pygmy_venom_web_spider_2", poly = { {90.6,8.7}, {92.9,8.7}, {95.3,12.4}, {96.2,12.4}, {96.7,17.1}, {81.3,19.4}, {77.3,21.4}, {67.9,21.4}, {65.5,18.4}, {45.2,18.4}, {43.0,21.7}, {38.8,22.1}, {35.6,26.8}, {32.5,26.8}, {29.2,31.8}, {23.8,29.1}, {10.5,29.1}, {13.4,21.7}, {30.1,22.1}, {33.4,20.1}, {38.3,20.1}, {39.9,17.7}, {42.1,17.7}, {44.5,14.0}, {49.4,9.4}, {55.2,9.4}, {57.5,11.7}, {71.0,11.7}, {71.9,13.0}, {87.8,13.0} } },
     },
     ["Rabid Blisterpaw"] = {
-        { x1 = 27.5, y1 = 40.7, x2 = 63.4, y2 = 84.1, cx = 42.9, cy = 69.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\rabid_blisterpaw_1", poly = { {46.3,41.5}, {62.6,41.5}, {62.4,51.2}, {54.1,51.2}, {53.9,54.2}, {52.8,54.5}, {52.8,67.6}, {61.0,67.9}, {60.1,71.9}, {60.1,77.9}, {61.0,81.3}, {57.5,79.6}, {51.7,79.6}, {47.0,81.3}, {43.2,80.9}, {42.8,83.3}, {33.4,80.3}, {32.3,70.9}, {32.7,64.2}, {29.4,63.9}, {28.3,56.2}, {32.7,54.5}, {33.9,46.5}, {36.5,46.5}, {37.6,51.2}, {44.8,51.2}, {44.8,55.9}, {45.2,56.9}, {48.8,56.9}, {49.2,55.9}, {49.2,49.2}, {48.8,48.5}, {45.9,48.5} } },
+        { x1 = 46.2, y1 = 42.3, x2 = 57.8, y2 = 55.0, cx = 52.0, cy = 49.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\rabid_blisterpaw_forever_1", poly = { {51.7,43.1}, {54.1,43.5}, {57.0,52.8}, {50.8,54.2}, {47.0,50.2}, {47.4,46.8}, {49.2,46.8} } },
+        { x1 = 30.2, y1 = 50.0, x2 = 59.2, y2 = 83.1, cx = 43.3, cy = 68.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\rabid_blisterpaw_forever_2", poly = { {34.3,50.8}, {38.1,51.5}, {39.6,53.8}, {43.7,53.8}, {47.2,59.9}, {49.4,59.9}, {49.9,62.9}, {54.1,69.2}, {58.4,69.2}, {58.4,81.3}, {55.7,81.3}, {55.0,80.3}, {50.3,80.3}, {48.8,77.9}, {44.1,77.9}, {41.2,82.3}, {36.3,80.6}, {33.6,76.3}, {34.1,63.5}, {31.0,55.5} } },
+    },
+    ["Rabid Bonepaw"] = {
+        { x1 = 55.1, y1 = 44.4, x2 = 64.5, y2 = 61.7, cx = 61.0, cy = 51.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\rabid_bonepaw_1", poly = { {56.3,45.2}, {63.7,51.2}, {62.4,60.9}, {59.7,59.9}, {59.9,54.2}, {57.2,50.2}, {55.9,49.5} } },
     },
     ["Rabid Crag Coyote"] = {
-        { x1 = 64.1, y1 = 26.0, x2 = 77.6, y2 = 39.2, cx = 71.1, cy = 32.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\rabid_crag_coyote_1", poly = { {64.9,26.8}, {76.8,29.3}, {76.8,33.7}, {74.1,37.4}, {67.4,38.4} } },
+        { x1 = 63.1, y1 = 17.3, x2 = 78.5, y2 = 38.3, cx = 71.8, cy = 33.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\rabid_crag_coyote_forever_1", poly = { {65.0,18.1}, {67.9,18.4}, {67.9,23.7}, {71.3,28.8}, {77.5,29.1}, {77.7,33.4}, {73.5,37.1}, {67.5,37.5}, {67.5,31.8}, {63.9,27.1} } },
+    },
+    ["Rabid Dire Wolf"] = {
+        { x1 = 5.9, y1 = 8.6, x2 = 80.1, y2 = 50.3, cx = 64.8, cy = 19.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\rabid_dire_wolf_1", poly = { {50.1,9.4}, {54.1,9.4}, {57.0,13.7}, {67.0,13.0}, {70.2,16.1}, {74.2,16.1}, {76.6,13.7}, {79.3,22.4}, {75.5,23.1}, {72.4,28.1}, {70.2,28.1}, {68.2,25.1}, {54.3,23.7}, {50.3,20.7}, {45.7,20.7}, {45.0,21.7}, {41.6,22.7}, {38.5,27.4}, {28.3,28.8}, {25.2,33.4}, {24.9,34.8}, {20.5,32.4}, {15.8,32.4}, {13.8,34.1}, {10.7,38.8}, {10.9,49.5}, {6.9,48.5}, {6.7,32.1}, {12.2,21.1}, {24.5,23.4}, {28.7,23.4}, {31.6,20.1}, {34.1,20.1}, {36.5,16.4}, {42.1,17.1}, {43.2,15.4}, {47.0,15.1}, {50.1,10.4} } },
+    },
+    ["Rabid Forest Wolf"] = {
+        { x1 = 11.4, y1 = 57.1, x2 = 21.3, y2 = 71.4, cx = 16.1, cy = 64.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\rabid_forest_wolf_1", poly = { {17.6,57.9}, {20.5,58.5}, {19.2,66.9}, {12.5,70.6}, {12.2,64.5} } },
+    },
+    ["Rabid Longtooth"] = {
+        { x1 = 11.7, y1 = 58.4, x2 = 22.8, y2 = 77.4, cx = 16.5, cy = 68.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\rabid_longtooth_1", poly = { {16.5,59.2}, {19.6,59.5}, {19.6,66.6}, {21.4,69.2}, {22.0,76.6}, {19.4,76.3}, {17.1,72.9}, {12.9,72.9}, {12.5,65.9} } },
+    },
+    ["Rabid Shardtooth"] = {
+        { x1 = 66.9, y1 = 66.1, x2 = 85.4, y2 = 77.7, cx = 72.3, cy = 72.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\rabid_shardtooth_1", poly = { {81.1,66.9}, {84.2,67.2}, {84.6,75.3}, {70.6,76.9}, {67.7,73.2}, {69.0,67.2}, {71.9,67.2}, {75.3,70.6}, {78.6,70.6} } },
     },
     ["Ragged Scavenger"] = {
-        { x1 = 31.6, y1 = 52.8, x2 = 39.7, y2 = 68.8, cx = 35.6, cy = 64.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ragged_scavenger_1", poly = { {33.4,53.6}, {38.1,53.6}, {38.9,65.5}, {36.3,68.0}, {32.4,67.1} } },
+        { x1 = 30.4, y1 = 53.0, x2 = 40.0, y2 = 69.4, cx = 35.2, cy = 63.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ragged_scavenger_forever_1", poly = { {34.1,53.8}, {38.5,54.2}, {39.2,65.9}, {36.3,68.6}, {33.4,68.6}, {31.2,64.5}, {32.3,54.8} } },
+    },
+    ["Ragged Timber Wolf"] = {
+        { x1 = 20.8, y1 = 70.8, x2 = 31.5, y2 = 81.7, cx = 26.6, cy = 76.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ragged_timber_wolf_1", poly = { {28.3,71.6}, {30.7,71.9}, {29.4,80.3}, {21.6,80.9}, {24.5,73.2} } },
+    },
+    ["Ragged Young Wolf"] = {
+        { x1 = 23.0, y1 = 67.8, x2 = 33.1, y2 = 79.7, cx = 28.0, cy = 73.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ragged_young_wolf_1", poly = { {29.4,68.6}, {32.3,68.9}, {31.2,78.9}, {27.2,78.6}, {23.8,73.6}, {24.3,69.2}, {28.5,69.9} } },
+    },
+    ["Raging Reef Crawler"] = {
+        { x1 = 52.0, y1 = 6.9, x2 = 59.6, y2 = 20.5, cx = 56.5, cy = 11.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\raging_reef_crawler_1", poly = { {55.2,7.7}, {57.9,7.7}, {58.8,10.7}, {56.6,19.7}, {52.8,19.1} } },
+    },
+    ["Rak'Shiri"] = {
+        { x1 = 57.8, y1 = 3.9, x2 = 73.2, y2 = 22.5, cx = 63.8, cy = 11.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\rak_shiri_1", poly = { {58.6,4.7}, {64.6,5.4}, {71.9,11.4}, {72.4,15.1}, {67.5,15.7}, {64.6,20.1}, {64.1,21.7}, {61.2,21.7}, {58.8,19.4} } },
+    },
+    ["Raluk"] = {
+        { x1 = 66.8, y1 = 69.6, x2 = 70.9, y2 = 75.2, cx = 68.8, cy = 72.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\raluk_1", poly = { {68.2,70.4}, {67.6,73.8}, {69.7,74.4}, {70.1,72.0} } },
+    },
+    ["Ravage"] = {
+        { x1 = 41.7, y1 = 30.3, x2 = 65.4, y2 = 41.9, cx = 47.5, cy = 35.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ravage_1", poly = { {46.5,31.1}, {56.8,31.1}, {64.6,33.4}, {64.6,37.5}, {62.4,41.1}, {58.1,40.1}, {57.5,39.1}, {45.0,39.5}, {42.5,35.8}, {42.5,31.8} } },
+    },
+    ["Razormaw Matriarch"] = {
+        { x1 = 65.3, y1 = 23.6, x2 = 73.4, y2 = 34.6, cx = 69.3, cy = 27.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\razormaw_matriarch_1", poly = { {66.6,24.4}, {72.6,25.4}, {71.5,33.8}, {66.1,32.8} } },
+    },
+    ["Reef Crawler"] = {
+        { x1 = 30.4, y1 = 69.8, x2 = 38.0, y2 = 84.4, cx = 34.1, cy = 80.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\reef_crawler_1", poly = { {33.4,70.6}, {37.2,73.2}, {37.0,81.3}, {34.7,83.6}, {31.2,82.9}, {31.2,79.6}, {33.4,76.3} } },
+        { x1 = 42.6, y1 = 15.6, x2 = 52.7, y2 = 24.9, cx = 48.1, cy = 20.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\reef_crawler_2", poly = { {44.1,16.4}, {50.1,17.1}, {51.9,19.4}, {51.9,24.1}, {43.4,22.4} } },
+    },
+    ["Rekk'tilac"] = {
+        { x1 = 59.8, y1 = 67.1, x2 = 64.1, y2 = 76.4, cx = 62.0, cy = 69.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\rekk_tilac_1", poly = { {60.6,67.9}, {63.3,68.6}, {63.3,75.6}, {60.6,75.6} } },
+    },
+    ["Ressan the Needler"] = {
+        { x1 = 43.1, y1 = 55.1, x2 = 58.7, y2 = 69.4, cx = 55.1, cy = 61.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ressan_the_needler_1", poly = { {54.1,55.9}, {56.8,55.9}, {57.9,62.5}, {47.2,67.6}, {46.5,68.6}, {43.9,67.6}, {44.1,63.9}, {48.3,63.9}, {50.6,62.9}, {53.7,58.2} } },
     },
     ["Ridge Huntress"] = {
-        { x1 = 26.4, y1 = 35.0, x2 = 66.9, y2 = 81.4, cx = 48.6, cy = 56.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ridge_huntress_1", poly = { {51.7,35.8}, {54.6,36.1}, {54.8,41.5}, {61.7,41.5}, {60.4,47.5}, {60.4,62.2}, {64.8,62.5}, {64.8,68.6}, {66.1,68.9}, {66.1,73.2}, {60.4,76.6}, {58.4,76.6}, {58.1,77.6}, {47.7,77.6}, {47.2,80.6}, {39.2,77.9}, {39.2,64.5}, {37.4,59.5}, {37.4,57.2}, {35.9,56.2}, {29.0,56.2}, {27.2,44.1}, {30.3,41.5}, {33.0,41.5}, {34.1,44.5}, {50.6,44.5} } },
+        { x1 = 25.9, y1 = 34.7, x2 = 58.0, y2 = 81.4, cx = 44.2, cy = 55.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ridge_huntress_forever_1", poly = { {52.6,35.5}, {55.2,36.8}, {55.2,39.1}, {54.8,47.2}, {53.0,49.8}, {52.3,71.2}, {55.7,76.3}, {57.2,76.3}, {57.0,80.6}, {54.1,79.3}, {49.7,79.3}, {45.0,80.6}, {39.6,77.6}, {39.0,62.9}, {35.6,57.9}, {31.2,56.9}, {28.5,52.8}, {26.7,52.8}, {27.8,42.5}, {30.3,41.5}, {33.2,41.8}, {36.5,47.5}, {41.0,47.5}, {43.9,43.1}, {47.7,43.1}, {51.0,38.1}, {51.0,35.8} } },
+        { x1 = 59.8, y1 = 62.4, x2 = 67.2, y2 = 77.4, cx = 63.8, cy = 70.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ridge_huntress_forever_2", poly = { {61.0,63.2}, {63.9,63.5}, {66.4,71.6}, {65.5,71.9}, {62.8,76.6}, {60.6,76.6}, {60.6,71.9}, {61.5,70.6}, {61.5,64.5} } },
     },
     ["Ridge Stalker"] = {
-        { x1 = 30.4, y1 = 32.6, x2 = 48.8, y2 = 46.0, cx = 35.4, cy = 40.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ridge_stalker_1", poly = { {42.9,33.4}, {48.0,35.9}, {46.6,44.9}, {41.5,41.8}, {37.6,45.2}, {31.6,44.3}, {31.2,38.7}, {33.9,35.6}, {37.4,37.1} } },
-        { x1 = 52.0, y1 = 8.9, x2 = 69.2, y2 = 49.3, cx = 63.7, cy = 34.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ridge_stalker_2", poly = { {52.8,9.7}, {55.9,10.4}, {57.0,21.4}, {66.6,24.1}, {66.6,30.8}, {68.4,31.8}, {68.4,36.8}, {66.6,40.5}, {63.7,40.8}, {62.6,48.5}, {58.8,46.5}, {58.8,31.4}, {55.7,28.8}, {55.7,20.4}, {53.7,20.1} } },
+        { x1 = 31.3, y1 = 32.3, x2 = 47.6, y2 = 47.6, cx = 42.8, cy = 38.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ridge_stalker_forever_1", poly = { {43.0,33.1}, {45.7,33.1}, {46.8,36.5}, {46.1,44.8}, {42.1,41.8}, {39.0,41.8}, {37.9,42.1}, {34.7,46.8}, {32.1,45.8}, {32.1,42.8}, {33.4,40.8}, {33.4,36.1}, {40.1,35.8} } },
+        { x1 = 52.0, y1 = 8.9, x2 = 67.2, y2 = 43.9, cx = 62.3, cy = 28.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ridge_stalker_forever_2", poly = { {52.8,9.7}, {55.5,9.7}, {55.5,14.4}, {56.8,16.4}, {56.8,19.4}, {60.1,24.4}, {66.4,25.4}, {66.1,35.1}, {63.3,43.1}, {60.6,43.1}, {60.8,33.8}, {57.0,28.1}, {53.9,27.8}, {53.7,15.4}, {52.8,14.0} } },
     },
     ["Ridge Stalker Patriarch"] = {
-        { x1 = 4.3, y1 = 45.4, x2 = 30.2, y2 = 86.1, cx = 17.9, cy = 66.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ridge_stalker_patriarch_1", poly = { {12.5,46.2}, {17.4,46.5}, {18.7,57.2}, {23.4,57.2}, {28.3,61.2}, {28.3,71.9}, {29.4,72.6}, {29.4,77.6}, {26.9,77.9}, {25.6,83.3}, {21.6,83.3}, {21.4,85.3}, {12.5,83.6}, {12.5,74.9}, {7.8,73.6}, {6.5,65.6}, {6.5,59.5}, {5.1,57.2}, {5.6,53.2}, {12.2,53.2} } },
+        { x1 = 1.0, y1 = 44.7, x2 = 30.2, y2 = 85.7, cx = 18.4, cy = 66.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ridge_stalker_patriarch_forever_1", poly = { {14.0,45.5}, {18.3,47.5}, {19.4,53.2}, {22.5,57.9}, {28.3,58.5}, {27.8,71.9}, {29.4,76.9}, {26.1,81.6}, {20.7,81.6}, {18.5,84.9}, {13.8,84.9}, {13.6,76.3}, {10.7,71.9}, {6.5,69.6}, {6.9,59.5}, {3.8,54.8}, {1.8,54.2}, {2.2,50.8}, {4.9,50.8}, {5.8,52.2}, {9.4,52.2}, {12.2,47.8}, {12.2,46.5} } },
+    },
+    ["Ridgeshade Creeper"] = {
+        { x1 = 47.1, y1 = 47.0, x2 = 54.9, y2 = 66.7, cx = 51.2, cy = 56.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ridgeshade_creeper_1", poly = { {50.1,47.8}, {53.0,48.8}, {54.1,56.5}, {52.3,65.9}, {49.0,65.6}, {49.0,60.2}, {47.9,58.5} } },
+    },
+    ["Ridgeshade Lurker"] = {
+        { x1 = 47.1, y1 = 46.0, x2 = 54.9, y2 = 68.4, cx = 51.0, cy = 57.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ridgeshade_lurker_1", poly = { {50.3,46.8}, {53.0,47.8}, {53.2,49.5}, {54.1,62.9}, {52.8,67.6}, {49.9,66.9}, {49.9,61.5}, {47.9,58.5} } },
+    },
+    ["Ripscale"] = {
+        { x1 = 40.4, y1 = 46.0, x2 = 63.6, y2 = 62.3, cx = 52.0, cy = 53.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ripscale_1", poly = { {42.3,46.8}, {45.9,47.5}, {53.7,46.8}, {57.0,51.8}, {61.5,51.8}, {62.8,59.2}, {54.8,61.5}, {52.8,58.5}, {48.8,58.5}, {48.6,57.2}, {45.0,51.8}, {41.2,51.5} } },
+    },
+    ["River Crocolisk"] = {
+        { x1 = 29.5, y1 = 3.9, x2 = 42.7, y2 = 16.2, cx = 38.4, cy = 10.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\river_crocolisk_1", poly = { {30.5,4.7}, {41.0,7.7}, {41.9,13.7}, {38.1,15.4}, {35.4,11.0}, {32.3,11.0}, {30.3,9.0} } },
     },
     ["Roc"] = {
-        { x1 = 51.3, y1 = 20.3, x2 = 71.6, y2 = 39.6, cx = 60.5, cy = 26.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\roc_1", poly = { {52.6,21.1}, {59.9,22.4}, {65.9,22.4}, {67.3,21.4}, {70.8,22.4}, {70.8,27.1}, {63.9,26.8}, {63.7,34.1}, {61.9,34.1}, {60.4,38.8}, {57.0,38.8}, {57.5,37.1}, {57.0,25.4}, {56.6,24.7}, {52.1,24.4} } },
+        { x1 = 54.2, y1 = 20.6, x2 = 75.2, y2 = 38.9, cx = 66.6, cy = 27.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\roc_forever_1", poly = { {62.8,21.4}, {70.6,22.1}, {74.4,26.8}, {74.4,29.4}, {72.4,29.4}, {69.7,33.4}, {63.7,33.1}, {60.1,38.1}, {57.5,38.1}, {55.0,23.7}, {60.8,24.4} } },
+    },
+    ["Rock Stalker"] = {
+        { x1 = 29.7, y1 = 46.7, x2 = 34.4, y2 = 55.6, cx = 32.1, cy = 49.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\rock_stalker_1", poly = { {30.5,47.5}, {33.6,48.8}, {33.0,54.8}, {31.2,54.8} } },
+        { x1 = 20.6, y1 = 64.8, x2 = 52.7, y2 = 93.8, cx = 38.2, cy = 80.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\rock_stalker_2", poly = { {44.3,65.6}, {48.8,67.6}, {51.9,67.6}, {51.9,72.6}, {49.0,76.9}, {48.8,85.6}, {46.5,89.0}, {46.5,91.0}, {33.4,93.0}, {30.5,88.6}, {26.9,88.6}, {26.5,89.3}, {21.4,87.0}, {21.8,80.3}, {23.8,77.3}, {23.8,72.9}, {24.7,73.6}, {28.7,73.6}, {32.3,69.9}, {41.4,69.9} } },
     },
     ["Rockhide Boar"] = {
-        { x1 = 38.0, y1 = 63.7, x2 = 75.4, y2 = 93.8, cx = 44.2, cy = 71.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\rockhide_boar_1", poly = { {39.4,64.5}, {62.6,72.2}, {63.0,74.2}, {68.2,74.2}, {68.6,70.9}, {72.6,71.6}, {74.6,79.6}, {69.5,79.3}, {69.0,83.3}, {65.9,83.3}, {62.6,81.3}, {62.1,79.6}, {55.9,79.3}, {55.7,80.6}, {52.8,80.6}, {52.6,74.6}, {48.6,74.6}, {47.4,87.0}, {46.5,91.0}, {45.9,93.0}, {43.0,93.0}, {43.0,84.3}, {41.2,83.9}, {38.8,75.6} } },
+        { x1 = 38.8, y1 = 62.1, x2 = 60.9, y2 = 85.7, cx = 46.3, cy = 72.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\rockhide_boar_forever_1", poly = { {47.9,62.9}, {50.1,62.9}, {50.1,64.5}, {53.5,69.6}, {57.9,69.6}, {59.9,68.6}, {60.1,72.6}, {52.3,75.3}, {49.0,80.3}, {48.8,84.9}, {46.1,84.9}, {43.2,80.6}, {41.4,80.6}, {39.9,77.6}, {39.6,64.5}, {41.4,65.6}, {46.1,65.6} } },
     },
     ["Rogue Vale Screecher"] = {
-        { x1 = 39.5, y1 = 32.3, x2 = 64.5, y2 = 63.0, cx = 59.0, cy = 50.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\rogue_vale_screecher_1", poly = { {40.3,33.1}, {47.0,34.4}, {48.1,45.2}, {50.8,45.2}, {51.9,43.8}, {62.1,46.5}, {63.7,53.5}, {57.7,55.2}, {54.6,51.2}, {49.9,51.2}, {49.2,51.8}, {49.0,62.2}, {45.9,62.2}, {46.1,52.2}, {44.8,51.8}, {45.0,42.5}, {44.5,40.1}, {43.9,38.1}, {40.3,37.8} } },
+        { x1 = 39.5, y1 = 32.3, x2 = 64.3, y2 = 62.0, cx = 49.0, cy = 48.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\rogue_vale_screecher_forever_1", poly = { {43.4,33.1}, {47.2,35.1}, {47.2,38.8}, {50.3,43.5}, {62.1,46.8}, {63.5,52.8}, {57.7,54.8}, {55.9,52.2}, {51.9,52.2}, {48.8,56.9}, {48.6,61.2}, {45.9,61.2}, {45.9,53.5}, {44.3,51.2}, {44.1,42.8}, {40.5,37.8}, {40.3,35.5}, {40.3,33.8} } },
+    },
+    ["Roosting Duskbat"] = {
+        { x1 = 58.6, y1 = 83.0, x2 = 63.0, y2 = 89.5, cx = 60.8, cy = 87.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\roosting_duskbat_1", poly = { {61.3,83.8}, {59.8,84.4}, {59.4,88.7}, {62.2,87.9} } },
+    },
+    ["Roving Tallstrider"] = {
+        { x1 = 52.2, y1 = 39.3, x2 = 71.2, y2 = 71.4, cx = 63.4, cy = 57.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\roving_tallstrider_1", poly = { {65.0,40.1}, {67.7,40.5}, {70.4,52.8}, {70.4,60.5}, {67.9,64.2}, {66.8,70.6}, {64.1,70.6}, {64.1,69.6}, {59.9,63.2}, {53.0,59.9}, {53.0,55.5}, {57.2,54.8}, {60.1,50.5}, {60.1,45.2} } },
+    },
+    ["Rustleaf Fox"] = {
+        { x1 = 38.2, y1 = 26.0, x2 = 47.6, y2 = 42.6, cx = 42.9, cy = 31.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\rustleaf_fox_1", poly = { {44.3,26.8}, {46.8,27.1}, {46.8,31.1}, {45.7,32.8}, {45.9,39.5}, {42.1,41.8}, {39.0,29.8} } },
+        { x1 = 17.0, y1 = 67.1, x2 = 30.2, y2 = 81.7, cx = 25.3, cy = 78.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\rustleaf_fox_2", poly = { {18.5,67.9}, {21.4,68.6}, {21.4,70.2}, {25.2,75.9}, {29.2,76.6}, {29.4,80.9}, {23.4,80.6}, {22.9,78.3}, {19.2,72.6}, {17.8,72.6} } },
+        { x1 = 25.5, y1 = 37.3, x2 = 40.9, y2 = 60.3, cx = 30.8, cy = 44.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\rustleaf_fox_3", poly = { {30.7,38.1}, {34.7,41.1}, {35.2,48.5}, {38.1,52.8}, {39.9,52.8}, {40.1,56.2}, {37.4,57.2}, {33.4,57.2}, {29.0,59.5}, {29.2,49.5}, {26.5,45.5}, {26.3,41.1} } },
+        { x1 = 58.0, y1 = 59.7, x2 = 66.1, y2 = 65.7, cx = 61.2, cy = 62.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\rustleaf_fox_4", poly = { {59.2,60.5}, {65.3,60.9}, {65.0,64.9}, {58.8,64.9} } },
+        { x1 = 70.7, y1 = 28.0, x2 = 81.2, y2 = 48.3, cx = 76.2, cy = 34.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\rustleaf_fox_5", poly = { {76.2,28.8}, {80.4,32.8}, {80.4,37.1}, {79.1,37.1}, {75.9,41.8}, {75.5,47.5}, {72.4,46.8}, {72.4,35.1}, {71.7,34.1}, {71.5,29.8}, {75.5,29.8} } },
+    },
+    ["Salt Flats Scavenger"] = {
+        { x1 = 67.4, y1 = 48.4, x2 = 91.0, y2 = 76.1, cx = 78.1, cy = 61.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\salt_flats_scavenger_1", poly = { {76.4,49.2}, {84.6,53.2}, {85.1,58.2}, {88.6,63.5}, {90.2,63.9}, {89.3,69.2}, {87.8,68.2}, {82.6,68.2}, {79.1,73.6}, {79.1,75.3}, {76.4,74.9}, {73.5,70.6}, {69.3,70.6}, {68.2,61.5}, {69.0,61.5} } },
     },
     ["Salt Flats Vulture"] = {
-        { x1 = 65.3, y1 = 63.1, x2 = 91.9, y2 = 96.5, cx = 77.3, cy = 83.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\salt_flats_vulture_1", poly = { {84.9,63.9}, {89.1,64.9}, {89.3,65.6}, {91.1,73.9}, {90.2,85.6}, {87.3,86.0}, {86.9,90.6}, {82.6,94.3}, {67.5,95.7}, {66.1,88.3}, {67.0,88.0}, {66.8,81.3}, {68.4,66.9}, {75.9,72.2}, {79.5,72.2}, {80.8,67.2} } },
+        { x1 = 67.4, y1 = 67.1, x2 = 91.9, y2 = 94.1, cx = 78.5, cy = 83.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\salt_flats_vulture_forever_1", poly = { {82.0,67.9}, {84.2,67.9}, {86.2,70.9}, {88.4,70.9}, {91.1,81.6}, {88.4,81.9}, {85.5,86.3}, {85.3,88.6}, {83.7,88.6}, {80.8,93.3}, {70.4,93.0}, {71.0,89.0}, {71.0,84.3}, {68.2,80.3}, {69.0,73.9}, {74.4,73.9}, {75.7,75.9}, {78.8,75.9}, {81.7,71.6} } },
+    },
+    ["Saltwater Crocolisk"] = {
+        { x1 = 14.6, y1 = 7.2, x2 = 35.5, y2 = 34.6, cx = 24.6, cy = 17.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\saltwater_crocolisk_1", poly = { {15.6,8.0}, {18.0,8.0}, {20.9,12.4}, {26.1,12.4}, {29.0,15.7}, {31.2,19.4}, {31.2,24.4}, {34.1,28.8}, {34.7,28.8}, {34.3,33.8}, {31.2,33.4}, {29.6,31.1}, {26.1,31.1}, {26.1,26.8}, {23.2,22.4}, {19.8,21.4}, {19.6,16.7}, {16.7,12.4}, {15.4,12.4} } },
     },
     ["Saltwater Snapjaw"] = {
-        { x1 = 72.4, y1 = 38.8, x2 = 86.3, y2 = 78.8, cx = 76.9, cy = 68.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\saltwater_snapjaw_1", poly = { {82.6,39.6}, {85.5,39.9}, {83.4,47.1}, {83.6,58.2}, {80.2,65.6}, {80.2,73.7}, {78.5,74.0}, {78.5,77.7}, {75.7,78.0}, {73.2,73.7}, {73.6,67.2}, {76.1,60.1}, {80.4,55.4}, {80.4,42.4} } },
+        { x1 = 72.5, y1 = 38.3, x2 = 86.1, y2 = 87.1, cx = 77.8, cy = 71.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\saltwater_snapjaw_forever_1", poly = { {82.9,39.1}, {85.3,39.8}, {84.2,43.1}, {84.2,49.8}, {85.1,54.2}, {82.9,59.5}, {82.9,66.6}, {82.2,70.6}, {82.4,79.3}, {78.8,83.9}, {78.8,85.6}, {76.2,86.3}, {75.9,78.9}, {73.7,75.6}, {73.3,70.2}, {76.2,59.9}, {80.4,53.8}, {80.6,41.8} } },
+    },
+    ["Sand Crawler"] = {
+        { x1 = 54.9, y1 = 57.1, x2 = 80.8, y2 = 91.8, cx = 66.6, cy = 77.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\sand_crawler_1", poly = { {76.6,57.9}, {80.0,58.5}, {79.5,63.9}, {77.5,66.9}, {77.5,71.6}, {78.4,72.9}, {77.5,79.6}, {72.6,80.9}, {69.9,84.9}, {69.7,87.0}, {66.8,87.3}, {65.7,85.6}, {62.6,85.6}, {59.9,90.0}, {57.2,91.0}, {55.7,84.3}, {57.0,80.3}, {57.7,80.3}, {60.4,76.3}, {60.8,72.9}, {66.6,70.6}, {69.3,66.6}, {70.4,61.2} } },
+    },
+    ["Sand Skitterer"] = {
+        { x1 = 29.7, y1 = 46.7, x2 = 34.4, y2 = 55.6, cx = 32.1, cy = 49.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\sand_skitterer_1", poly = { {30.5,47.5}, {33.6,48.8}, {33.0,54.8}, {31.2,54.8} } },
+        { x1 = 31.3, y1 = 5.6, x2 = 79.2, y2 = 49.6, cx = 55.2, cy = 25.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\sand_skitterer_2", poly = { {54.8,6.4}, {59.2,8.0}, {60.8,10.4}, {65.5,10.4}, {65.5,17.7}, {70.4,25.1}, {78.4,25.4}, {77.3,31.1}, {74.6,35.1}, {74.6,38.8}, {71.5,43.5}, {71.5,45.2}, {69.0,48.8}, {62.6,48.8}, {59.2,43.8}, {57.9,43.5}, {55.0,39.1}, {49.4,39.1}, {45.7,44.8}, {41.4,44.8}, {37.2,38.1}, {36.3,38.1}, {33.4,33.1}, {33.6,23.4}, {32.1,21.1}, {33.0,16.4}, {33.9,16.4}, {36.5,12.4}, {39.2,12.4}, {41.2,15.4}, {46.5,15.4}, {49.9,10.4} } },
+    },
+    ["Sandstrider"] = {
+        { x1 = 34.8, y1 = 18.6, x2 = 41.8, y2 = 33.9, cx = 38.8, cy = 27.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\sandstrider_1", poly = { {37.4,19.4}, {40.1,19.4}, {41.0,27.8}, {38.1,32.1}, {38.1,33.1}, {35.6,33.1}, {35.9,28.8}, {37.6,26.1} } },
     },
     ["Sarkoth"] = {
-        { x1 = 37.8, y1 = 62.9, x2 = 42.7, y2 = 71.3, cx = 40.3, cy = 67.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\sarkoth_1", poly = { {39.0,63.7}, {41.9,64.0}, {41.9,70.5}, {38.6,70.5} } },
+        { x1 = 38.3, y1 = 64.1, x2 = 42.8, y2 = 71.0, cx = 40.5, cy = 67.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\sarkoth_forever_1", poly = { {39.5,64.9}, {39.1,68.4}, {41.4,70.2}, {42.0,66.4} } },
+    },
+    ["Sarltooth"] = {
+        { x1 = 29.7, y1 = 47.7, x2 = 36.4, y2 = 54.6, cx = 32.7, cy = 51.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\sarltooth_1", poly = { {30.7,48.5}, {35.2,49.8}, {35.6,53.8}, {30.5,52.8} } },
+    },
+    ["Savannah Highmane"] = {
+        { x1 = 47.1, y1 = 11.2, x2 = 57.4, y2 = 32.6, cx = 50.9, cy = 25.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\savannah_highmane_1", poly = { {48.8,12.0}, {51.4,12.0}, {53.2,23.1}, {56.3,27.4}, {56.6,31.4}, {53.7,31.8}, {51.7,28.8}, {47.9,28.8}, {47.9,24.1}, {49.2,22.1} } },
+    },
+    ["Savannah Huntress"] = {
+        { x1 = 45.7, y1 = 11.6, x2 = 57.8, y2 = 33.9, cx = 51.2, cy = 26.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\savannah_huntress_1", poly = { {54.1,12.4}, {57.0,13.0}, {56.8,18.4}, {55.7,20.1}, {55.7,26.4}, {56.6,31.8}, {49.0,33.1}, {46.5,27.1}, {49.9,17.1}, {51.0,17.1} } },
+    },
+    ["Savannah Matriarch"] = {
+        { x1 = 58.0, y1 = 27.3, x2 = 64.7, y2 = 35.9, cx = 61.3, cy = 32.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\savannah_matriarch_1", poly = { {59.2,28.1}, {63.3,29.1}, {63.9,34.8}, {58.8,35.1} } },
     },
     ["Savannah Patriarch"] = {
-        { x1 = 40.5, y1 = 8.9, x2 = 50.3, y2 = 18.6, cx = 45.2, cy = 13.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\savannah_patriarch_1", poly = { {45.4,9.7}, {49.5,10.6}, {49.5,15.0}, {42.3,17.8}, {41.3,10.9} } },
-        { x1 = 59.6, y1 = 28.8, x2 = 64.7, y2 = 35.1, cx = 62.1, cy = 31.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\savannah_patriarch_2", poly = { {60.4,29.6}, {63.9,29.6}, {63.9,34.0}, {60.4,34.3} } },
+        { x1 = 40.6, y1 = 8.9, x2 = 50.2, y2 = 18.2, cx = 44.8, cy = 13.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\savannah_patriarch_forever_1", poly = { {43.0,9.7}, {48.8,10.0}, {49.4,15.1}, {42.1,17.4}, {41.4,11.7} } },
+    },
+    ["Savannah Prowler"] = {
+        { x1 = 38.2, y1 = 15.6, x2 = 45.8, y2 = 35.9, cx = 41.7, cy = 25.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\savannah_prowler_1", poly = { {39.0,16.4}, {42.3,18.7}, {43.9,25.1}, {43.9,29.8}, {45.0,31.4}, {44.5,35.1}, {41.9,35.1}, {41.9,32.8}, {39.6,29.4} } },
+        { x1 = 56.2, y1 = 30.3, x2 = 62.0, y2 = 43.9, cx = 59.5, cy = 33.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\savannah_prowler_2", poly = { {58.4,31.1}, {61.2,32.1}, {59.5,43.1}, {57.0,42.8} } },
+    },
+    ["Sawtooth Crocolisk"] = {
+        { x1 = 41.3, y1 = 21.3, x2 = 67.4, y2 = 60.3, cx = 53.7, cy = 42.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\sawtooth_crocolisk_1", poly = { {62.8,22.1}, {65.5,22.1}, {66.6,29.8}, {62.8,36.8}, {62.6,46.5}, {61.5,46.5}, {58.8,50.5}, {57.7,57.2}, {51.2,59.5}, {51.2,58.2}, {48.6,54.2}, {47.0,53.5}, {47.0,48.2}, {44.3,44.1}, {42.5,43.5}, {42.1,39.5}, {45.7,35.1}, {54.6,34.1}, {57.7,31.8}, {60.8,27.1}, {61.0,23.4} } },
     },
     ["Sawtooth Snapper"] = {
-        { x1 = 79.0, y1 = 53.5, x2 = 90.6, y2 = 77.3, cx = 83.5, cy = 66.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\sawtooth_snapper_1", poly = { {85.3,54.3}, {88.8,54.6}, {89.8,63.6}, {85.9,69.1}, {86.2,74.4}, {81.1,76.5}, {79.8,64.5}, {84.5,60.2} } },
-        { x1 = 72.3, y1 = 4.1, x2 = 96.1, y2 = 43.4, cx = 80.9, cy = 16.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\sawtooth_snapper_2", poly = { {74.7,4.9}, {84.3,5.9}, {85.3,10.2}, {89.2,11.7}, {90.4,17.9}, {91.9,13.3}, {95.3,13.3}, {93.7,20.4}, {84.7,22.8}, {85.1,28.4}, {90.4,34.3}, {90.4,42.6}, {87.4,42.6}, {86.2,38.9}, {81.7,39.2}, {76.2,30.6}, {76.4,22.5}, {73.1,21.9} } },
-        { x1 = 71.9, y1 = 86.5, x2 = 99.6, y2 = 100.8, cx = 92.3, cy = 94.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\sawtooth_snapper_3", poly = { {72.7,100}, {73.9,94.8}, {92.3,87.3}, {95.3,87.3}, {98.8,88.6}, {98.8,92.9}, {98.0,100} } },
-        { x1 = 94.7, y1 = 30.1, x2 = 100.8, y2 = 79.2, cx = 97.9, cy = 39.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\sawtooth_snapper_4", poly = { {95.5,30.9}, {98.6,30.9}, {100,38.9}, {100,78.4}, {98.2,78.4}, {97.1,66.7}, {96.3,53.4} } },
+        { x1 = 72.7, y1 = 90.5, x2 = 85.4, y2 = 100.8, cx = 80.7, cy = 96.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\sawtooth_snapper_forever_1", poly = { {80.6,91.3}, {83.3,91.3}, {84.6,100.0}, {73.5,100.0}, {73.5,97.3}, {76.8,97.0} } },
+        { x1 = 79.4, y1 = 53.0, x2 = 89.9, y2 = 75.4, cx = 84.2, cy = 65.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\sawtooth_snapper_forever_2", poly = { {86.0,53.8}, {88.9,54.2}, {89.1,62.9}, {85.5,72.9}, {81.7,74.6}, {80.2,64.9}, {83.7,60.2} } },
+        { x1 = 72.4, y1 = 0.9, x2 = 90.6, y2 = 42.5, cx = 81.1, cy = 16.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\sawtooth_snapper_forever_3", poly = { {88.8,41.1}, {89.8,35.6}, {86.0,28.7}, {86.0,23.4}, {89.8,20.0}, {88.3,11.3}, {84.6,5.4}, {78.9,1.7}, {75.1,1.7}, {74.5,4.9}, {76.6,6.9}, {76.6,9.2}, {73.3,13.0}, {73.2,18.5}, {80.4,37.1}, {85.4,41.7} } },
+    },
+    ["Scalebeard"] = {
+        { x1 = 50.0, y1 = 43.7, x2 = 56.7, y2 = 53.6, cx = 53.3, cy = 47.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\scalebeard_1", poly = { {51.0,44.5}, {55.9,45.8}, {55.5,52.8}, {50.8,49.8} } },
     },
     ["Scarred Crag Boar"] = {
-        { x1 = 69.1, y1 = 29.3, x2 = 89.4, y2 = 64.3, cx = 77.4, cy = 52.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\scarred_crag_boar_1", poly = { {83.1,30.1}, {86.0,31.1}, {85.7,39.8}, {82.9,40.8}, {81.7,48.8}, {83.1,50.5}, {84.4,50.5}, {85.7,45.5}, {88.6,45.5}, {87.8,52.8}, {84.0,52.2}, {83.3,56.9}, {81.3,57.2}, {80.8,61.2}, {77.1,60.2}, {76.4,63.5}, {71.5,62.9}, {71.5,56.5}, {70.4,56.2}, {69.9,51.2}, {71.7,51.2}, {73.1,46.5}, {78.0,46.8}, {78.4,46.2}, {79.5,40.8}, {79.3,34.1} } },
+        { x1 = 68.9, y1 = 29.3, x2 = 89.4, y2 = 64.7, cx = 77.3, cy = 52.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\scarred_crag_boar_forever_1", poly = { {82.9,30.1}, {85.7,30.8}, {85.3,42.1}, {88.6,46.8}, {87.1,52.8}, {85.7,52.8}, {80.2,61.9}, {77.1,61.9}, {76.2,63.2}, {70.4,63.9}, {69.7,60.2}, {69.7,51.5}, {73.3,45.8}, {76.4,45.8}, {79.5,41.1}, {79.5,33.4}, {80.6,33.4} } },
     },
     ["Scorpashi Lasher"] = {
-        { x1 = 48.0, y1 = 40.7, x2 = 76.5, y2 = 73.4, cx = 57.5, cy = 47.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\scorpashi_lasher_1", poly = { {54.3,41.5}, {63.3,43.5}, {65.0,53.8}, {70.2,53.8}, {70.8,52.5}, {73.5,52.5}, {75.7,56.5}, {73.7,68.2}, {67.5,72.6}, {65.7,62.5}, {60.1,62.5}, {56.1,57.2}, {55.9,52.8}, {50.6,52.8}, {48.8,45.8} } },
-        { x1 = 77.2, y1 = 11.4, x2 = 82.7, y2 = 18.6, cx = 79.9, cy = 14.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\scorpashi_lasher_2", poly = { {78.0,12.2}, {81.7,12.8}, {81.9,17.8}, {78.0,16.8} } },
-        { x1 = 34.2, y1 = 37.0, x2 = 49.6, y2 = 80.7, cx = 44.0, cy = 53.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\scorpashi_lasher_3", poly = { {39.0,37.8}, {42.5,37.8}, {48.8,52.5}, {48.8,56.5}, {45.2,59.9}, {45.4,64.9}, {44.3,66.2}, {44.3,68.9}, {47.0,72.9}, {47.0,77.6}, {44.3,79.9}, {40.5,78.6}, {40.3,77.6}, {35.4,78.6}, {35.0,70.6}, {39.9,71.9}, {40.1,66.6}, {40.8,66.2}, {40.8,63.2}, {39.4,59.5} } },
+        { x1 = 63.3, y1 = 52.7, x2 = 75.2, y2 = 70.4, cx = 70.3, cy = 60.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\scorpashi_lasher_forever_1", poly = { {64.6,53.5}, {68.6,53.8}, {69.9,55.9}, {71.9,55.9}, {74.4,59.9}, {72.2,68.9}, {66.1,69.6}, {66.4,61.2}, {64.1,57.5} } },
+        { x1 = 31.0, y1 = 70.8, x2 = 47.6, y2 = 79.4, cx = 40.8, cy = 75.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\scorpashi_lasher_forever_2", poly = { {34.5,71.6}, {41.0,71.6}, {46.5,72.6}, {46.8,76.9}, {41.6,78.6}, {31.8,78.3}, {31.8,74.6} } },
     },
     ["Scorpashi Snapper"] = {
-        { x1 = 51.2, y1 = 59.7, x2 = 66.3, y2 = 73.5, cx = 57.1, cy = 64.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\scorpashi_snapper_1", poly = { {54.8,60.5}, {65.3,61.8}, {65.5,66.8}, {58.7,67.7}, {58.5,72.1}, {52.2,72.7}, {52.0,67.7} } },
-        { x1 = 49.5, y1 = 4.2, x2 = 81.9, y2 = 45.6, cx = 67.2, cy = 29.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\scorpashi_snapper_2", poly = { {51.0,5.0}, {60.1,5.4}, {60.6,8.7}, {64.1,8.7}, {65.3,13.7}, {71.5,13.7}, {73.5,22.7}, {74.6,25.1}, {77.5,29.8}, {81.1,30.8}, {81.1,35.5}, {78.4,39.8}, {68.6,39.8}, {68.4,43.5}, {64.1,44.8}, {63.5,44.1}, {61.7,42.1}, {61.0,35.5}, {59.0,35.1}, {58.6,28.8}, {56.8,28.1}, {56.8,23.7}, {52.8,23.4}, {51.9,21.4}, {51.9,12.4}, {50.3,10.4} } },
+        { x1 = 54.4, y1 = 5.9, x2 = 76.3, y2 = 42.6, cx = 69.9, cy = 28.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\scorpashi_snapper_forever_1", poly = { {58.1,6.7}, {60.8,6.7}, {66.1,14.0}, {71.0,13.7}, {71.3,20.1}, {74.6,25.1}, {75.5,25.1}, {75.5,35.8}, {67.9,35.5}, {64.8,40.1}, {64.8,41.8}, {62.1,41.5}, {62.1,37.5}, {64.4,31.1}, {64.1,22.1}, {61.0,17.4}, {55.2,18.1}, {55.7,8.0} } },
     },
     ["Scorpashi Venomlash"] = {
-        { x1 = 25.7, y1 = 65.7, x2 = 34.5, y2 = 88.5, cx = 30.3, cy = 80.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\scorpashi_venomlash_1", poly = { {27.7,66.5}, {33.3,67.7}, {33.1,73.0}, {31.2,73.9}, {33.7,77.4}, {33.7,81.7}, {29.4,87.7}, {26.5,87.4} } },
-        { x1 = 40.6, y1 = 66.4, x2 = 66.5, y2 = 92.8, cx = 61.4, cy = 74.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\scorpashi_venomlash_2", poly = { {60.8,67.2}, {65.7,69.9}, {65.5,82.3}, {59.9,83.6}, {58.8,90.3}, {45.4,92.0}, {41.6,89.0}, {41.4,82.6}, {44.1,84.3}, {56.8,83.9}, {57.0,69.9}, {59.9,69.9} } },
+        { x1 = 23.9, y1 = 65.1, x2 = 34.9, y2 = 85.4, cx = 29.4, cy = 78.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\scorpashi_venomlash_forever_1", poly = { {27.8,65.9}, {33.2,67.6}, {32.5,69.6}, {32.5,74.9}, {34.1,77.3}, {33.2,84.6}, {27.8,83.6}, {24.7,78.3} } },
+        { x1 = 40.8, y1 = 68.8, x2 = 66.9, y2 = 95.1, cx = 56.3, cy = 86.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\scorpashi_venomlash_forever_2", poly = { {62.6,69.6}, {65.3,70.6}, {66.1,78.3}, {63.7,81.9}, {63.7,84.3}, {62.4,84.3}, {58.8,89.6}, {58.8,90.6}, {53.5,92.0}, {51.9,94.3}, {48.1,91.3}, {43.7,91.3}, {43.0,92.0}, {41.6,80.9}, {44.1,80.9}, {47.9,86.3}, {52.3,86.3}, {54.8,82.6}, {57.2,82.6}, {60.8,77.3} } },
+    },
+    ["Scorpid Duneburrower"] = {
+        { x1 = 71.2, y1 = 50.5, x2 = 76.7, y2 = 57.3, cx = 74.0, cy = 54.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\scorpid_duneburrower_1", poly = { {73.1,52.2}, {72.0,53.0}, {72.0,56.0}, {74.3,56.5}, {75.9,55.1}, {75.9,52.8}, {74.3,51.3} } },
+    },
+    ["Scorpid Dunestalker"] = {
+        { x1 = 40.2, y1 = 40.7, x2 = 54.9, y2 = 72.4, cx = 46.2, cy = 52.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\scorpid_dunestalker_1", poly = { {46.1,41.5}, {52.6,41.5}, {54.1,46.8}, {51.2,51.5}, {51.2,59.5}, {52.8,61.9}, {53.2,71.6}, {49.4,69.9}, {45.2,63.2}, {41.2,63.2}, {41.0,49.2}, {41.9,49.2}, {46.1,42.8} } },
+        { x1 = 56.7, y1 = 45.0, x2 = 75.6, y2 = 64.7, cx = 63.1, cy = 55.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\scorpid_dunestalker_2", poly = { {60.6,45.8}, {63.5,45.8}, {66.6,50.5}, {71.5,50.5}, {72.4,49.2}, {74.8,49.5}, {74.2,60.9}, {65.9,60.2}, {63.5,63.9}, {60.6,63.2}, {60.6,62.2}, {57.5,57.5}, {57.7,53.5}, {60.1,49.8} } },
     },
     ["Scorpid Hunter"] = {
-        { x1 = 54.0, y1 = 15.9, x2 = 83.0, y2 = 40.9, cx = 65.8, cy = 29.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\scorpid_hunter_1", poly = { {78.2,16.7}, {81.1,17.1}, {81.1,24.7}, {82.2,26.8}, {80.8,31.8}, {73.7,31.4}, {67.5,40.1}, {64.4,40.1}, {59.5,34.1}, {54.8,32.8}, {55.0,22.4}, {57.2,23.4}, {61.2,23.4}, {61.5,21.7}, {66.8,20.1}, {73.5,21.1}, {73.7,20.1}, {77.3,20.1} } },
+        { x1 = 54.0, y1 = 18.9, x2 = 81.2, y2 = 40.9, cx = 66.3, cy = 28.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\scorpid_hunter_forever_1", poly = { {63.7,19.7}, {69.0,21.7}, {72.4,21.7}, {73.5,20.1}, {78.4,19.7}, {78.4,20.7}, {80.4,23.7}, {80.4,30.1}, {73.9,30.4}, {71.9,33.4}, {69.9,34.8}, {67.3,38.8}, {67.3,39.8}, {64.6,40.1}, {59.9,33.4}, {54.8,32.1}, {55.0,24.4}, {61.0,24.1} } },
     },
     ["Scorpid Reaver"] = {
-        { x1 = 67.6, y1 = 48.0, x2 = 90.6, y2 = 77.4, cx = 78.0, cy = 63.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\scorpid_reaver_1", poly = { {74.8,48.8}, {81.1,48.8}, {83.1,55.2}, {88.9,55.2}, {89.8,65.2}, {87.1,66.6}, {87.1,72.6}, {81.7,72.6}, {79.3,76.6}, {69.3,76.6}, {68.4,57.5}, {70.2,52.2}, {73.1,52.2} } },
+        { x1 = 67.8, y1 = 49.4, x2 = 89.9, y2 = 79.1, cx = 78.3, cy = 62.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\scorpid_reaver_forever_1", poly = { {77.7,50.2}, {80.4,50.2}, {83.5,55.5}, {87.8,55.2}, {89.1,59.2}, {89.1,63.5}, {87.1,64.2}, {84.0,68.9}, {83.5,70.9}, {81.7,70.9}, {79.1,74.9}, {75.3,74.9}, {73.1,78.3}, {70.4,77.3}, {70.4,67.6}, {68.6,64.9}, {69.3,60.9}, {72.2,56.5}, {72.2,52.8} } },
+    },
+    ["Scorpid Tail Lasher"] = {
+        { x1 = 44.9, y1 = 17.3, x2 = 81.2, y2 = 55.0, cx = 57.0, cy = 36.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\scorpid_tail_lasher_1", poly = { {45.9,18.1}, {48.8,18.1}, {51.0,20.7}, {57.5,21.4}, {57.5,24.4}, {60.6,29.1}, {63.5,29.1}, {63.7,32.1}, {66.8,36.8}, {69.0,36.8}, {71.0,39.8}, {75.9,39.8}, {77.7,38.8}, {80.2,38.8}, {80.4,42.8}, {74.2,50.2}, {71.9,50.2}, {69.5,53.8}, {66.8,54.2}, {61.7,54.2}, {61.7,49.2}, {58.6,44.5}, {47.4,45.2}, {47.0,37.1}, {48.6,34.8}, {48.6,27.8}, {45.7,23.4} } },
     },
     ["Scorpid Terror"] = {
-        { x1 = 67.4, y1 = 65.8, x2 = 91.7, y2 = 94.1, cx = 86.4, cy = 72.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\scorpid_terror_1", poly = { {87.1,66.6}, {90.0,66.6}, {90.9,82.9}, {86.4,82.9}, {84.2,93.0}, {80.8,93.0}, {79.5,89.0}, {75.7,89.0}, {74.8,93.3}, {72.2,93.3}, {72.2,83.9}, {68.2,80.9}, {69.3,71.6}, {74.6,70.6}, {75.7,81.9}, {77.7,83.3}, {81.7,83.3}, {82.6,80.3}, {82.6,74.2}, {81.7,67.9} } },
+        { x1 = 66.9, y1 = 65.8, x2 = 91.2, y2 = 94.8, cx = 79.1, cy = 81.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\scorpid_terror_forever_1", poly = { {87.1,66.6}, {89.8,67.2}, {90.4,83.3}, {87.1,83.6}, {84.0,88.3}, {84.0,93.3}, {81.3,93.3}, {80.0,91.6}, {75.5,91.6}, {73.9,94.0}, {71.5,93.0}, {71.7,84.6}, {68.6,79.9}, {67.7,79.6}, {69.5,69.9}, {74.4,71.2}, {75.3,72.6}, {80.0,72.6}, {82.0,69.6} } },
     },
     ["Scorpid Worker"] = {
-        { x1 = 36.6, y1 = 53.4, x2 = 49.4, y2 = 77.1, cx = 43.0, cy = 63.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\scorpid_worker_1", poly = { {41.6,54.2}, {47.9,56.5}, {48.6,67.2}, {46.3,67.6}, {45.2,76.3}, {42.1,76.3}, {38.1,70.2}, {37.4,59.9} } },
+        { x1 = 36.6, y1 = 53.0, x2 = 49.1, y2 = 76.4, cx = 42.8, cy = 62.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\scorpid_worker_forever_1", poly = { {41.9,53.8}, {47.9,56.2}, {48.3,67.2}, {45.9,70.9}, {45.9,75.3}, {41.6,75.6}, {38.1,69.9}, {37.4,59.9} } },
+    },
+    ["Scorpok Stinger"] = {
+        { x1 = 41.7, y1 = 11.2, x2 = 64.1, y2 = 47.6, cx = 47.7, cy = 25.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\scorpok_stinger_1", poly = { {45.0,12.0}, {51.0,13.0}, {51.0,20.4}, {54.1,25.1}, {55.9,25.4}, {55.9,29.1}, {59.2,34.1}, {63.3,34.8}, {61.0,46.5}, {57.0,46.8}, {57.0,39.8}, {52.1,31.8}, {49.7,31.8}, {48.8,30.4}, {42.8,30.8}, {42.5,16.4} } },
     },
     ["Scrawny Ursera"] = {
-        { x1 = 34.3, y1 = 20.7, x2 = 43.7, y2 = 32.6, cx = 39.2, cy = 25.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\scrawny_ursera_1", poly = { {35.1,21.5}, {42.9,22.2}, {42.9,29.0}, {36.1,31.8} } },
+        { x1 = 34.2, y1 = 19.3, x2 = 44.9, y2 = 32.2, cx = 39.5, cy = 25.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\scrawny_ursera_1", poly = { {39.2,20.1}, {44.1,21.4}, {44.1,25.1}, {41.4,31.4}, {36.1,31.4}, {35.0,21.7}, {38.1,21.7} } },
+    },
+    ["Sea Crawler"] = {
+        { x1 = 28.6, y1 = 11.2, x2 = 38.4, y2 = 26.6, cx = 31.7, cy = 20.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\sea_crawler_1", poly = { {34.7,12.0}, {37.2,12.0}, {37.6,16.4}, {36.3,17.4}, {33.0,22.4}, {32.1,25.8}, {29.4,25.8}, {29.6,19.1}, {31.0,18.7}, {34.1,14.0} } },
+    },
+    ["Searing Lava Spider"] = {
+        { x1 = 18.4, y1 = 28.0, x2 = 41.8, y2 = 84.1, cx = 31.2, cy = 39.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\searing_lava_spider_1", poly = { {38.5,28.8}, {41.0,28.8}, {40.1,39.5}, {39.2,39.5}, {36.3,43.8}, {35.9,49.8}, {35.2,49.8}, {32.5,53.8}, {32.5,58.5}, {34.1,65.6}, {32.5,69.9}, {33.0,77.6}, {30.1,83.3}, {19.2,80.9}, {20.3,71.9}, {22.0,70.6}, {24.7,66.6}, {25.8,63.5}, {25.8,58.5}, {23.4,54.8}, {24.7,34.8}, {30.7,33.1}, {33.4,29.1} } },
+        { x1 = 38.0, y1 = 58.7, x2 = 46.7, y2 = 72.7, cx = 42.2, cy = 68.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\searing_lava_spider_2", poly = { {43.2,59.5}, {45.9,60.5}, {45.0,70.9}, {39.9,71.9}, {38.8,66.9}, {40.3,65.9}, {43.0,61.9} } },
     },
     ["Searing Roc"] = {
-        { x1 = 29.0, y1 = 48.7, x2 = 62.5, y2 = 83.1, cx = 43.4, cy = 65.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\searing_roc_1", poly = { {29.8,49.5}, {33.2,49.5}, {33.6,51.5}, {37.2,51.5}, {44.1,49.5}, {44.3,55.2}, {50.3,55.9}, {50.6,57.5}, {54.3,57.5}, {55.0,56.9}, {54.8,64.9}, {60.1,68.6}, {60.1,74.6}, {61.7,76.6}, {61.7,80.3}, {55.7,81.3}, {54.3,78.6}, {50.6,78.6}, {50.3,74.6}, {45.2,74.6}, {43.4,79.6}, {33.4,82.3}, {32.3,70.6}, {33.0,68.2}, {33.0,62.5}, {31.8,60.5}, {32.1,53.5}, {29.8,53.2} } },
+        { x1 = 33.5, y1 = 71.8, x2 = 39.8, y2 = 81.1, cx = 37.1, cy = 75.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\searing_roc_forever_1", poly = { {35.9,72.6}, {38.5,72.9}, {39.0,76.3}, {37.0,79.6}, {34.3,80.3} } },
+        { x1 = 33.9, y1 = 51.4, x2 = 53.1, y2 = 74.0, cx = 44.4, cy = 64.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\searing_roc_forever_2", poly = { {37.6,52.2}, {40.5,52.2}, {40.8,54.2}, {44.5,59.9}, {51.0,59.9}, {52.3,64.9}, {49.2,66.2}, {45.0,72.9}, {42.3,73.2}, {42.1,69.6}, {38.3,63.9}, {35.9,63.9}, {34.7,57.2} } },
+    },
+    ["Sewer Beast"] = {
+        { x1 = 66.7, y1 = 46.0, x2 = 74.3, y2 = 56.7, cx = 71.2, cy = 50.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\sewer_beast_1", poly = { {70.8,46.8}, {73.5,47.2}, {73.5,51.2}, {67.7,55.9}, {67.5,51.8} } },
+        { x1 = 44.6, y1 = 56.4, x2 = 73.9, y2 = 82.4, cx = 57.9, cy = 68.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\sewer_beast_2", poly = { {45.7,57.2}, {51.0,61.9}, {59.9,61.2}, {61.0,59.5}, {70.4,61.9}, {73.1,70.9}, {71.9,70.2}, {67.3,70.2}, {65.7,72.6}, {62.8,72.6}, {59.5,77.6}, {59.5,80.6}, {51.9,81.6}, {52.6,79.6}, {52.6,72.2}, {51.4,70.6}, {51.4,67.9}, {47.9,62.5}, {45.4,61.2} } },
     },
     ["Shadow Panther"] = {
-        { x1 = 63.3, y1 = 3.9, x2 = 96.1, y2 = 91.4, cx = 77.4, cy = 19.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\shadow_panther_1", poly = { {69.7,4.7}, {75.7,4.7}, {75.9,10.0}, {84.2,10.4}, {90.0,24.4}, {91.5,36.1}, {95.3,42.5}, {94.0,51.5}, {91.3,51.8}, {91.1,66.2}, {90.9,68.2}, {90.0,68.6}, {90.0,73.6}, {89.1,78.6}, {86.6,80.9}, {79.7,80.9}, {79.5,90.6}, {75.5,90.6}, {75.5,83.9}, {72.2,83.6}, {71.9,80.6}, {66.1,79.6}, {66.1,72.6}, {64.1,70.2}, {64.6,65.2}, {70.4,66.9}, {81.1,66.9}, {81.3,64.9}, {82.6,64.5}, {82.6,61.2}, {83.7,56.2}, {89.5,55.9}, {89.5,40.5}, {88.4,39.1}, {88.4,33.1}, {84.6,31.8}, {84.2,29.1}, {67.9,28.8}, {67.5,10.7}, {65.9,5.4} } },
+        { x1 = 65.3, y1 = 3.9, x2 = 76.1, y2 = 12.8, cx = 71.6, cy = 8.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\shadow_panther_forever_1", poly = { {69.0,4.7}, {75.3,4.7}, {75.3,9.7}, {73.3,12.0}, {66.1,11.7}, {66.1,6.7} } },
+        { x1 = 64.0, y1 = 55.4, x2 = 91.9, y2 = 90.4, cx = 76.6, cy = 77.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\shadow_panther_forever_2", poly = { {84.0,56.2}, {86.4,56.2}, {91.1,62.5}, {90.4,67.2}, {89.8,68.2}, {89.3,78.6}, {82.9,80.6}, {78.6,87.0}, {78.4,89.6}, {75.9,89.6}, {75.9,88.0}, {71.0,80.6}, {66.1,78.6}, {66.1,72.9}, {64.8,70.9}, {65.3,63.5}, {71.7,67.2}, {73.3,69.6}, {78.8,69.6}, {83.1,63.2} } },
+        { x1 = 66.0, y1 = 19.6, x2 = 78.3, y2 = 29.6, cx = 73.8, cy = 24.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\shadow_panther_forever_3", poly = { {73.5,20.4}, {76.2,20.4}, {77.5,28.8}, {74.6,28.8}, {73.7,27.4}, {66.8,26.8}, {67.7,21.7}, {72.4,22.1} } },
+        { x1 = 79.2, y1 = 9.6, x2 = 95.5, y2 = 52.3, cx = 87.3, cy = 28.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\shadow_panther_forever_4", poly = { {80.0,10.4}, {82.4,10.4}, {87.3,17.7}, {92.2,38.8}, {94.7,42.5}, {93.1,51.5}, {90.2,49.8}, {90.6,42.1}, {89.8,40.5}, {88.9,35.8}, {86.0,31.4}, {84.9,30.8}, {84.2,21.4}, {80.0,15.4} } },
+    },
+    ["Shadowclaw"] = {
+        { x1 = 36.6, y1 = 31.0, x2 = 42.7, y2 = 44.3, cx = 39.6, cy = 38.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\shadowclaw_1", poly = { {38.1,31.8}, {41.9,33.4}, {41.6,43.5}, {37.4,40.5} } },
     },
     ["Shadowgale Shriekling"] = {
-        { x1 = 52.0, y1 = 30.7, x2 = 65.3, y2 = 47.6, cx = 59.8, cy = 38.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\shadowgale_shriekling_1", poly = { {58.9,31.5}, {63.7,33.4}, {64.5,41.2}, {52.8,46.8}, {54.0,34.6}, {57.1,35.6} } },
+        { x1 = 52.0, y1 = 31.0, x2 = 66.9, y2 = 48.6, cx = 58.8, cy = 39.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\shadowgale_shriekling_1", poly = { {59.2,31.8}, {64.1,34.1}, {66.1,42.5}, {63.0,42.5}, {60.4,46.5}, {60.1,47.8}, {57.9,47.8}, {56.8,46.2}, {52.8,46.5}, {53.7,33.4}, {57.9,33.8} } },
     },
     ["Shadowgale Ursera"] = {
-        { x1 = 57.1, y1 = 29.5, x2 = 64.5, y2 = 40.7, cx = 60.8, cy = 34.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\shadowgale_ursera_1", poly = { {58.5,30.3}, {61.6,30.3}, {63.7,34.6}, {63.2,39.9}, {60.4,39.9}, {57.9,35.3} } },
+        { x1 = 52.0, y1 = 28.0, x2 = 64.9, y2 = 46.0, cx = 58.4, cy = 35.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\shadowgale_ursera_1", poly = { {55.2,28.8}, {61.0,29.8}, {64.1,37.8}, {61.0,39.1}, {58.6,39.1}, {55.5,43.8}, {55.5,45.2}, {52.8,45.2}, {53.0,40.5}, {53.9,39.1} } },
     },
     ["Shadowmaw Panther"] = {
-        { x1 = 32.2, y1 = 15.6, x2 = 52.7, y2 = 48.3, cx = 38.7, cy = 35.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\shadowmaw_panther_1", poly = { {46.3,16.4}, {51.9,17.1}, {50.8,26.8}, {47.9,30.8}, {43.9,31.1}, {43.9,38.8}, {40.1,47.5}, {35.2,47.5}, {33.0,33.8}, {38.8,28.1}, {42.8,28.1} } },
+        { x1 = 32.2, y1 = 15.6, x2 = 52.7, y2 = 48.3, cx = 38.7, cy = 36.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\shadowmaw_panther_forever_1", poly = { {46.5,16.4}, {51.9,17.4}, {51.4,25.4}, {43.9,35.5}, {43.9,39.5}, {40.3,44.5}, {40.1,47.5}, {35.6,47.5}, {33.0,34.8}, {39.0,28.1}, {40.1,28.1}, {43.2,23.4}, {43.2,21.1} } },
+    },
+    ["Shal'ma"] = {
+        { x1 = 58.0, y1 = 87.8, x2 = 65.8, y2 = 100.1, cx = 61.3, cy = 92.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\shal_ma_1", poly = { {58.8,88.6}, {62.8,90.0}, {65.0,99.0}, {61.7,99.3}, {61.7,97.0}, {59.2,93.3} } },
+        { x1 = 66.8, y1 = 69.1, x2 = 72.0, y2 = 75.9, cx = 69.3, cy = 72.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\shal_ma_2", poly = { {68.9,70.2}, {67.6,71.0}, {67.6,73.9}, {70.3,75.1}, {71.2,71.3}, {70.3,69.9} } },
+    },
+    ["Shanda the Spinner"] = {
+        { x1 = 75.6, y1 = 48.4, x2 = 82.8, y2 = 54.6, cx = 78.8, cy = 51.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\shanda_the_spinner_1", poly = { {78.4,49.2}, {82.0,49.5}, {82.0,53.5}, {76.6,53.8}, {76.4,49.8} } },
     },
     ["Shardtooth Bear"] = {
-        { x1 = 34.4, y1 = 30.3, x2 = 70.3, y2 = 49.3, cx = 55.8, cy = 37.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\shardtooth_bear_1", poly = { {51.0,31.1}, {60.6,31.8}, {61.0,35.5}, {69.5,34.8}, {69.5,38.8}, {61.0,40.1}, {60.6,47.5}, {58.6,48.5}, {52.6,45.5}, {51.9,41.8}, {45.7,41.8}, {45.0,45.5}, {38.5,45.2}, {38.1,47.5}, {35.2,47.5}, {35.4,35.8}, {46.1,36.5} } },
+        { x1 = 34.4, y1 = 30.3, x2 = 69.8, y2 = 49.3, cx = 56.3, cy = 38.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\shardtooth_bear_forever_1", poly = { {51.4,31.1}, {62.8,31.8}, {65.0,35.1}, {69.0,34.8}, {69.0,39.1}, {63.9,40.1}, {61.2,44.1}, {61.2,45.8}, {58.4,48.5}, {52.3,45.5}, {50.3,42.5}, {47.0,42.5}, {45.0,45.5}, {35.2,48.5}, {35.2,39.8}, {35.9,35.5}, {41.0,36.8}, {45.7,36.8} } },
+    },
+    ["Shardtooth Mauler"] = {
+        { x1 = 61.3, y1 = 22.3, x2 = 87.4, y2 = 57.0, cx = 74.3, cy = 34.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\shardtooth_mauler_1", poly = { {77.5,23.1}, {83.5,23.7}, {86.6,33.1}, {83.5,37.8}, {83.5,43.8}, {85.3,46.5}, {83.5,56.2}, {80.4,55.9}, {80.4,53.8}, {77.5,49.5}, {71.0,49.5}, {69.9,51.2}, {65.5,50.2}, {65.5,38.1}, {62.6,33.8}, {62.1,29.8}, {63.9,29.8}, {65.7,27.1}, {71.0,25.1}, {76.2,25.1} } },
     },
     ["Shore Crawler"] = {
-        { x1 = 22.6, y1 = 60.7, x2 = 38.7, y2 = 94.4, cx = 30.6, cy = 83.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\shore_crawler_1", poly = { {23.4,61.5}, {26.5,61.5}, {27.4,69.6}, {27.4,75.6}, {30.3,75.9}, {31.0,79.9}, {34.5,82.6}, {34.7,86.6}, {37.9,87.3}, {37.2,93.6}, {34.3,93.3}, {33.2,86.6}, {28.5,86.6}, {26.5,76.3}, {26.5,70.6}, {23.8,70.2} } },
+        { x1 = 76.5, y1 = 13.6, x2 = 93.0, y2 = 54.0, cx = 87.4, cy = 28.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\shore_crawler_forever_1", poly = { {77.5,14.4}, {83.5,16.1}, {85.1,19.7}, {88.0,24.1}, {92.0,24.1}, {91.1,28.8}, {91.1,34.1}, {91.8,35.1}, {92.2,41.8}, {89.3,41.8}, {81.7,53.2}, {78.0,53.2}, {77.3,47.8}, {79.1,47.2}, {82.0,42.8}, {82.2,41.1}, {82.9,41.1}, {85.5,37.1}, {85.5,32.4}, {83.1,27.8}, {83.1,25.1}, {80.4,21.1}, {77.3,19.1} } },
     },
     ["Shriekling Fledgling"] = {
-        { x1 = 47.5, y1 = 62.5, x2 = 55.0, y2 = 72.6, cx = 51.0, cy = 66.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\shriekling_fledgling_1", poly = { {50.9,63.3}, {54.2,63.3}, {52.6,71.8}, {48.3,69.6}, {48.3,65.2} } },
+        { x1 = 47.1, y1 = 62.1, x2 = 54.9, y2 = 72.0, cx = 50.8, cy = 66.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\shriekling_fledgling_1", poly = { {51.2,62.9}, {54.1,63.2}, {52.6,71.2}, {47.9,68.9}, {48.6,63.5} } },
     },
     ["Shriekling Matriarch"] = {
-        { x1 = 49.9, y1 = 62.2, x2 = 55.0, y2 = 70.4, cx = 52.5, cy = 66.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\shriekling_matriarch_1", poly = { {51.3,63.0}, {54.2,63.3}, {53.6,69.6}, {50.7,69.3} } },
+        { x1 = 50.7, y1 = 63.0, x2 = 54.4, y2 = 69.2, cx = 52.5, cy = 64.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\shriekling_matriarch_1", poly = { {52.7,63.8}, {51.5,63.8}, {51.5,68.4}, {53.4,68.4}, {53.6,64.1} } },
+    },
+    ["Shy-Rotam"] = {
+        { x1 = 58.9, y1 = 4.9, x2 = 64.5, y2 = 11.8, cx = 61.7, cy = 8.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\shy_rotam_1", poly = { {59.7,5.7}, {63.7,6.7}, {63.7,11.0}, {59.7,10.0} } },
+    },
+    ["Sian-Rotam"] = {
+        { x1 = 58.0, y1 = 4.6, x2 = 64.5, y2 = 11.8, cx = 61.6, cy = 8.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\sian_rotam_1", poly = { {60.8,5.4}, {63.7,5.4}, {63.7,11.0}, {58.8,9.4} } },
     },
     ["Silithid Creeper"] = {
-        { x1 = 39.7, y1 = 66.6, x2 = 51.5, y2 = 76.6, cx = 44.6, cy = 70.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\silithid_creeper_1", poly = { {42.9,67.4}, {50.7,67.4}, {50.7,71.8}, {42.1,75.8}, {40.5,68.0} } },
+        { x1 = 39.7, y1 = 66.1, x2 = 51.1, y2 = 76.4, cx = 44.4, cy = 71.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\silithid_creeper_forever_1", poly = { {47.9,66.9}, {50.3,67.2}, {48.3,74.6}, {42.1,75.6}, {40.5,73.2}, {40.5,67.6} } },
+    },
+    ["Silithid Protector"] = {
+        { x1 = 39.7, y1 = 66.8, x2 = 50.5, y2 = 76.1, cx = 44.2, cy = 71.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\silithid_protector_1", poly = { {40.5,67.6}, {49.7,67.9}, {49.7,71.9}, {42.8,75.3}, {41.0,73.6} } },
     },
     ["Silithid Swarmer"] = {
-        { x1 = 39.4, y1 = 66.6, x2 = 50.9, y2 = 76.6, cx = 45.4, cy = 71.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\silithid_swarmer_1", poly = { {40.2,67.4}, {49.9,68.0}, {50.1,72.4}, {46.8,75.8}, {40.5,74.6} } },
+        { x1 = 39.7, y1 = 66.4, x2 = 50.7, y2 = 75.7, cx = 44.7, cy = 70.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\silithid_swarmer_forever_1", poly = { {43.4,67.2}, {49.9,67.6}, {49.0,73.9}, {41.6,74.9}, {40.5,67.9} } },
     },
     ["Silt Crawler"] = {
-        { x1 = 76.8, y1 = 3.9, x2 = 93.8, y2 = 28.3, cx = 84.5, cy = 13.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\silt_crawler_1", poly = { {77.6,4.7}, {86.2,7.8}, {92.4,19.0}, {93.0,27.1}, {89.9,27.5}, {86.2,18.7}, {81.3,15.9} } },
-        { x1 = 78.7, y1 = 71.0, x2 = 95.1, y2 = 98.5, cx = 85.0, cy = 88.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\silt_crawler_2", poly = { {89.7,71.8}, {94.0,72.1}, {94.3,76.8}, {90.1,78.9}, {88.9,90.8}, {83.0,93.6}, {82.3,97.7}, {79.5,97.7}, {81.5,84.2} } },
+        { x1 = 78.5, y1 = 70.8, x2 = 94.8, y2 = 97.8, cx = 84.8, cy = 87.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\silt_crawler_forever_1", poly = { {89.8,71.6}, {93.8,71.6}, {94.0,75.6}, {92.0,76.9}, {88.9,81.6}, {88.4,82.9}, {88.9,90.0}, {85.1,91.6}, {82.4,95.7}, {82.2,97.0}, {79.3,97.0}, {81.5,84.3} } },
+        { x1 = 72.7, y1 = 0.2, x2 = 93.5, y2 = 28.2, cx = 84.1, cy = 12.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\silt_crawler_forever_2", poly = { {75.3,1.0}, {78.0,1.3}, {81.7,4.7}, {83.3,4.7}, {85.3,7.0}, {92.2,19.4}, {92.7,27.1}, {90.2,27.4}, {87.8,21.7}, {84.9,17.4}, {81.3,15.4}, {79.3,9.4}, {76.4,5.0}, {73.5,4.3} } },
+    },
+    ["Silverback Patriarch"] = {
+        { x1 = 31.9, y1 = 56.4, x2 = 40.0, y2 = 67.4, cx = 35.8, cy = 61.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\silverback_patriarch_1", poly = { {36.5,57.2}, {39.2,57.9}, {38.1,66.6}, {33.4,66.6}, {32.7,60.9} } },
     },
     ["Silvermane Howler"] = {
-        { x1 = 33.1, y1 = 36.3, x2 = 54.5, y2 = 70.7, cx = 44.3, cy = 57.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\silvermane_howler_1", poly = { {49.9,37.1}, {53.0,38.1}, {53.0,53.8}, {53.7,54.2}, {53.7,55.2}, {52.6,65.2}, {48.8,66.9}, {44.1,66.9}, {42.3,69.9}, {36.1,67.2}, {33.9,57.9}, {36.1,53.8}, {37.0,40.8}, {48.6,40.8} } },
+        { x1 = 33.3, y1 = 36.7, x2 = 54.0, y2 = 70.0, cx = 45.1, cy = 55.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\silvermane_howler_forever_1", poly = { {49.7,37.5}, {52.8,38.1}, {53.2,56.9}, {52.6,65.6}, {49.7,65.9}, {48.8,64.5}, {45.7,64.5}, {43.0,68.9}, {40.3,69.2}, {34.1,61.9}, {34.1,57.9}, {37.2,53.5}, {37.2,42.8}, {45.0,40.5}, {47.7,40.5} } },
     },
     ["Silvermane Stalker"] = {
-        { x1 = 49.1, y1 = 37.0, x2 = 81.0, y2 = 69.0, cx = 62.8, cy = 50.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\silvermane_stalker_1", poly = { {61.2,37.8}, {64.4,38.1}, {65.0,42.8}, {70.8,43.1}, {71.3,46.2}, {80.0,46.2}, {80.2,53.2}, {74.4,59.5}, {73.9,68.2}, {67.3,64.9}, {63.9,57.2}, {59.7,57.2}, {50.8,58.9}, {49.9,52.2}, {52.8,46.5}, {52.8,40.5}, {55.9,39.8}, {56.6,43.1}, {60.4,43.1} } },
+        { x1 = 49.1, y1 = 37.0, x2 = 81.0, y2 = 69.7, cx = 59.0, cy = 48.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\silvermane_stalker_forever_1", poly = { {61.2,37.8}, {64.1,38.1}, {66.8,42.8}, {70.8,43.5}, {72.4,45.8}, {80.0,46.5}, {80.2,52.8}, {74.2,61.9}, {74.4,68.9}, {65.5,62.9}, {65.0,60.9}, {62.4,56.9}, {55.9,56.9}, {52.8,61.9}, {49.9,61.5}, {50.3,44.8}, {52.6,41.5}, {52.6,40.1}, {59.0,39.8} } },
     },
     ["Silvermane Wolf"] = {
-        { x1 = 20.6, y1 = 40.4, x2 = 40.2, y2 = 72.9, cx = 29.5, cy = 57.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\silvermane_wolf_1", poly = { {35.1,41.2}, {38.8,43.1}, {39.4,56.2}, {36.1,59.0}, {34.7,66.5}, {25.3,72.1}, {21.4,47.1}, {24.6,47.1}, {25.9,50.9}, {32.9,50.2} } },
+        { x1 = 20.6, y1 = 40.3, x2 = 39.8, y2 = 72.7, cx = 29.8, cy = 57.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\silvermane_wolf_forever_1", poly = { {33.2,41.1}, {37.6,43.5}, {39.0,55.5}, {36.1,59.9}, {35.2,66.6}, {24.5,71.9}, {21.4,47.2}, {23.8,46.8}, {26.3,50.5}, {29.6,50.5}, {32.3,46.5} } },
+    },
+    ["Silverspur"] = {
+        { x1 = 30.8, y1 = 33.3, x2 = 37.8, y2 = 43.3, cx = 34.6, cy = 38.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\silverspur_1", poly = { {33.0,34.1}, {36.3,35.5}, {37.0,40.1}, {31.6,42.5} } },
     },
     ["Sin'Dall"] = {
-        { x1 = 28.6, y1 = 12.0, x2 = 34.5, y2 = 20.8, cx = 31.6, cy = 16.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\sin_dall_1", poly = { {29.8,12.8}, {33.7,13.7}, {33.5,20.0}, {29.4,18.4} } },
+        { x1 = 28.6, y1 = 11.2, x2 = 35.3, y2 = 20.5, cx = 31.8, cy = 15.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\sin_dall_forever_1", poly = { {29.6,12.0}, {34.5,13.7}, {33.2,19.7}, {29.4,18.1} } },
+    },
+    ["Skullsplitter Panther"] = {
+        { x1 = 42.0, y1 = 34.3, x2 = 49.6, y2 = 46.6, cx = 45.8, cy = 39.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\skullsplitter_panther_1", poly = { {45.4,35.1}, {48.8,36.8}, {48.8,42.5}, {47.9,45.2}, {43.4,45.8}, {42.8,37.8} } },
+    },
+    ["Skymane Gorilla"] = {
+        { x1 = 35.5, y1 = 74.8, x2 = 43.8, y2 = 90.4, cx = 39.8, cy = 82.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\skymane_gorilla_1", poly = { {38.5,75.6}, {43.0,76.9}, {43.0,87.0}, {41.0,89.6}, {38.5,89.6}, {36.3,83.3} } },
+    },
+    ["Slavering Ember Worg"] = {
+        { x1 = 68.7, y1 = 40.7, x2 = 75.2, y2 = 50.3, cx = 72.2, cy = 45.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\slavering_ember_worg_1", poly = { {69.5,41.5}, {74.4,44.5}, {73.5,49.5}, {70.6,49.2} } },
+        { x1 = 42.4, y1 = 19.6, x2 = 64.1, y2 = 33.6, cx = 47.2, cy = 26.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\slavering_ember_worg_2", poly = { {55.9,20.4}, {58.8,20.4}, {62.1,25.8}, {63.3,32.8}, {56.1,27.4}, {51.7,27.4}, {46.8,31.1}, {43.2,26.8}, {43.4,22.1}, {46.5,23.1}, {51.7,23.1}, {54.8,22.1} } },
+        { x1 = 53.5, y1 = 54.4, x2 = 70.1, y2 = 67.4, cx = 63.7, cy = 59.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\slavering_ember_worg_3", poly = { {62.1,55.2}, {69.0,57.9}, {69.3,62.5}, {61.7,63.2}, {59.9,65.9}, {54.3,66.6}, {54.3,62.5}, {58.4,61.5} } },
+    },
+    ["Slydris"] = {
+        { x1 = 47.1, y1 = 47.0, x2 = 53.6, y2 = 56.0, cx = 50.6, cy = 52.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\slydris_1", poly = { {49.0,47.8}, {52.8,48.8}, {52.8,53.8}, {47.9,55.2} } },
     },
     ["Small Crag Boar"] = {
-        { x1 = 17.0, y1 = 65.8, x2 = 29.8, y2 = 83.1, cx = 23.7, cy = 71.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\small_crag_boar_1", poly = { {22.0,66.6}, {27.6,66.9}, {29.0,71.2}, {29.0,75.9}, {25.4,76.3}, {25.4,82.3}, {17.8,79.6}, {17.8,69.9} } },
+        { x1 = 16.8, y1 = 65.8, x2 = 33.5, y2 = 83.1, cx = 23.6, cy = 72.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\small_crag_boar_forever_1", poly = { {22.0,66.6}, {27.4,66.6}, {28.1,67.6}, {31.8,67.6}, {32.7,73.6}, {29.0,76.3}, {27.8,76.3}, {24.9,80.6}, {24.9,82.3}, {19.4,80.9}, {17.6,69.9} } },
     },
     ["Snapjaw"] = {
-        { x1 = 53.2, y1 = 3.9, x2 = 74.5, y2 = 60.4, cx = 65.3, cy = 39.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\snapjaw_1", poly = { {70.6,4.7}, {73.7,4.7}, {73.7,8.4}, {69.8,19.7}, {70.0,35.3}, {67.6,41.2}, {59.3,48.4}, {57.3,59.3}, {54.0,59.6}, {55.4,44.9}, {60.2,42.4}, {66.1,32.4}, {66.7,14.4} } },
+        { x1 = 48.0, y1 = 92.5, x2 = 54.7, y2 = 100.1, cx = 51.5, cy = 96.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\snapjaw_forever_1", poly = { {49.7,93.3}, {53.7,94.0}, {53.9,98.3}, {48.8,99.3} } },
+    },
+    ["Snapjaw Crocolisk"] = {
+        { x1 = 35.5, y1 = 10.6, x2 = 44.7, y2 = 34.6, cx = 40.7, cy = 20.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\snapjaw_crocolisk_1", poly = { {38.1,11.4}, {43.4,13.4}, {43.9,21.4}, {41.4,25.1}, {41.0,31.4}, {36.3,33.8} } },
+    },
+    ["Snarler"] = {
+        { x1 = 72.9, y1 = 32.0, x2 = 88.6, y2 = 46.0, cx = 78.3, cy = 38.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\snarler_1", poly = { {73.7,32.8}, {80.6,35.5}, {84.0,35.5}, {87.3,34.1}, {87.8,43.5}, {79.7,42.1}, {77.7,45.2}, {75.1,45.2} } },
+    },
+    ["Snickerfang Hyena"] = {
+        { x1 = 55.1, y1 = 31.3, x2 = 64.1, y2 = 49.3, cx = 59.6, cy = 43.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\snickerfang_hyena_1", poly = { {58.4,32.1}, {62.1,32.8}, {63.3,48.5}, {55.9,45.8} } },
+    },
+    ["Snickerfang Matriarch"] = {
+        { x1 = 54.0, y1 = 29.0, x2 = 64.3, y2 = 48.6, cx = 58.7, cy = 39.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\snickerfang_matriarch_1", poly = { {54.8,29.8}, {61.0,32.1}, {63.5,47.8}, {56.3,45.2}, {55.2,39.5} } },
+    },
+    ["Snort the Heckler"] = {
+        { x1 = 37.7, y1 = 16.6, x2 = 44.2, y2 = 29.9, cx = 41.0, cy = 21.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\snort_the_heckler_1", poly = { {41.0,17.4}, {43.0,17.4}, {43.4,21.7}, {42.1,28.8}, {39.2,29.1}, {38.5,20.1} } },
+    },
+    ["Snow Leopard"] = {
+        { x1 = 21.9, y1 = 26.6, x2 = 45.3, y2 = 57.0, cx = 29.8, cy = 41.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\snow_leopard_1", poly = { {41.9,27.4}, {44.5,27.4}, {44.5,31.4}, {42.1,31.8}, {39.0,36.5}, {39.0,39.5}, {38.3,39.5}, {35.2,44.1}, {35.2,49.2}, {33.2,49.5}, {30.1,54.2}, {30.1,55.5}, {27.4,56.2}, {22.7,39.8}, {33.4,32.1}, {36.5,32.1}, {38.5,29.1} } },
+        { x1 = 39.5, y1 = 43.0, x2 = 65.4, y2 = 66.0, cx = 51.2, cy = 54.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\snow_leopard_2", poly = { {50.3,43.8}, {52.8,44.5}, {56.8,50.5}, {58.8,51.2}, {61.5,55.2}, {64.6,55.2}, {64.6,60.9}, {61.9,60.2}, {53.9,60.5}, {50.8,65.2}, {45.7,64.5}, {45.7,59.9}, {41.6,53.8}, {40.3,53.8}, {41.0,49.8}, {46.5,49.5} } },
+    },
+    ["Snow Leopard Prowler"] = {
+        { x1 = 25.3, y1 = 61.0, x2 = 29.2, y2 = 67.5, cx = 27.2, cy = 64.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\snow_leopard_prowler_1", poly = { {26.3,61.8}, {26.1,66.1}, {28.0,66.7}, {28.4,63.2} } },
     },
     ["Snow Tracker Wolf"] = {
-        { x1 = 40.1, y1 = 41.0, x2 = 53.9, y2 = 50.3, cx = 45.8, cy = 46.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\snow_tracker_wolf_1", poly = { {49.0,41.8}, {52.9,43.1}, {53.1,47.7}, {40.9,49.5}, {40.9,44.9}, {47.4,43.1}, {48.2,45.5} } },
+        { x1 = 39.9, y1 = 41.3, x2 = 54.2, y2 = 50.1, cx = 45.5, cy = 45.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\snow_tracker_wolf_forever_1", poly = { {40.7,49.3}, {42.8,42.5}, {48.7,42.1}, {53.4,42.1}, {52.9,47.3}, {49.7,48.1}, {47.1,48.5} } },
+    },
+    ["Sootfur"] = {
+        { x1 = 51.8, y1 = 81.8, x2 = 56.7, y2 = 92.1, cx = 54.2, cy = 88.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\sootfur_1", poly = { {53.7,82.6}, {55.9,82.9}, {55.7,91.3}, {52.6,89.0} } },
+    },
+    ["Sorrow Spinner"] = {
+        { x1 = 13.2, y1 = 24.3, x2 = 50.2, y2 = 66.7, cx = 29.9, cy = 45.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\sorrow_spinner_1", poly = { {41.6,25.1}, {44.3,25.1}, {44.3,26.1}, {47.9,31.4}, {49.4,31.4}, {49.0,35.8}, {47.4,38.1}, {47.4,42.8}, {41.9,46.2}, {38.1,51.8}, {37.4,57.9}, {33.6,58.5}, {30.1,64.5}, {20.3,65.9}, {20.0,62.5}, {16.5,57.2}, {14.5,57.2}, {14.0,53.8}, {14.0,52.8}, {15.6,51.8}, {19.2,46.5}, {20.3,34.8}, {27.2,35.5}, {30.7,30.1}, {31.2,25.4}, {39.2,25.8} } },
+    },
+    ["Southern Sand Crawler"] = {
+        { x1 = 24.4, y1 = 63.1, x2 = 38.9, y2 = 92.1, cx = 29.7, cy = 84.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\southern_sand_crawler_1", poly = { {35.2,63.9}, {38.1,63.9}, {38.1,70.9}, {34.3,76.3}, {33.2,84.6}, {30.7,88.3}, {30.7,91.3}, {26.7,90.6}, {25.2,82.9}, {27.2,82.9}, {31.2,76.9}, {31.2,74.6}, {34.1,70.6} } },
+    },
+    ["Sparkleshell Borer"] = {
+        { x1 = 69.4, y1 = 74.5, x2 = 88.3, y2 = 95.1, cx = 81.9, cy = 86.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\sparkleshell_borer_1", poly = { {84.6,75.3}, {87.5,75.6}, {87.1,87.3}, {83.3,93.0}, {80.2,91.0}, {76.6,91.0}, {74.4,94.3}, {70.2,94.0}, {70.6,85.3}, {73.7,85.3}, {76.6,80.6}, {78.2,81.6}, {81.3,81.6}, {84.0,77.6} } },
     },
     ["Sparkleshell Snapper"] = {
-        { x1 = 67.0, y1 = 49.5, x2 = 91.4, y2 = 85.6, cx = 79.8, cy = 73.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\sparkleshell_snapper_1", poly = { {67.8,80.4}, {69.0,74.8}, {70.8,67.7}, {77.3,50.3}, {83.3,50.6}, {85.7,51.9}, {88.6,55.3}, {89.8,66.8}, {90.6,82.9}, {74.9,84.8} } },
+        { x1 = 68.5, y1 = 49.4, x2 = 91.4, y2 = 85.4, cx = 82.1, cy = 69.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\sparkleshell_snapper_forever_1", poly = { {76.4,50.2}, {85.3,51.5}, {89.8,59.2}, {89.8,72.9}, {90.6,82.3}, {87.5,83.6}, {84.0,80.6}, {81.5,76.9}, {77.5,76.9}, {74.6,81.3}, {74.6,84.6}, {69.3,81.3}, {69.5,73.6}, {70.8,71.6}, {71.0,67.6}, {73.7,67.6}, {77.1,62.5}, {77.1,56.2}, {76.2,54.8} } },
+    },
+    ["Sparkleshell Tortoise"] = {
+        { x1 = 67.8, y1 = 48.4, x2 = 86.5, y2 = 72.7, cx = 75.9, cy = 56.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\sparkleshell_tortoise_1", poly = { {75.9,49.2}, {85.3,51.8}, {85.7,57.5}, {80.2,58.9}, {77.5,62.9}, {76.6,66.6}, {75.3,68.6}, {75.3,71.9}, {69.5,71.9}, {68.6,59.2}, {71.5,52.8} } },
+    },
+    ["Spined Crawler"] = {
+        { x1 = 3.0, y1 = 8.6, x2 = 16.4, y2 = 36.6, cx = 10.6, cy = 15.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\spined_crawler_1", poly = { {4.0,9.4}, {8.2,10.7}, {15.1,11.0}, {15.6,24.7}, {12.0,35.8}, {8.2,35.1}, {8.0,34.4}, {6.9,28.4}, {7.1,18.4}, {3.8,14.0} } },
+    },
+    ["Spiteflayer"] = {
+        { x1 = 52.4, y1 = 26.6, x2 = 64.7, y2 = 50.6, cx = 58.8, cy = 36.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\spiteflayer_1", poly = { {61.2,27.4}, {63.9,27.4}, {62.6,49.5}, {60.6,48.5}, {56.8,48.5}, {55.9,49.8}, {53.7,49.8}, {53.2,45.5}, {54.8,43.1}, {54.8,38.1}, {53.2,35.8}, {53.2,31.8}, {58.6,31.8} } },
     },
     ["Spot"] = {
-        { x1 = 79.5, y1 = 43.8, x2 = 84.3, y2 = 49.2, cx = 81.9, cy = 46.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\spot_1", poly = { {80.3,44.6}, {83.5,44.6}, {83.5,48.4}, {80.3,48.4} } },
+        { x1 = 80.1, y1 = 44.1, x2 = 83.8, y2 = 48.3, cx = 81.7, cy = 46.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\spot_forever_1", poly = { {82.0,44.9}, {80.9,45.2}, {80.9,47.5}, {83.0,46.7} } },
+    },
+    ["Sri'skulk"] = {
+        { x1 = 82.1, y1 = 38.0, x2 = 92.8, y2 = 58.0, cx = 87.7, cy = 50.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\sri_skulk_1", poly = { {88.9,38.8}, {91.5,38.8}, {92.0,45.8}, {90.6,54.8}, {86.9,54.8}, {85.3,57.2}, {82.9,56.9}, {82.9,52.8}, {84.0,51.2}, {84.0,47.2}, {86.0,47.2}, {88.9,42.8} } },
     },
     ["Starving Blisterpaw"] = {
-        { x1 = 41.3, y1 = 15.9, x2 = 83.0, y2 = 40.9, cx = 64.2, cy = 30.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\starving_blisterpaw_1", poly = { {78.0,16.7}, {80.8,17.1}, {80.6,23.1}, {82.2,29.8}, {77.5,31.8}, {77.3,31.1}, {73.3,31.1}, {70.2,34.4}, {67.5,40.1}, {64.4,40.1}, {63.0,37.5}, {57.5,38.1}, {57.2,33.1}, {55.0,31.1}, {48.6,31.4}, {48.3,34.1}, {42.1,34.1}, {42.5,25.4}, {45.9,23.7}, {46.3,18.4}, {49.7,18.4}, {49.9,21.1}, {54.1,21.1}, {55.0,20.4}, {58.4,22.7}, {62.1,22.7}, {63.7,20.1}, {66.8,20.1}, {69.0,21.1}, {73.5,21.1}, {73.7,20.1}, {77.1,20.1} } },
+        { x1 = 38.8, y1 = 16.3, x2 = 82.5, y2 = 40.6, cx = 63.8, cy = 30.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\starving_blisterpaw_forever_1", poly = { {77.7,17.1}, {80.8,17.4}, {80.2,18.7}, {80.2,23.4}, {81.7,29.4}, {77.7,31.8}, {74.8,31.8}, {70.8,33.1}, {66.6,39.8}, {63.5,37.5}, {57.5,38.1}, {57.2,35.5}, {54.6,31.4}, {47.0,32.1}, {45.9,33.8}, {42.1,34.1}, {42.1,31.4}, {39.6,27.8}, {39.9,23.7}, {43.7,23.7}, {46.3,19.7}, {46.5,18.1}, {49.4,18.4}, {50.3,19.7}, {53.9,19.7}, {57.9,23.1}, {61.5,23.1}, {63.7,19.7}, {68.4,21.7}, {72.2,21.7}, {73.5,19.7}, {75.9,19.7} } },
+    },
+    ["Starving Bonepaw"] = {
+        { x1 = 56.9, y1 = 13.6, x2 = 77.0, y2 = 37.9, cx = 66.0, cy = 26.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\starving_bonepaw_1", poly = { {59.2,14.4}, {60.6,15.1}, {65.0,15.1}, {65.5,14.4}, {68.6,15.1}, {68.6,16.4}, {75.3,25.8}, {76.2,32.1}, {75.9,36.8}, {73.3,36.1}, {71.7,33.8}, {67.3,33.8}, {65.0,37.1}, {60.6,36.1}, {60.4,33.1}, {57.7,29.1}, {58.8,23.7} } },
+    },
+    ["Starving Buzzard"] = {
+        { x1 = 48.2, y1 = 8.2, x2 = 66.3, y2 = 52.0, cx = 55.2, cy = 24.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\starving_buzzard_1", poly = { {53.2,9.0}, {55.9,9.7}, {55.7,17.4}, {58.8,22.1}, {65.5,26.8}, {64.6,35.1}, {64.8,51.2}, {59.5,47.2}, {60.4,41.1}, {60.4,34.8}, {57.2,30.1}, {49.7,28.8}, {50.3,25.4}, {50.3,18.4}, {49.0,9.4} } },
+    },
+    ["Starving Dire Wolf"] = {
+        { x1 = 6.1, y1 = 8.2, x2 = 97.7, y2 = 33.9, cx = 15.9, cy = 25.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\starving_dire_wolf_1", poly = { {50.1,9.0}, {55.5,9.0}, {57.9,12.7}, {75.1,11.7}, {78.4,14.7}, {82.9,14.7}, {96.0,11.0}, {96.9,15.4}, {82.9,21.7}, {76.2,19.1}, {73.1,19.1}, {71.0,22.1}, {68.6,22.1}, {65.3,19.1}, {58.1,19.1}, {55.0,15.4}, {51.4,15.4}, {49.0,19.1}, {44.3,18.7}, {42.1,21.7}, {39.2,21.7}, {36.5,25.8}, {36.5,27.1}, {32.1,27.1}, {29.4,31.1}, {20.7,32.1}, {19.6,30.4}, {16.5,30.4}, {15.6,31.8}, {7.8,33.1}, {6.9,26.1}, {13.8,19.7}, {24.3,22.1}, {28.7,22.1}, {31.6,20.7}, {35.2,15.1}, {44.8,14.0} } },
+        { x1 = 5.7, y1 = 38.7, x2 = 15.3, y2 = 72.7, cx = 12.1, cy = 68.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\starving_dire_wolf_2", poly = { {6.5,39.5}, {9.1,39.5}, {9.1,47.5}, {11.4,50.8}, {11.1,62.9}, {14.5,67.9}, {14.0,71.9}, {9.8,70.6}, {9.8,65.6}, {7.8,62.5}, {8.5,60.5}, {8.5,53.2}, {7.8,47.2}, {6.5,45.2} } },
     },
     ["Starving Mountain Lion"] = {
-        { x1 = 34.6, y1 = 19.9, x2 = 61.4, y2 = 55.0, cx = 48.6, cy = 40.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\starving_mountain_lion_1", poly = { {54.3,20.7}, {57.2,21.1}, {56.8,37.1}, {60.6,37.8}, {60.6,42.1}, {57.7,44.5}, {57.0,54.2}, {54.3,54.2}, {53.9,50.2}, {52.3,48.8}, {45.7,48.8}, {42.5,50.2}, {42.3,49.2}, {40.1,49.2}, {35.4,47.2}, {35.4,31.4}, {45.0,32.1}, {45.2,23.1}, {53.2,23.1} } },
+        { x1 = 28.6, y1 = 20.9, x2 = 60.0, y2 = 54.0, cx = 45.8, cy = 37.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\starving_mountain_lion_forever_1", poly = { {55.9,21.7}, {59.2,22.1}, {56.6,29.4}, {56.6,34.8}, {59.2,38.8}, {59.2,42.5}, {57.2,45.5}, {57.2,52.2}, {53.9,53.2}, {50.8,48.2}, {46.8,48.2}, {45.0,50.8}, {41.4,49.8}, {40.8,48.8}, {37.0,48.8}, {34.7,50.2}, {35.2,40.1}, {32.5,36.1}, {29.6,34.8}, {29.4,26.8}, {32.1,26.8}, {33.0,28.1}, {42.3,27.4}, {45.0,23.1}, {48.6,23.7}, {49.4,25.1}, {52.8,25.1} } },
+    },
+    ["Starving Snickerfang"] = {
+        { x1 = 41.7, y1 = 10.9, x2 = 53.8, y2 = 31.9, cx = 47.5, cy = 24.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\starving_snickerfang_1", poly = { {45.0,11.7}, {51.2,12.0}, {53.0,30.8}, {49.7,31.1}, {48.8,29.8}, {42.5,30.8}, {42.8,16.1} } },
     },
     ["Starving Winter Wolf"] = {
-        { x1 = 30.5, y1 = 36.6, x2 = 36.7, y2 = 46.5, cx = 33.6, cy = 42.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\starving_winter_wolf_1", poly = { {31.9,37.4}, {35.7,38.7}, {35.9,45.7}, {31.3,43.3} } },
+        { x1 = 30.4, y1 = 36.3, x2 = 36.7, y2 = 46.3, cx = 33.5, cy = 41.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\starving_winter_wolf_forever_1", poly = { {31.8,37.1}, {35.6,38.8}, {35.9,45.5}, {31.2,42.8} } },
+    },
+    ["Steeljaw Snapper"] = {
+        { x1 = 75.8, y1 = 14.3, x2 = 90.8, y2 = 46.3, cx = 80.3, cy = 22.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\steeljaw_snapper_1", poly = { {79.5,15.1}, {83.1,16.1}, {83.1,33.4}, {86.0,37.8}, {87.1,38.1}, {89.3,41.5}, {90.0,41.5}, {89.8,45.5}, {87.1,45.5}, {84.4,41.1}, {79.5,40.1}, {80.0,29.1}, {77.3,25.1}, {76.6,25.1} } },
+    },
+    ["Steelsnap"] = {
+        { x1 = 8.8, y1 = 13.6, x2 = 20.0, y2 = 31.9, cx = 14.2, cy = 21.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\steelsnap_1", poly = { {13.8,14.4}, {18.3,16.4}, {19.2,27.1}, {17.4,31.1}, {14.7,30.8}, {12.0,26.8}, {9.6,26.1}, {9.6,17.4} } },
     },
     ["Stonelash Flayer"] = {
-        { x1 = 16.4, y1 = 64.1, x2 = 52.3, y2 = 97.2, cx = 37.8, cy = 79.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\stonelash_flayer_1", poly = { {30.8,64.9}, {51.5,65.2}, {51.3,72.1}, {47.4,76.8}, {49.3,86.1}, {46.4,96.4}, {40.0,92.4}, {31.2,91.7}, {31.0,86.7}, {21.8,90.2}, {20.7,80.2}, {17.2,79.3}, {17.2,74.9}, {20.9,75.5}, {21.6,71.8}, {28.5,74.3} } },
-        { x1 = 60.0, y1 = 63.8, x2 = 70.0, y2 = 83.8, cx = 65.2, cy = 72.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\stonelash_flayer_2", poly = { {62.0,64.6}, {66.1,64.6}, {66.3,68.0}, {69.2,68.3}, {68.8,83.0}, {65.7,83.0}, {62.4,76.8}, {60.8,69.3} } },
+        { x1 = 29.7, y1 = 46.7, x2 = 34.4, y2 = 55.6, cx = 32.1, cy = 49.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\stonelash_flayer_forever_1", poly = { {30.5,47.5}, {33.6,48.8}, {33.0,54.8}, {31.2,54.8} } },
+        { x1 = 22.6, y1 = 64.8, x2 = 51.8, y2 = 95.8, cx = 37.9, cy = 79.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\stonelash_flayer_forever_2", poly = { {44.3,65.6}, {47.0,65.6}, {47.9,66.9}, {50.8,66.9}, {51.0,69.2}, {51.0,70.9}, {46.8,76.6}, {46.8,84.6}, {48.6,87.6}, {46.1,95.0}, {40.1,92.3}, {37.2,92.3}, {33.2,90.6}, {33.2,89.3}, {29.4,83.6}, {23.4,83.6}, {23.8,71.9}, {28.5,71.9}, {31.6,68.6}, {35.4,70.6}, {41.0,70.6} } },
     },
     ["Stonelash Pincer"] = {
-        { x1 = 16.8, y1 = 21.6, x2 = 66.9, y2 = 72.4, cx = 41.8, cy = 58.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\stonelash_pincer_1", poly = { {26.5,22.4}, {30.7,22.7}, {33.4,31.4}, {37.2,31.4}, {37.2,40.5}, {38.3,42.8}, {45.0,42.8}, {45.0,49.8}, {49.2,49.8}, {51.0,51.8}, {57.7,51.5}, {62.4,59.9}, {66.1,59.9}, {64.1,69.9}, {58.4,66.9}, {54.1,66.9}, {53.2,71.6}, {50.1,71.6}, {49.7,69.6}, {44.1,70.2}, {43.7,67.6}, {39.4,67.6}, {31.8,69.6}, {32.1,58.5}, {29.6,48.5}, {26.7,46.5}, {22.5,46.5}, {20.7,49.2}, {17.8,48.2}, {17.6,31.8}, {25.8,31.8} } },
+        { x1 = 29.7, y1 = 25.3, x2 = 66.9, y2 = 68.7, cx = 40.3, cy = 55.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\stonelash_pincer_forever_1", poly = { {32.3,26.1}, {34.7,26.8}, {34.3,39.5}, {35.0,43.1}, {38.1,47.8}, {44.5,47.5}, {47.7,52.2}, {49.4,53.5}, {53.9,53.5}, {54.8,52.2}, {57.2,52.2}, {59.9,56.2}, {61.7,56.2}, {63.9,59.5}, {65.7,59.5}, {66.1,63.2}, {64.4,67.2}, {57.5,64.9}, {52.3,64.9}, {48.3,67.9}, {45.2,62.9}, {37.0,63.5}, {35.0,66.6}, {32.1,65.9}, {32.5,56.9}, {30.7,54.2}, {30.5,47.5}, {31.6,45.8}, {31.6,36.5}, {31.2,35.5} } },
+    },
+    ["Stonelash Scorpid"] = {
+        { x1 = 29.7, y1 = 46.7, x2 = 34.4, y2 = 55.6, cx = 32.1, cy = 49.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\stonelash_scorpid_1", poly = { {30.5,47.5}, {33.6,48.8}, {33.0,54.8}, {31.2,54.8} } },
+        { x1 = 28.8, y1 = 6.6, x2 = 78.8, y2 = 49.6, cx = 55.0, cy = 25.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\stonelash_scorpid_2", poly = { {54.3,7.4}, {59.9,11.7}, {66.4,11.7}, {66.4,19.7}, {71.5,27.4}, {78.0,27.4}, {77.5,32.1}, {75.1,35.8}, {75.1,37.5}, {73.7,40.8}, {69.0,47.2}, {69.0,48.8}, {58.1,43.5}, {54.8,38.5}, {49.2,38.5}, {46.5,42.5}, {41.9,42.8}, {34.3,32.4}, {29.6,29.8}, {29.6,25.8}, {32.7,21.1}, {32.7,17.7}, {36.3,13.4}, {38.8,13.7}, {40.1,15.7}, {45.4,15.7}, {47.9,12.0}, {51.7,11.4} } },
     },
     ["Stonetusk Boar"] = {
-        { x1 = 28.6, y1 = 65.8, x2 = 44.9, y2 = 95.1, cx = 40.1, cy = 86.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\stonetusk_boar_1", poly = { {40.1,66.6}, {44.1,69.6}, {44.1,87.0}, {43.4,94.3}, {36.5,90.0}, {34.1,90.0}, {29.4,88.3}, {29.8,82.9}, {32.3,83.9}, {37.2,83.6}, {37.2,74.9}, {38.1,74.6}, {38.1,68.2} } },
+        { x1 = 28.4, y1 = 65.8, x2 = 45.8, y2 = 95.4, cx = 36.3, cy = 85.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\stonetusk_boar_forever_1", poly = { {40.1,66.6}, {43.0,66.9}, {45.0,73.6}, {42.8,77.3}, {42.8,84.3}, {43.4,86.6}, {43.9,94.0}, {38.1,94.6}, {30.3,89.3}, {29.2,84.6}, {31.4,78.9}, {33.2,78.6}, {39.6,68.9} } },
+    },
+    ["Stormpike Owl"] = {
+        { x1 = 45.7, y1 = 11.2, x2 = 54.7, y2 = 34.6, cx = 51.3, cy = 30.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\stormpike_owl_1", poly = { {47.4,12.0}, {50.1,12.4}, {52.8,18.4}, {53.9,30.8}, {52.6,33.8}, {49.9,33.8}, {48.8,30.8}, {48.6,20.4}, {46.5,16.4} } },
+    },
+    ["Stranglethorn Raptor"] = {
+        { x1 = 20.6, y1 = 9.6, x2 = 29.8, y2 = 19.2, cx = 25.6, cy = 13.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\stranglethorn_raptor_1", poly = { {26.1,10.4}, {29.0,11.7}, {28.1,18.4}, {21.4,15.7}, {21.8,11.7} } },
     },
     ["Stranglethorn Tiger"] = {
-        { x1 = 24.6, y1 = 3.9, x2 = 50.0, y2 = 20.2, cx = 44.4, cy = 12.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\stranglethorn_tiger_1", poly = { {27.2,4.7}, {31.4,5.7}, {31.8,9.4}, {37.6,9.0}, {38.3,5.7}, {41.0,5.7}, {41.4,8.0}, {45.2,8.0}, {45.9,7.4}, {49.2,8.7}, {48.6,19.4}, {40.8,14.7}, {37.2,14.7}, {36.1,17.4}, {27.2,16.4}, {27.2,11.4}, {25.4,9.7} } },
+        { x1 = 25.0, y1 = 3.9, x2 = 50.2, y2 = 19.9, cx = 44.1, cy = 11.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\stranglethorn_tiger_forever_1", poly = { {26.5,4.7}, {31.2,4.7}, {33.6,8.4}, {37.0,8.4}, {38.5,6.0}, {46.8,6.0}, {49.4,9.0}, {49.4,14.0}, {47.9,19.1}, {41.4,15.7}, {37.9,15.7}, {36.3,18.1}, {32.7,18.1}, {31.4,16.1}, {27.8,16.4}, {27.8,12.7}, {25.8,9.7} } },
+    },
+    ["Stranglethorn Tigress"] = {
+        { x1 = 28.8, y1 = 12.9, x2 = 52.7, y2 = 48.6, cx = 38.0, cy = 36.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\stranglethorn_tigress_1", poly = { {47.0,13.7}, {51.9,17.1}, {51.9,21.1}, {48.1,31.8}, {46.5,32.1}, {43.4,36.8}, {43.4,41.1}, {40.3,45.8}, {40.3,47.2}, {36.1,47.8}, {35.9,43.5}, {32.7,38.8}, {30.1,37.1}, {29.6,32.8}, {34.1,33.1}, {40.1,27.4}, {43.2,22.7}, {43.2,21.1} } },
+    },
+    ["Strider Clutchmother"] = {
+        { x1 = 31.9, y1 = 84.8, x2 = 41.3, y2 = 98.8, cx = 37.2, cy = 93.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\strider_clutchmother_1", poly = { {32.7,85.6}, {35.0,85.6}, {37.9,90.6}, {40.5,90.6}, {40.5,95.0}, {35.9,98.0}, {35.9,96.7}, {33.0,92.6} } },
     },
     ["Strigid Hunter"] = {
-        { x1 = 34.8, y1 = 24.3, x2 = 48.7, y2 = 52.0, cx = 41.8, cy = 34.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\strigid_hunter_1", poly = { {35.6,25.1}, {41.6,28.1}, {47.9,29.4}, {47.0,42.5}, {43.4,42.1}, {42.8,46.5}, {36.7,51.2}, {37.0,41.5}, {36.1,41.1} } },
+        { x1 = 34.8, y1 = 27.0, x2 = 47.3, y2 = 50.6, cx = 39.7, cy = 39.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\strigid_hunter_forever_1", poly = { {37.2,27.8}, {39.9,27.8}, {40.5,33.8}, {43.4,38.1}, {46.5,38.8}, {46.5,42.8}, {43.7,42.8}, {40.5,47.5}, {39.9,49.8}, {37.4,49.5}, {37.4,42.8}, {35.9,40.5}, {35.6,33.4} } },
     },
     ["Strigid Owl"] = {
-        { x1 = 43.3, y1 = 44.1, x2 = 48.8, y2 = 52.6, cx = 46.0, cy = 49.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\strigid_owl_1", poly = { {44.1,44.9}, {47.2,45.6}, {48.0,51.8}, {44.1,51.8} } },
-        { x1 = 47.3, y1 = 46.4, x2 = 71.2, y2 = 70.4, cx = 62.6, cy = 59.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\strigid_owl_2", poly = { {60.4,47.2}, {69.3,51.2}, {69.5,61.5}, {70.4,64.9}, {66.4,64.5}, {65.5,66.9}, {62.6,67.6}, {61.2,65.6}, {57.7,65.6}, {57.5,69.6}, {53.9,69.6}, {48.1,59.9}, {48.1,55.2}, {51.9,51.5}, {55.9,52.8}, {59.5,52.8} } },
+        { x1 = 43.7, y1 = 45.7, x2 = 71.2, y2 = 70.4, cx = 62.0, cy = 59.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\strigid_owl_forever_1", poly = { {45.0,46.5}, {47.4,46.5}, {51.2,52.8}, {52.8,53.2}, {58.1,53.2}, {60.8,49.2}, {69.0,51.2}, {69.3,60.2}, {70.4,63.9}, {62.1,66.9}, {58.1,66.9}, {56.3,69.6}, {53.7,69.6}, {47.9,59.2}, {47.9,56.2}, {44.5,51.2} } },
+    },
+    ["Strigid Screecher"] = {
+        { x1 = 35.1, y1 = 39.0, x2 = 68.5, y2 = 81.4, cx = 53.4, cy = 65.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\strigid_screecher_1", poly = { {43.0,39.8}, {46.1,40.5}, {46.1,42.5}, {49.7,47.8}, {55.9,49.2}, {59.5,55.2}, {67.7,55.9}, {67.5,69.2}, {64.6,69.9}, {61.0,75.3}, {61.0,78.6}, {55.7,78.3}, {54.1,80.6}, {51.2,79.6}, {49.2,76.6}, {44.3,76.6}, {43.0,78.6}, {40.3,78.3}, {40.1,62.9}, {36.1,57.5}, {35.9,48.5}, {38.5,48.2}, {42.1,42.8} } },
+    },
+    ["Sunscale Lashtail"] = {
+        { x1 = 45.1, y1 = 9.6, x2 = 56.7, y2 = 34.6, cx = 51.1, cy = 21.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\sunscale_lashtail_1", poly = { {46.1,10.4}, {48.8,11.0}, {51.4,15.1}, {52.6,15.1}, {55.9,20.1}, {53.9,33.8}, {47.9,31.8}, {46.5,27.8}, {46.8,15.7}, {45.9,14.4} } },
+    },
+    ["Sunscale Screecher"] = {
+        { x1 = 37.3, y1 = 3.9, x2 = 64.5, y2 = 49.6, cx = 50.9, cy = 25.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\sunscale_screecher_1", poly = { {53.7,4.7}, {56.6,4.7}, {57.9,6.7}, {61.0,6.7}, {61.0,10.4}, {62.4,12.4}, {62.4,17.7}, {63.7,19.7}, {63.7,26.8}, {61.2,30.8}, {61.2,36.5}, {62.4,39.5}, {62.1,48.5}, {57.7,48.8}, {57.0,47.8}, {51.9,48.5}, {48.8,43.1}, {45.0,43.5}, {39.4,30.8}, {38.1,21.1}, {39.6,16.4}, {43.0,15.1}, {45.9,15.1}, {48.6,11.0}, {48.8,9.7} } },
+    },
+    ["Sunscale Scytheclaw"] = {
+        { x1 = 49.5, y1 = 42.7, x2 = 60.0, y2 = 56.7, cx = 53.0, cy = 46.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\sunscale_scytheclaw_1", poly = { {51.2,43.5}, {53.9,43.5}, {57.5,49.5}, {58.4,49.5}, {59.2,55.9}, {55.9,55.5}, {55.9,53.5}, {52.3,48.2}, {50.3,47.8} } },
+    },
+    ["Surf Crawler"] = {
+        { x1 = 56.4, y1 = 18.6, x2 = 61.8, y2 = 31.6, cx = 59.4, cy = 21.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\surf_crawler_1", poly = { {58.1,19.4}, {61.0,20.4}, {59.9,30.8}, {57.2,30.1} } },
+        { x1 = 53.1, y1 = 67.1, x2 = 73.4, y2 = 93.4, cx = 61.4, cy = 78.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\surf_crawler_2", poly = { {53.9,67.9}, {56.6,68.9}, {59.0,72.6}, {63.0,72.6}, {64.1,70.9}, {69.7,71.2}, {70.2,70.6}, {72.6,70.6}, {72.4,75.6}, {70.2,75.6}, {67.0,80.3}, {67.0,82.6}, {65.9,84.3}, {66.4,92.6}, {62.4,91.0}, {55.7,80.3}, {53.9,80.3} } },
+    },
+    ["Surf Glider"] = {
+        { x1 = 55.3, y1 = 79.5, x2 = 75.2, y2 = 100.8, cx = 63.9, cy = 95.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\surf_glider_1", poly = { {71.0,80.3}, {74.4,80.9}, {72.8,94.3}, {69.0,95.7}, {65.3,100.0}, {62.1,100.0}, {56.8,93.0}, {56.1,85.6}, {63.9,90.6}, {67.3,90.6}, {69.9,86.6} } },
+        { x1 = 74.7, y1 = 50.7, x2 = 89.9, y2 = 68.0, cx = 78.9, cy = 60.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\surf_glider_2", poly = { {84.2,51.5}, {88.9,51.5}, {89.1,55.2}, {83.3,59.2}, {80.4,63.5}, {80.4,65.9}, {75.5,67.2}, {75.7,58.9} } },
     },
     ["Swamp Jaguar"] = {
-        { x1 = 9.0, y1 = 26.3, x2 = 58.7, y2 = 65.7, cx = 30.2, cy = 42.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\swamp_jaguar_1", poly = { {32.5,27.1}, {35.9,27.1}, {35.9,34.1}, {38.3,34.8}, {39.0,36.8}, {51.4,36.8}, {51.9,35.5}, {54.8,35.8}, {54.8,42.1}, {57.9,42.5}, {57.9,47.2}, {42.1,46.5}, {35.4,51.5}, {34.5,51.5}, {34.3,56.2}, {28.5,56.2}, {28.3,64.9}, {21.6,62.9}, {9.8,62.9}, {10.5,55.2}, {18.3,54.8}, {18.3,39.8}, {23.4,35.8}, {23.4,28.1}, {32.3,28.1} } },
+        { x1 = 9.2, y1 = 26.0, x2 = 58.9, y2 = 66.4, cx = 34.0, cy = 39.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\swamp_jaguar_forever_1", poly = { {33.2,26.8}, {41.0,27.1}, {41.0,29.4}, {44.1,34.1}, {54.8,35.8}, {58.1,46.8}, {51.4,47.2}, {48.6,51.5}, {45.7,51.2}, {44.1,48.8}, {39.6,48.8}, {36.3,53.8}, {35.0,59.9}, {31.8,59.9}, {28.7,64.5}, {27.8,64.9}, {25.8,65.6}, {24.1,62.9}, {20.5,62.9}, {19.6,61.5}, {14.7,61.5}, {10.0,62.9}, {10.5,54.8}, {14.9,54.8}, {18.0,50.2}, {18.5,39.5}, {20.7,38.1}, {23.8,33.4}, {23.8,28.8}, {29.0,29.1}, {30.1,27.4} } },
+    },
+    ["Swoop"] = {
+        { x1 = 51.8, y1 = 51.4, x2 = 59.2, y2 = 74.0, cx = 55.5, cy = 69.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\swoop_1", poly = { {53.0,52.2}, {58.4,55.9}, {58.4,73.2}, {52.6,71.6} } },
+        { x1 = 32.8, y1 = 38.3, x2 = 50.7, y2 = 63.3, cx = 42.2, cy = 51.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\swoop_2", poly = { {44.5,39.1}, {49.9,43.1}, {49.9,49.2}, {48.6,51.2}, {48.6,54.8}, {47.9,55.9}, {47.9,62.5}, {45.0,61.9}, {43.0,58.9}, {41.0,58.9}, {39.6,56.9}, {33.6,56.2}, {34.1,45.8}, {37.2,44.8}, {41.4,44.8}, {44.5,40.1} } },
+    },
+    ["Ta'shkal"] = {
+        { x1 = 23.5, y1 = 58.1, x2 = 28.4, y2 = 68.7, cx = 26.0, cy = 64.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ta_shkal_1", poly = { {24.7,58.9}, {27.6,59.2}, {27.4,67.9}, {24.3,67.6} } },
+    },
+    ["Tainted Hyjal Bear"] = {
+        { x1 = 39.3, y1 = 83.5, x2 = 48.7, y2 = 93.4, cx = 45.0, cy = 89.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\tainted_hyjal_bear_1", poly = { {40.1,84.3}, {42.8,84.3}, {44.3,86.6}, {47.9,86.3}, {47.9,91.3}, {43.2,92.6}, {40.1,88.3} } },
+        { x1 = 65.3, y1 = 72.8, x2 = 75.2, y2 = 83.1, cx = 68.4, cy = 76.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\tainted_hyjal_bear_2", poly = { {66.4,73.6}, {69.3,73.9}, {70.4,75.6}, {73.9,76.3}, {74.4,82.3}, {71.5,81.6}, {69.5,78.6}, {66.1,78.6} } },
+    },
+    ["Tainted Hyjal Owl"] = {
+        { x1 = 64.7, y1 = 65.8, x2 = 84.8, y2 = 86.4, cx = 72.4, cy = 78.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\tainted_hyjal_owl_1", poly = { {80.8,66.6}, {83.5,66.6}, {84.0,70.6}, {80.0,76.9}, {78.2,77.3}, {72.4,85.6}, {67.9,84.9}, {67.7,76.3}, {65.5,72.9}, {66.1,68.9}, {68.6,69.2}, {71.5,73.6}, {76.6,73.6}, {80.8,67.6} } },
+    },
+    ["Takk the Leaper"] = {
+        { x1 = 54.4, y1 = 3.9, x2 = 64.9, y2 = 16.9, cx = 60.1, cy = 8.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\takk_the_leaper_1", poly = { {56.8,4.7}, {62.8,4.7}, {63.7,6.4}, {64.1,7.7}, {62.4,16.1}, {59.2,15.7}, {59.0,13.4}, {56.3,9.4}, {55.2,9.4} } },
+    },
+    ["Taloned Swoop"] = {
+        { x1 = 56.0, y1 = 61.1, x2 = 64.7, y2 = 72.0, cx = 60.7, cy = 67.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\taloned_swoop_1", poly = { {60.6,61.9}, {63.3,62.5}, {63.9,71.2}, {56.8,70.6}, {56.8,66.6}, {57.9,66.6} } },
+        { x1 = 35.5, y1 = 17.3, x2 = 58.0, y2 = 42.6, cx = 49.9, cy = 32.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\taloned_swoop_2", poly = { {40.5,18.1}, {45.9,18.1}, {46.8,19.4}, {52.6,19.7}, {52.6,24.7}, {55.5,29.1}, {57.2,29.8}, {57.0,39.1}, {54.8,41.8}, {43.2,37.5}, {43.2,33.1}, {40.3,28.8}, {36.5,29.1}, {36.3,23.7} } },
     },
     ["Tarantula"] = {
-        { x1 = 0.8, y1 = 62.6, x2 = 38.3, y2 = 96.8, cx = 16.0, cy = 77.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\tarantula_1", poly = { {1.6,88.9}, {1.8,71.7}, {10.8,64.0}, {17.5,63.4}, {24.3,65.5}, {37.5,72.6}, {37.1,79.4}, {10.8,95.7}, {8.0,96.0} } },
+        { x1 = -0.8, y1 = 62.1, x2 = 37.3, y2 = 91.4, cx = 14.6, cy = 71.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\tarantula_forever_1", poly = { {9.6,62.9}, {20.5,65.2}, {21.2,68.9}, {23.8,72.9}, {36.1,73.2}, {36.5,77.3}, {28.1,78.6}, {25.4,82.6}, {25.4,85.3}, {22.7,85.6}, {18.3,82.9}, {15.1,77.9}, {12.0,77.9}, {9.4,81.9}, {8.7,86.6}, {2.7,90.6}, {1.1,88.6}, {2.0,83.9}, {2.0,78.9}, {0.0,71.9}, {5.8,71.2}, {8.7,66.9} } },
+    },
+    ["Tethis"] = {
+        { x1 = 24.6, y1 = 36.7, x2 = 34.4, y2 = 47.3, cx = 29.5, cy = 42.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\tethis_1", poly = { {29.4,37.5}, {33.6,39.8}, {32.3,46.5}, {25.4,45.2}, {25.4,41.1} } },
+    },
+    ["The Rake"] = {
+        { x1 = 47.1, y1 = 22.3, x2 = 54.5, y2 = 33.9, cx = 50.8, cy = 26.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\the_rake_1", poly = { {48.3,23.1}, {53.7,24.4}, {52.8,32.1}, {47.9,33.1} } },
     },
     ["Thistle Bear"] = {
-        { x1 = 34.6, y1 = 17.6, x2 = 50.7, y2 = 60.7, cx = 42.6, cy = 41.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\thistle_bear_1", poly = { {44.1,18.4}, {49.9,19.1}, {49.9,25.4}, {47.0,27.1}, {47.0,36.8}, {49.2,37.1}, {49.4,44.1}, {47.9,45.2}, {47.9,50.8}, {46.3,59.9}, {40.3,59.9}, {40.3,54.2}, {35.4,51.5}, {35.6,42.1}, {36.5,41.8}, {36.1,33.4}, {37.6,30.1}, {40.5,29.8}, {40.3,22.7}, {41.0,20.1} } },
+        { x1 = 34.4, y1 = 17.6, x2 = 50.7, y2 = 60.3, cx = 42.5, cy = 40.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\thistle_bear_forever_1", poly = { {45.4,18.4}, {49.7,19.1}, {49.9,25.1}, {48.3,27.4}, {48.3,32.8}, {49.9,35.1}, {49.4,43.1}, {48.8,43.1}, {45.9,47.5}, {45.9,59.5}, {39.6,59.5}, {39.6,57.5}, {35.6,51.8}, {35.2,45.8}, {36.1,37.8}, {37.4,35.1}, {37.4,31.1}, {39.0,31.1}, {41.9,26.8}, {42.8,19.7} } },
     },
     ["Thistle Boar"] = {
-        { x1 = 53.2, y1 = 27.6, x2 = 65.3, y2 = 43.2, cx = 58.7, cy = 36.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\thistle_boar_1", poly = { {58.9,28.4}, {61.8,28.7}, {64.5,40.6}, {54.6,42.4}, {54.0,35.3} } },
+        { x1 = 53.1, y1 = 30.3, x2 = 64.1, y2 = 42.3, cx = 59.3, cy = 35.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\thistle_boar_forever_1", poly = { {58.1,31.1}, {63.3,32.8}, {62.8,41.5}, {59.7,39.5}, {55.9,39.5}, {53.9,40.5}, {54.1,35.1} } },
+    },
+    ["Thistle Cub"] = {
+        { x1 = 48.6, y1 = 33.8, x2 = 54.5, y2 = 40.7, cx = 51.5, cy = 37.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\thistle_cub_1", poly = { {51.4,34.6}, {49.4,37.7}, {50.2,39.3}, {52.7,39.9}, {53.7,36.8} } },
     },
     ["Thunderhawk Cloudscraper"] = {
-        { x1 = 41.9, y1 = 55.7, x2 = 52.3, y2 = 70.7, cx = 45.8, cy = 62.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\thunderhawk_cloudscraper_1", poly = { {47.6,56.5}, {50.5,56.8}, {51.5,63.0}, {47.8,64.6}, {47.0,69.9}, {43.7,69.9}, {42.7,59.9}, {46.2,59.6} } },
+        { x1 = 42.0, y1 = 55.4, x2 = 50.9, y2 = 70.0, cx = 46.5, cy = 61.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\thunderhawk_cloudscraper_forever_1", poly = { {47.4,56.2}, {50.1,57.2}, {49.9,63.9}, {49.2,63.9}, {46.1,69.2}, {43.4,69.2}, {42.8,59.5} } },
     },
     ["Thunderhawk Hatchling"] = {
-        { x1 = 40.0, y1 = 41.7, x2 = 53.1, y2 = 60.0, cx = 46.0, cy = 54.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\thunderhawk_hatchling_1", poly = { {42.3,42.5}, {47.0,43.8}, {49.4,51.2}, {52.3,51.2}, {51.9,58.2}, {41.6,59.2}, {41.6,48.5}, {40.8,47.5} } },
+        { x1 = 40.2, y1 = 42.0, x2 = 52.7, y2 = 60.0, cx = 46.7, cy = 53.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\thunderhawk_hatchling_forever_1", poly = { {42.5,42.8}, {47.0,43.8}, {47.9,47.5}, {50.6,51.5}, {51.9,51.5}, {51.9,57.9}, {41.6,59.2}, {42.3,49.5}, {41.0,47.5} } },
     },
     ["Tide Crawler"] = {
-        { x1 = 33.7, y1 = 59.7, x2 = 38.6, y2 = 73.8, cx = 36.1, cy = 62.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\tide_crawler_1", poly = { {34.5,60.5}, {37.8,60.8}, {37.8,73.0}, {34.5,72.7} } },
-        { x1 = 38.8, y1 = 16.7, x2 = 44.9, y2 = 32.3, cx = 41.9, cy = 28.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\tide_crawler_2", poly = { {41.1,17.5}, {44.1,17.5}, {43.9,31.5}, {39.6,30.3} } },
+        { x1 = 33.9, y1 = 59.7, x2 = 38.2, y2 = 73.7, cx = 36.0, cy = 62.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\tide_crawler_forever_1", poly = { {34.7,60.5}, {37.4,60.9}, {37.4,72.9}, {34.7,72.6} } },
+        { x1 = 39.1, y1 = 18.6, x2 = 44.2, y2 = 31.6, cx = 41.6, cy = 24.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\tide_crawler_forever_2", poly = { {40.3,19.4}, {43.0,19.7}, {43.4,30.1}, {40.5,30.8}, {40.5,26.1}, {39.9,25.1} } },
+    },
+    ["Timber"] = {
+        { x1 = 31.0, y1 = 36.7, x2 = 38.4, y2 = 46.6, cx = 34.8, cy = 43.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\timber_1", poly = { {31.8,37.5}, {35.9,38.8}, {37.6,45.2}, {33.0,45.8} } },
+    },
+    ["Timber Wolf"] = {
+        { x1 = 42.6, y1 = 29.3, x2 = 54.7, y2 = 48.0, cx = 48.9, cy = 36.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\timber_wolf_1", poly = { {47.0,30.1}, {53.9,32.8}, {53.9,43.1}, {51.9,46.8}, {47.9,47.2}, {47.9,45.8}, {45.2,41.8}, {44.5,41.8}, {43.4,32.1} } },
     },
     ["Timberweb Recluse"] = {
-        { x1 = 19.6, y1 = 20.6, x2 = 49.2, y2 = 54.4, cx = 37.9, cy = 38.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\timberweb_recluse_1", poly = { {20.4,49.2}, {23.3,45.2}, {40.7,21.4}, {43.5,21.7}, {48.4,30.7}, {48.4,35.0}, {43.5,44.6}, {32.7,52.9}, {20.4,53.6} } },
+        { x1 = 21.2, y1 = 25.0, x2 = 47.3, y2 = 53.6, cx = 39.8, cy = 37.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\timberweb_recluse_forever_1", poly = { {40.1,25.8}, {42.8,26.8}, {45.4,30.8}, {46.5,30.8}, {45.0,37.5}, {43.0,40.5}, {43.0,44.5}, {37.0,44.1}, {33.0,50.2}, {33.0,51.5}, {32.1,51.8}, {29.2,52.8}, {28.7,52.2}, {22.0,52.2}, {22.0,48.5}, {24.5,45.2}, {26.3,45.2}, {27.6,43.1}, {31.4,43.1}, {35.2,37.5}, {35.2,35.8}, {39.2,30.1} } },
+    },
+    ["Trapclaw"] = {
+        { x1 = 78.7, y1 = 45.7, x2 = 89.2, y2 = 57.0, cx = 83.5, cy = 50.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\trapclaw_1", poly = { {81.7,46.5}, {88.2,46.8}, {88.4,52.2}, {80.4,56.2}, {79.5,49.5} } },
     },
     ["Twilight Runner"] = {
-        { x1 = 28.2, y1 = 3.9, x2 = 41.9, y2 = 18.9, cx = 34.7, cy = 10.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\twilight_runner_1", poly = { {31.0,4.7}, {39.8,6.6}, {41.1,18.1}, {29.4,14.4}, {29.0,5.9} } },
+        { x1 = 28.4, y1 = 3.9, x2 = 41.3, y2 = 18.5, cx = 34.0, cy = 10.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\twilight_runner_forever_1", poly = { {31.2,4.7}, {35.6,4.7}, {38.5,9.4}, {40.5,9.7}, {40.5,17.7}, {29.6,14.0}, {29.2,5.7} } },
+    },
+    ["Twilight Worg"] = {
+        { x1 = 40.8, y1 = 40.3, x2 = 54.9, y2 = 55.0, cx = 47.2, cy = 48.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\twilight_worg_1", poly = { {49.9,41.1}, {54.1,42.5}, {54.1,46.5}, {51.2,50.5}, {51.2,54.2}, {43.4,53.5}, {41.6,43.5}, {46.1,44.1} } },
     },
     ["U'cha"] = {
-        { x1 = 65.9, y1 = 7.9, x2 = 71.4, y2 = 16.4, cx = 68.7, cy = 12.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\u_cha_1", poly = { {67.6,8.7}, {70.6,9.0}, {70.4,15.6}, {66.7,14.7} } },
+        { x1 = 65.8, y1 = 7.9, x2 = 71.2, y2 = 16.5, cx = 68.6, cy = 12.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\u_cha_forever_1", poly = { {67.7,8.7}, {70.4,9.0}, {70.2,15.7}, {66.6,14.0} } },
+    },
+    ["Uhk'loc"] = {
+        { x1 = 66.7, y1 = 7.2, x2 = 71.4, y2 = 16.2, cx = 69.0, cy = 10.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\uhk_loc_1", poly = { {67.7,8.0}, {70.6,8.7}, {70.2,15.4}, {67.5,15.4} } },
     },
     ["Ukorsbane"] = {
-        { x1 = 46.9, y1 = 53.6, x2 = 52.8, y2 = 60.2, cx = 50.0, cy = 56.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ukorsbane_1", poly = { {48.2,54.4}, {52.0,54.4}, {52.0,58.7}, {47.7,59.4} } },
+        { x1 = 47.1, y1 = 52.7, x2 = 53.6, y2 = 60.0, cx = 50.3, cy = 56.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ukorsbane_1", poly = { {50.3,53.5}, {52.8,53.8}, {52.8,57.9}, {47.9,59.2}, {47.9,54.2} } },
+    },
+    ["Un'Goro Gorilla"] = {
+        { x1 = 58.4, y1 = 8.6, x2 = 71.4, y2 = 21.2, cx = 66.0, cy = 14.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\un_goro_gorilla_1", poly = { {67.7,9.4}, {70.4,9.7}, {70.6,18.4}, {61.2,20.4}, {59.2,17.7}, {59.2,13.4} } },
+    },
+    ["Un'Goro Stomper"] = {
+        { x1 = 58.4, y1 = 8.6, x2 = 71.4, y2 = 21.2, cx = 65.5, cy = 15.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\un_goro_stomper_1", poly = { {67.7,9.4}, {70.4,9.7}, {70.6,18.4}, {61.7,20.4}, {59.2,17.7}, {59.2,13.4} } },
     },
     ["Un'Goro Thunderer"] = {
-        { x1 = 60.8, y1 = 8.9, x2 = 72.5, y2 = 20.1, cx = 67.2, cy = 14.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\un_goro_thunderer_1", poly = { {67.4,9.7}, {70.6,10.0}, {71.7,17.8}, {61.6,19.3}, {62.4,12.8} } },
+        { x1 = 61.3, y1 = 8.2, x2 = 71.6, y2 = 18.9, cx = 66.9, cy = 14.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\un_goro_thunderer_forever_1", poly = { {67.5,9.0}, {70.4,9.4}, {70.8,18.1}, {62.4,17.4}, {62.1,13.0} } },
     },
     ["Urs'anah"] = {
-        { x1 = 32.7, y1 = 20.1, x2 = 37.4, y2 = 28.3, cx = 35.0, cy = 24.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\urs_anah_1", poly = { {33.5,20.9}, {36.3,20.9}, {36.6,27.5}, {33.5,26.8} } },
+        { x1 = 32.6, y1 = 20.3, x2 = 37.3, y2 = 28.2, cx = 34.9, cy = 22.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\urs_anah_1", poly = { {33.4,21.1}, {36.5,21.1}, {36.1,27.4}, {33.4,27.1} } },
     },
     ["Ursera Scavenger"] = {
-        { x1 = 32.9, y1 = 18.9, x2 = 40.6, y2 = 29.8, cx = 36.4, cy = 25.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ursera_scavenger_1", poly = { {34.3,19.7}, {38.4,21.5}, {39.8,29.0}, {33.7,26.8} } },
+        { x1 = 32.6, y1 = 18.9, x2 = 40.0, y2 = 29.9, cx = 36.2, cy = 24.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ursera_scavenger_1", poly = { {34.1,19.7}, {38.5,21.4}, {39.2,29.1}, {33.4,25.8} } },
+    },
+    ["Ursius"] = {
+        { x1 = 66.9, y1 = 20.3, x2 = 82.5, y2 = 40.3, cx = 74.4, cy = 32.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ursius_1", poly = { {78.8,21.1}, {81.3,21.4}, {81.7,25.4}, {78.8,29.4}, {78.4,35.8}, {76.2,39.5}, {73.3,39.5}, {70.4,34.8}, {67.7,33.4}, {67.7,29.8}, {71.3,29.4}, {73.9,25.4}, {73.9,23.4} } },
+    },
+    ["Ursol'lok"] = {
+        { x1 = 80.9, y1 = 42.7, x2 = 93.5, y2 = 72.0, cx = 84.7, cy = 56.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\ursol_lok_1", poly = { {81.7,43.5}, {86.0,44.8}, {87.3,56.2}, {87.3,60.9}, {90.9,66.2}, {92.7,66.6}, {92.7,70.6}, {86.4,71.2}, {86.2,66.2}, {82.0,60.5} } },
+    },
+    ["Vale Screamer"] = {
+        { x1 = 51.1, y1 = 46.0, x2 = 59.6, y2 = 54.0, cx = 55.9, cy = 50.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\vale_screamer_1", poly = { {55.7,46.8}, {58.8,46.8}, {58.8,53.2}, {51.9,53.2}, {51.9,49.2} } },
     },
     ["Vale Screecher"] = {
-        { x1 = 54.2, y1 = 49.4, x2 = 63.2, y2 = 65.7, cx = 58.5, cy = 60.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\vale_screecher_1", poly = { {55.0,50.2}, {59.5,51.5}, {62.4,64.9}, {55.6,63.3} } },
+        { x1 = 54.4, y1 = 49.0, x2 = 62.9, y2 = 65.3, cx = 58.3, cy = 59.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\vale_screecher_forever_1", poly = { {55.2,49.8}, {60.1,53.2}, {62.1,64.5}, {55.5,62.9} } },
+    },
+    ["Vampiric Duskbat"] = {
+        { x1 = 40.6, y1 = 55.4, x2 = 57.4, y2 = 71.7, cx = 48.6, cy = 62.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\vampiric_duskbat_1", poly = { {41.4,56.2}, {56.3,58.5}, {56.6,64.9}, {52.8,65.9}, {50.1,69.9}, {50.1,70.9}, {46.1,70.9}, {46.1,68.9}, {43.2,64.5}, {42.1,64.5} } },
+        { x1 = 59.3, y1 = 25.3, x2 = 79.6, y2 = 39.9, cx = 72.7, cy = 32.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\vampiric_duskbat_2", poly = { {71.5,26.1}, {73.9,26.1}, {75.7,28.8}, {78.8,28.8}, {78.8,32.8}, {78.0,33.4}, {73.1,36.8}, {70.6,36.8}, {69.0,39.1}, {63.3,37.5}, {60.1,34.1}, {60.6,30.8}, {63.3,30.8}, {63.9,31.8}, {68.2,31.8} } },
+        { x1 = 65.3, y1 = 35.0, x2 = 88.1, y2 = 74.0, cx = 77.2, cy = 51.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\vampiric_duskbat_3", poly = { {84.6,35.8}, {87.3,36.1}, {84.9,54.5}, {81.7,59.9}, {81.7,63.9}, {80.0,66.6}, {80.0,72.9}, {77.1,73.2}, {77.1,70.9}, {73.7,65.9}, {72.4,65.9}, {66.1,62.5}, {66.1,58.9}, {69.3,54.2}, {69.7,47.2}, {73.5,41.8}, {75.1,42.8}, {80.0,42.8} } },
+    },
+    ["Venom Mist Lurker"] = {
+        { x1 = 25.7, y1 = 49.0, x2 = 41.1, y2 = 71.7, cx = 33.4, cy = 63.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\venom_mist_lurker_1", poly = { {33.6,49.8}, {36.3,50.8}, {36.1,56.2}, {39.0,60.5}, {40.3,60.5}, {40.3,64.5}, {36.5,70.9}, {28.3,67.2}, {26.5,60.9}, {27.6,53.5}, {31.0,53.8} } },
+    },
+    ["Venom Web Spider"] = {
+        { x1 = 5.7, y1 = 8.2, x2 = 79.6, y2 = 74.0, cx = 69.8, cy = 18.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\venom_web_spider_1", poly = { {49.9,9.0}, {58.1,13.0}, {64.8,13.0}, {65.7,12.4}, {73.1,13.4}, {73.7,14.4}, {77.3,14.4}, {78.8,21.1}, {67.9,23.7}, {66.1,21.7}, {57.7,21.7}, {55.9,19.1}, {44.5,19.4}, {42.1,23.1}, {32.5,25.8}, {28.3,32.1}, {24.1,30.4}, {17.6,30.4}, {13.1,37.1}, {13.1,48.2}, {14.7,73.2}, {10.7,72.6}, {10.7,66.2}, {8.7,63.2}, {6.5,41.1}, {7.3,34.4}, {8.2,32.4}, {8.2,25.8}, {12.2,22.1}, {20.3,24.4}, {26.1,24.4}, {27.6,22.1}, {33.0,21.7}, {37.0,16.4}, {44.3,16.7} } },
+    },
+    ["Venomhide Ravasaur"] = {
+        { x1 = 59.3, y1 = 41.0, x2 = 76.1, y2 = 65.3, cx = 67.3, cy = 52.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\venomhide_ravasaur_1", poly = { {66.6,41.8}, {69.0,41.8}, {72.2,47.2}, {75.3,47.2}, {75.1,52.2}, {72.8,55.9}, {72.8,61.2}, {73.5,64.5}, {68.8,60.9}, {61.7,61.5}, {60.1,49.5} } },
     },
     ["Venomous Cloud Serpent"] = {
-        { x1 = 32.5, y1 = 47.9, x2 = 41.0, y2 = 59.5, cx = 36.6, cy = 51.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\venomous_cloud_serpent_1", poly = { {33.3,48.7}, {39.0,48.7}, {40.2,58.7}, {34.7,57.7} } },
-        { x1 = 48.7, y1 = 51.3, x2 = 55.2, y2 = 60.1, cx = 52.2, cy = 54.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\venomous_cloud_serpent_2", poly = { {50.9,52.1}, {54.4,52.4}, {52.4,59.3}, {49.5,59.0} } },
-        { x1 = 18.6, y1 = 19.3, x2 = 30.6, y2 = 48.6, cx = 24.1, cy = 42.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\venomous_cloud_serpent_3", poly = { {20.3,20.1}, {23.6,20.1}, {24.7,25.1}, {29.8,25.1}, {29.8,29.4}, {26.5,30.4}, {26.5,37.1}, {28.3,38.5}, {28.3,46.5}, {22.9,47.8}, {19.4,42.8}, {19.4,38.5}, {23.4,38.1}, {23.2,27.4}, {20.5,27.1} } },
+        { x1 = 49.1, y1 = 50.7, x2 = 57.4, y2 = 59.7, cx = 53.4, cy = 54.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\venomous_cloud_serpent_forever_1", poly = { {50.8,51.5}, {55.9,51.8}, {56.6,56.9}, {49.9,58.9} } },
+        { x1 = 17.7, y1 = 20.3, x2 = 40.7, y2 = 59.3, cx = 34.0, cy = 50.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\venomous_cloud_serpent_forever_2", poly = { {20.3,21.1}, {23.4,21.1}, {26.3,25.4}, {30.5,25.4}, {30.3,29.4}, {28.7,31.8}, {28.7,39.5}, {32.1,44.5}, {38.3,44.8}, {39.6,48.8}, {39.9,58.5}, {33.6,57.2}, {29.2,52.8}, {26.5,48.8}, {23.2,48.8}, {18.5,41.8}, {19.2,37.1}, {19.2,29.4}, {20.3,27.8} } },
     },
     ["Venomtail Scorpid"] = {
-        { x1 = 33.3, y1 = 44.1, x2 = 40.8, y2 = 60.4, cx = 36.9, cy = 50.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\venomtail_scorpid_1", poly = { {34.1,44.9}, {40.0,49.0}, {37.4,59.6}, {34.5,59.3} } },
-        { x1 = 31.9, y1 = 6.6, x2 = 58.0, y2 = 35.9, cx = 41.3, cy = 17.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\venomtail_scorpid_2", poly = { {52.3,7.4}, {57.0,7.7}, {57.2,18.4}, {46.3,18.4}, {46.1,22.1}, {38.5,23.4}, {38.1,32.8}, {32.7,35.1}, {37.4,12.7}, {48.3,13.0}, {48.8,11.7}, {50.8,11.7} } },
+        { x1 = 32.2, y1 = 43.0, x2 = 40.0, y2 = 60.3, cx = 36.3, cy = 49.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\venomtail_scorpid_forever_1", poly = { {34.1,43.8}, {36.5,43.8}, {39.2,48.8}, {37.4,59.5}, {34.7,59.5}, {33.0,55.5} } },
+        { x1 = 32.6, y1 = 5.6, x2 = 59.6, y2 = 34.9, cx = 41.7, cy = 18.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\venomtail_scorpid_forever_2", poly = { {52.6,6.4}, {56.6,7.4}, {58.8,15.1}, {57.0,18.4}, {55.0,17.4}, {50.1,17.4}, {49.0,18.1}, {45.4,23.7}, {44.3,22.7}, {40.3,22.7}, {37.4,27.1}, {36.3,33.8}, {33.4,34.1}, {34.7,22.4}, {37.0,19.1}, {37.2,12.0}, {43.2,13.4}, {48.1,13.4} } },
+    },
+    ["Venomtip Scorpid"] = {
+        { x1 = 79.6, y1 = 24.6, x2 = 95.7, y2 = 65.7, cx = 85.8, cy = 58.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\venomtip_scorpid_1", poly = { {86.0,25.4}, {91.8,26.8}, {92.0,29.8}, {94.7,33.8}, {94.9,45.2}, {93.5,47.5}, {93.5,53.2}, {94.9,57.9}, {91.5,57.9}, {88.6,62.2}, {88.6,63.9}, {81.7,64.9}, {80.4,62.5}, {80.8,55.9}, {84.6,52.8}, {87.5,48.5}, {87.5,37.8}, {84.2,33.1}, {84.0,27.1} } },
+    },
+    ["Venomweb Spitter"] = {
+        { x1 = 33.9, y1 = 54.7, x2 = 41.8, y2 = 75.4, cx = 37.5, cy = 64.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\venomweb_spitter_1", poly = { {38.1,55.5}, {41.0,55.9}, {39.6,74.6}, {37.0,74.6}, {34.7,64.2}, {36.1,56.2} } },
+    },
+    ["Vicious Gray Bear"] = {
+        { x1 = 64.5, y1 = 28.6, x2 = 78.5, y2 = 52.6, cx = 70.3, cy = 39.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\vicious_gray_bear_1", poly = { {73.3,29.4}, {76.2,29.8}, {74.6,37.5}, {74.6,42.5}, {77.7,46.8}, {77.3,51.8}, {70.6,49.5}, {65.3,40.5}, {69.0,29.8} } },
+        { x1 = 31.5, y1 = 25.0, x2 = 58.5, y2 = 55.6, cx = 47.5, cy = 41.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\vicious_gray_bear_2", poly = { {53.2,25.8}, {55.7,25.8}, {55.9,33.4}, {57.2,35.5}, {57.7,45.5}, {56.6,47.2}, {56.6,54.2}, {53.9,54.2}, {52.1,51.5}, {47.7,51.5}, {45.4,54.8}, {43.0,54.8}, {43.0,52.5}, {39.9,47.8}, {38.5,47.8}, {36.1,44.1}, {33.4,43.8}, {33.4,37.1}, {32.3,35.5}, {32.7,31.8}, {39.9,29.1}, {41.2,31.1}, {46.1,31.1} } },
     },
     ["Vicious Night Web Spider"] = {
-        { x1 = 80.1, y1 = 44.4, x2 = 94.6, y2 = 61.1, cx = 87.3, cy = 50.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\vicious_night_web_spider_1", poly = { {84.2,45.2}, {93.8,47.7}, {93.8,52.0}, {91.1,53.2}, {88.1,60.3}, {80.9,56.6} } },
+        { x1 = 80.5, y1 = 43.0, x2 = 94.8, y2 = 60.3, cx = 88.0, cy = 50.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\vicious_night_web_spider_forever_1", poly = { {84.2,43.8}, {94.0,47.5}, {94.0,51.2}, {88.6,59.5}, {81.3,55.9} } },
+    },
+    ["Vile Sting"] = {
+        { x1 = 63.8, y1 = 56.7, x2 = 83.7, y2 = 87.1, cx = 73.8, cy = 72.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\vile_sting_1", poly = { {67.7,57.5}, {69.5,59.2}, {74.4,59.2}, {78.4,57.9}, {78.4,61.9}, {77.5,63.2}, {77.5,68.6}, {80.6,73.2}, {82.9,73.2}, {82.9,77.3}, {77.3,77.3}, {74.8,80.6}, {71.0,80.9}, {68.2,85.6}, {65.7,86.3}, {65.3,82.3}, {67.9,78.3}, {68.4,75.9}, {68.4,68.9}, {64.6,59.5} } },
     },
     ["Vilebranch Raiding Wolf"] = {
-        { x1 = 56.0, y1 = 61.7, x2 = 64.5, y2 = 84.4, cx = 60.1, cy = 78.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\vilebranch_raiding_wolf_1", poly = { {57.2,62.5}, {60.4,62.5}, {60.1,73.9}, {62.4,74.9}, {63.7,83.3}, {59.5,83.6}, {56.8,79.6}, {57.5,76.3} } },
+        { x1 = 55.5, y1 = 61.7, x2 = 66.3, y2 = 85.4, cx = 60.4, cy = 79.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\vilebranch_raiding_wolf_forever_1", poly = { {57.2,62.5}, {59.9,62.9}, {59.9,70.6}, {65.5,80.6}, {65.3,84.6}, {56.3,82.6} } },
+    },
+    ["Vilebranch Wolf Pup"] = {
+        { x1 = 42.6, y1 = 59.7, x2 = 50.5, y2 = 72.7, cx = 46.9, cy = 66.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\vilebranch_wolf_pup_1", poly = { {47.0,60.5}, {49.7,60.9}, {49.7,69.9}, {43.4,71.9}, {44.5,62.5} } },
+        { x1 = 61.8, y1 = 64.8, x2 = 70.3, y2 = 78.1, cx = 65.9, cy = 71.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\vilebranch_wolf_pup_2", poly = { {62.8,65.6}, {69.5,66.9}, {68.6,77.3}, {62.6,73.2} } },
     },
     ["Vuldren"] = {
-        { x1 = 40.0, y1 = 33.4, x2 = 58.1, y2 = 64.9, cx = 47.4, cy = 52.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\vuldren_1", poly = { {40.8,54.9}, {41.0,42.5}, {41.2,38.2}, {45.1,34.2}, {48.0,34.5}, {57.3,59.8}, {57.3,64.1}, {54.5,64.1}, {45.7,60.4} } },
+        { x1 = 33.3, y1 = 32.3, x2 = 50.2, y2 = 72.0, cx = 42.1, cy = 48.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\vuldren_1", poly = { {40.5,33.1}, {47.9,33.8}, {48.3,49.2}, {49.4,50.8}, {49.4,54.2}, {48.8,55.2}, {48.8,64.9}, {45.4,69.9}, {45.4,71.2}, {42.5,70.9}, {42.5,62.9}, {38.8,57.5}, {38.8,54.2}, {35.2,48.8}, {34.1,48.8}, {34.3,44.5}, {37.0,44.5}, {40.5,39.1} } },
     },
     ["Vuldren Alpha"] = {
-        { x1 = 43.1, y1 = 59.1, x2 = 64.5, y2 = 86.1, cx = 57.8, cy = 70.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\vuldren_alpha_1", poly = { {57.9,59.9}, {60.8,59.9}, {60.8,66.9}, {62.8,67.6}, {63.7,76.6}, {57.0,75.9}, {56.6,78.6}, {54.1,79.6}, {54.1,84.3}, {47.0,85.3}, {46.8,83.6}, {43.9,83.6}, {43.9,79.6}, {50.3,79.3}, {52.8,67.9}, {57.7,64.9} } },
+        { x1 = 42.6, y1 = 55.4, x2 = 64.5, y2 = 89.8, cx = 57.1, cy = 72.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\vuldren_alpha_1", poly = { {53.0,56.2}, {61.2,59.5}, {63.7,74.9}, {59.5,79.3}, {56.1,78.9}, {53.2,83.3}, {52.3,89.0}, {50.1,87.0}, {45.9,87.6}, {43.4,79.6}, {48.1,79.9}, {51.0,75.6}, {51.0,70.9}, {49.7,66.9}, {50.6,66.9}, {53.2,62.9} } },
+    },
+    ["Vulgara the Insatiable"] = {
+        { x1 = 37.3, y1 = 42.7, x2 = 44.7, y2 = 56.3, cx = 41.0, cy = 50.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\vulgara_the_insatiable_1", poly = { {41.0,43.5}, {43.9,43.8}, {43.9,55.5}, {38.1,53.5}, {38.1,49.5}, {41.0,45.5} } },
+    },
+    ["Vultros"] = {
+        { x1 = 49.6, y1 = 20.0, x2 = 54.4, y2 = 29.5, cx = 52.1, cy = 23.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\vultros_1", poly = { {51.9,20.8}, {50.8,22.0}, {50.4,27.2}, {51.3,28.7}, {52.9,28.7}, {53.6,22.3} } },
     },
     ["Washte Pawne"] = {
-        { x1 = 40.9, y1 = 72.2, x2 = 49.9, y2 = 85.7, cx = 45.0, cy = 81.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\washte_pawne_1", poly = { {42.9,73.0}, {46.0,73.3}, {46.2,78.0}, {49.1,78.3}, {49.1,83.0}, {41.7,84.9} } },
+        { x1 = 40.6, y1 = 72.1, x2 = 49.6, y2 = 84.1, cx = 45.5, cy = 79.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\washte_pawne_forever_1", poly = { {43.9,72.9}, {46.5,72.9}, {46.5,75.6}, {48.8,78.9}, {48.8,82.6}, {41.4,83.3} } },
     },
     ["Wayward Buzzard"] = {
-        { x1 = 39.0, y1 = 46.0, x2 = 48.4, y2 = 59.8, cx = 43.9, cy = 52.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\wayward_buzzard_1", poly = { {44.1,46.8}, {47.2,46.8}, {47.6,55.5}, {41.3,59.0}, {39.8,49.3} } },
+        { x1 = 39.7, y1 = 49.0, x2 = 45.8, y2 = 56.7, cx = 42.8, cy = 52.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\wayward_buzzard_forever_1", poly = { {41.0,49.8}, {45.0,50.8}, {43.9,55.9}, {40.5,55.9} } },
+    },
+    ["Webwood Lurker"] = {
+        { x1 = 43.7, y1 = 43.7, x2 = 72.5, y2 = 70.7, cx = 58.1, cy = 60.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\webwood_lurker_1", poly = { {45.0,44.5}, {47.4,44.5}, {47.4,45.5}, {51.2,51.2}, {52.3,51.2}, {53.5,52.8}, {59.5,52.8}, {62.8,51.8}, {66.6,58.2}, {71.5,58.5}, {71.7,62.5}, {69.0,67.9}, {63.7,67.9}, {62.4,69.9}, {60.1,69.9}, {58.8,67.9}, {53.0,67.9}, {51.2,69.6}, {49.4,54.2}, {45.7,48.5}, {44.5,48.5} } },
     },
     ["Webwood Silkspinner"] = {
-        { x1 = 30.4, y1 = 26.7, x2 = 50.0, y2 = 50.5, cx = 41.5, cy = 35.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\webwood_silkspinner_1", poly = { {31.2,27.5}, {41.6,28.1}, {49.2,29.6}, {49.2,46.0}, {44.9,49.7}, {40.4,48.5}, {31.4,34.3} } },
+        { x1 = 30.4, y1 = 26.6, x2 = 50.7, y2 = 50.0, cx = 37.7, cy = 32.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\webwood_silkspinner_forever_1", poly = { {33.2,27.4}, {35.6,27.4}, {36.5,28.8}, {41.4,28.8}, {41.4,34.1}, {42.1,35.1}, {42.1,38.5}, {45.0,42.8}, {49.7,42.8}, {49.9,47.2}, {45.9,47.2}, {44.5,49.2}, {41.9,49.2}, {38.5,40.1}, {35.6,35.8}, {31.2,32.1}, {31.2,28.8} } },
+    },
+    ["Webwood Spider"] = {
+        { x1 = 53.5, y1 = 20.9, x2 = 60.3, y2 = 36.6, cx = 56.9, cy = 25.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\webwood_spider_1", poly = { {54.3,21.7}, {59.5,23.7}, {58.1,35.8}, {54.8,35.8} } },
     },
     ["Webwood Venomfang"] = {
-        { x1 = 51.9, y1 = 66.8, x2 = 67.1, y2 = 79.4, cx = 58.8, cy = 73.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\webwood_venomfang_1", poly = { {52.7,78.6}, {53.9,70.7}, {63.3,67.6}, {66.3,67.6}, {66.3,72.2}, {61.6,78.3}, {58.0,78.6} } },
-        { x1 = 35.9, y1 = 44.1, x2 = 51.4, y2 = 81.0, cx = 44.0, cy = 73.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\webwood_venomfang_2", poly = { {36.7,44.9}, {42.2,46.1}, {45.3,56.8}, {50.6,78.6}, {46.1,80.2}, {39.8,78.3}, {37.3,63.9}, {36.7,49.8} } },
+        { x1 = 35.3, y1 = 43.7, x2 = 48.0, y2 = 81.1, cx = 41.1, cy = 53.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\webwood_venomfang_forever_1", poly = { {37.2,44.5}, {42.1,45.8}, {42.1,47.5}, {45.0,51.8}, {44.3,64.5}, {47.2,68.9}, {45.9,80.3}, {39.9,78.6}, {40.3,69.6}, {37.0,64.5}, {37.2,51.2}, {36.1,49.2} } },
+        { x1 = 51.8, y1 = 67.1, x2 = 67.2, y2 = 81.1, cx = 56.4, cy = 75.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\webwood_venomfang_forever_2", poly = { {63.7,67.9}, {66.1,67.9}, {66.4,71.9}, {62.8,76.6}, {62.6,78.3}, {56.3,78.6}, {55.7,79.6}, {53.0,80.3}, {52.6,74.6}, {54.3,71.6}, {61.0,71.9} } },
+    },
+    ["Wetlands Crocolisk"] = {
+        { x1 = 10.8, y1 = 48.0, x2 = 21.7, y2 = 63.7, cx = 16.2, cy = 55.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\wetlands_crocolisk_1", poly = { {15.1,48.8}, {20.9,54.2}, {20.9,60.5}, {17.1,60.2}, {15.4,62.9}, {11.6,61.2}, {12.2,53.5} } },
+        { x1 = 18.1, y1 = 39.0, x2 = 27.5, y2 = 47.3, cx = 22.0, cy = 43.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\wetlands_crocolisk_2", poly = { {21.8,39.8}, {26.5,42.5}, {26.7,46.5}, {19.2,45.2}, {18.9,41.1} } },
+        { x1 = 15.0, y1 = 14.9, x2 = 51.1, y2 = 40.3, cx = 37.4, cy = 29.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\wetlands_crocolisk_3", poly = { {27.8,15.7}, {32.7,17.7}, {36.1,23.1}, {40.5,23.1}, {42.3,25.8}, {48.8,28.1}, {50.3,37.8}, {45.7,39.5}, {29.4,33.1}, {27.2,29.8}, {16.3,29.4}, {15.8,25.4}, {19.8,22.1}, {23.8,22.1} } },
+    },
+    ["Wildplains Huntress"] = {
+        { x1 = 54.9, y1 = 48.4, x2 = 64.1, y2 = 61.7, cx = 59.3, cy = 53.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\wildplains_huntress_1", poly = { {57.9,49.2}, {63.3,49.5}, {62.8,55.2}, {59.5,60.9}, {55.9,57.2}, {55.7,50.8} } },
+    },
+    ["Wildplains Patriarch"] = {
+        { x1 = 54.7, y1 = 48.4, x2 = 64.1, y2 = 59.3, cx = 59.4, cy = 52.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\wildplains_patriarch_1", poly = { {57.9,49.2}, {63.3,49.8}, {62.4,58.5}, {57.0,58.5}, {55.5,50.8} } },
     },
     ["Wildthorn Lurker"] = {
-        { x1 = 79.2, y1 = 43.3, x2 = 94.3, y2 = 71.7, cx = 86.8, cy = 50.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\wildthorn_lurker_1", poly = { {80.0,44.1}, {93.5,44.1}, {93.5,48.4}, {92.5,69.6}, {87.8,70.9}, {80.0,63.5} } },
+        { x1 = 78.7, y1 = 41.0, x2 = 95.7, y2 = 71.7, cx = 88.4, cy = 55.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\wildthorn_lurker_forever_1", poly = { {83.3,41.8}, {93.8,43.5}, {94.9,57.9}, {93.1,60.5}, {92.7,69.6}, {88.4,70.9}, {88.0,68.2}, {84.9,63.5}, {80.4,63.5}, {80.4,59.2}, {81.7,57.2}, {81.7,50.5}, {79.5,47.2}, {79.5,42.8}, {82.6,42.8} } },
+    },
+    ["Wildthorn Stalker"] = {
+        { x1 = 35.1, y1 = 35.0, x2 = 44.0, y2 = 46.6, cx = 39.7, cy = 40.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\wildthorn_stalker_1", poly = { {35.9,35.8}, {41.6,38.8}, {43.2,45.8}, {35.9,40.1} } },
+        { x1 = 71.6, y1 = 66.8, x2 = 77.0, y2 = 74.4, cx = 74.1, cy = 71.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\wildthorn_stalker_2", poly = { {73.5,67.6}, {76.2,67.6}, {75.1,73.6}, {72.4,73.2} } },
+        { x1 = 22.8, y1 = 45.0, x2 = 46.9, y2 = 64.0, cx = 29.2, cy = 51.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\wildthorn_stalker_3", poly = { {27.6,45.8}, {31.6,45.8}, {36.5,53.5}, {45.9,53.8}, {46.1,57.9}, {39.2,58.5}, {36.1,63.2}, {28.3,61.2}, {28.3,59.2}, {23.6,52.8}, {23.8,46.8} } },
+    },
+    ["Wildthorn Venomspitter"] = {
+        { x1 = 51.1, y1 = 45.0, x2 = 74.7, y2 = 81.4, cx = 67.3, cy = 54.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\wildthorn_venomspitter_1", poly = { {65.5,45.8}, {73.3,46.5}, {73.5,47.5}, {73.9,51.5}, {69.5,64.9}, {62.1,73.9}, {59.5,74.2}, {56.6,78.6}, {56.3,80.6}, {53.7,80.6}, {51.9,69.6}, {53.5,68.9}, {56.6,63.5}, {59.0,62.9}, {62.1,58.2}, {62.1,52.2}, {65.5,47.8} } },
     },
     ["Windsong Crawler"] = {
-        { x1 = 43.6, y1 = 42.9, x2 = 49.5, y2 = 53.8, cx = 46.5, cy = 49.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\windsong_crawler_1", poly = { {45.4,43.7}, {48.3,44.0}, {48.7,53.0}, {44.4,50.2} } },
-        { x1 = 60.4, y1 = 55.7, x2 = 71.4, y2 = 66.6, cx = 64.3, cy = 62.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\windsong_crawler_2", poly = { {62.4,56.5}, {65.3,56.5}, {66.1,60.2}, {70.4,60.2}, {70.6,64.9}, {63.0,65.8}, {61.2,63.3} } },
-        { x1 = 40.0, y1 = 53.4, x2 = 58.9, y2 = 83.4, cx = 47.3, cy = 64.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\windsong_crawler_3", poly = { {51.7,54.2}, {58.1,54.2}, {58.1,58.5}, {55.0,58.5}, {51.0,63.2}, {51.0,65.2}, {55.2,75.6}, {55.7,82.6}, {51.4,79.9}, {49.4,69.6}, {47.7,68.2}, {40.8,69.2}, {40.8,64.9}, {43.9,62.9}, {44.1,59.5}, {47.2,59.9}, {47.4,57.5} } },
+        { x1 = 41.1, y1 = 41.0, x2 = 71.4, y2 = 81.1, cx = 53.4, cy = 63.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\windsong_crawler_1", poly = { {51.9,41.8}, {54.3,41.8}, {54.8,45.8}, {56.8,48.8}, {56.8,50.2}, {60.6,55.9}, {65.3,56.2}, {67.7,59.9}, {70.4,59.9}, {70.6,63.9}, {64.8,65.6}, {60.8,71.6}, {58.8,80.3}, {51.4,79.3}, {48.8,75.3}, {43.4,75.3}, {43.4,71.2}, {41.9,68.9}, {43.9,59.5}, {45.0,57.5}, {45.0,50.2}, {44.3,48.8}, {45.4,42.8}, {51.0,43.1} } },
     },
     ["Winter Wolf"] = {
-        { x1 = 30.6, y1 = 36.9, x2 = 36.6, y2 = 46.2, cx = 33.7, cy = 43.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\winter_wolf_1", poly = { {32.4,37.7}, {35.8,39.2}, {35.8,45.4}, {31.4,45.4} } },
-        { x1 = 39.7, y1 = 37.5, x2 = 54.6, y2 = 55.4, cx = 46.2, cy = 44.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\winter_wolf_2", poly = { {43.8,38.3}, {53.8,42.9}, {51.9,54.6}, {48.5,54.6}, {47.0,49.7}, {40.5,49.4}, {40.5,44.8} } },
+        { x1 = 40.2, y1 = 38.7, x2 = 53.8, y2 = 54.6, cx = 48.8, cy = 45.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\winter_wolf_forever_1", poly = { {43.4,39.5}, {46.5,39.8}, {48.6,41.5}, {53.0,41.8}, {53.0,51.8}, {49.0,53.8}, {45.9,48.5}, {41.0,48.8} } },
+        { x1 = 31.8, y1 = 38.3, x2 = 36.1, y2 = 44.6, cx = 34.1, cy = 40.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\winter_wolf_forever_2", poly = { {33.7,39.1}, {32.6,39.7}, {33.4,43.8}, {35.3,41.7}, {35.3,40.0} } },
     },
     ["Winterspring Owl"] = {
-        { x1 = 60.7, y1 = 22.6, x2 = 85.9, y2 = 57.0, cx = 75.1, cy = 32.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\winterspring_owl_1", poly = { {76.8,23.4}, {83.3,23.4}, {83.3,26.4}, {85.1,26.8}, {85.1,32.8}, {81.5,34.4}, {81.3,38.1}, {80.6,38.5}, {80.6,46.5}, {85.1,47.5}, {83.7,56.2}, {80.6,56.2}, {80.8,50.5}, {76.6,50.2}, {76.4,47.8}, {70.6,47.2}, {69.9,49.5}, {67.3,49.5}, {67.0,44.5}, {69.5,43.8}, {69.0,35.5}, {61.5,34.8}, {61.5,30.8}, {66.6,30.4}, {66.6,25.1}, {76.6,25.1} } },
+        { x1 = 60.4, y1 = 22.6, x2 = 86.8, y2 = 56.7, cx = 73.0, cy = 34.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\winterspring_owl_forever_1", poly = { {76.4,23.4}, {82.2,23.4}, {86.0,28.8}, {86.0,32.1}, {84.4,32.4}, {81.3,37.1}, {81.3,43.1}, {84.2,47.5}, {82.6,55.9}, {80.2,55.5}, {80.2,54.5}, {77.1,49.8}, {76.2,49.8}, {74.8,47.8}, {70.2,47.8}, {69.3,49.2}, {67.0,49.2}, {66.6,39.5}, {63.5,34.8}, {61.2,34.8}, {61.9,29.4}, {63.0,29.4}, {65.7,25.4}, {73.7,25.4}, {75.3,25.1} } },
     },
     ["Winterspring Screecher"] = {
-        { x1 = 65.1, y1 = 7.9, x2 = 79.6, y2 = 29.6, cx = 73.3, cy = 21.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\winterspring_screecher_1", poly = { {72.2,8.7}, {75.3,8.7}, {76.4,10.7}, {76.4,17.7}, {78.2,18.4}, {78.8,28.8}, {75.7,28.4}, {75.5,27.8}, {69.7,27.8}, {69.0,24.4}, {66.1,24.4}, {65.9,17.4}, {69.3,17.4}, {69.5,9.7} } },
-        { x1 = 69.8, y1 = 50.4, x2 = 81.6, y2 = 67.9, cx = 75.4, cy = 63.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\winterspring_screecher_2", poly = { {76.2,51.2}, {80.8,53.0}, {80.8,56.5}, {77.2,59.9}, {79.7,62.4}, {79.7,66.1}, {73.2,67.1}, {70.6,59.6}, {73.2,59.0}, {73.2,54.3} } },
+        { x1 = 64.9, y1 = 7.9, x2 = 79.2, y2 = 29.9, cx = 72.1, cy = 19.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\winterspring_screecher_forever_1", poly = { {71.3,8.7}, {75.5,11.0}, {75.5,14.7}, {77.5,17.7}, {78.4,29.1}, {71.3,28.8}, {68.2,23.4}, {66.1,23.4}, {65.7,17.1}, {66.6,17.1}, {69.3,13.0}, {69.3,9.7} } },
+        { x1 = 69.8, y1 = 50.0, x2 = 80.1, y2 = 67.4, cx = 74.3, cy = 61.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\winterspring_screecher_forever_2", poly = { {75.7,50.8}, {78.2,50.8}, {79.3,53.8}, {77.7,57.5}, {77.7,62.9}, {79.1,66.6}, {72.8,66.6}, {70.6,61.9}, {72.6,53.8} } },
+    },
+    ["Wiry Swoop"] = {
+        { x1 = 34.8, y1 = 54.0, x2 = 56.7, y2 = 76.1, cx = 43.7, cy = 68.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\wiry_swoop_1", poly = { {39.6,54.8}, {42.1,55.2}, {42.1,58.2}, {45.0,62.5}, {49.0,62.5}, {50.3,60.5}, {54.1,61.5}, {55.9,66.9}, {54.3,75.3}, {51.0,73.6}, {46.5,73.6}, {45.4,75.3}, {38.1,74.9}, {37.2,63.5}, {35.9,61.5}, {35.6,57.2} } },
+    },
+    ["Witherbark Broodguard"] = {
+        { x1 = 26.8, y1 = 60.1, x2 = 39.3, y2 = 78.1, cx = 32.0, cy = 72.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\witherbark_broodguard_1", poly = { {33.0,60.9}, {38.1,62.5}, {38.5,69.9}, {36.1,73.6}, {36.1,77.3}, {29.4,76.9}, {27.6,72.9}, {27.6,68.9}, {29.8,68.2}, {32.5,64.2} } },
     },
     ["Wood Lurker"] = {
-        { x1 = 55.6, y1 = 12.8, x2 = 66.0, y2 = 29.8, cx = 60.8, cy = 20.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\wood_lurker_1", poly = { {60.3,13.6}, {63.3,13.6}, {65.2,17.6}, {64.6,29.0}, {56.8,26.2}, {56.4,19.1} } },
-        { x1 = 69.7, y1 = 28.5, x2 = 83.5, y2 = 42.8, cx = 75.7, cy = 33.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\wood_lurker_2", poly = { {76.0,29.3}, {79.1,29.3}, {79.9,36.7}, {82.7,37.3}, {82.5,41.7}, {73.7,42.0}, {73.5,36.7}, {70.5,35.8}, {70.5,31.8} } },
+        { x1 = 56.4, y1 = 13.6, x2 = 66.5, y2 = 29.9, cx = 61.2, cy = 19.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\wood_lurker_forever_1", poly = { {59.9,14.4}, {65.3,17.4}, {65.0,23.1}, {65.7,24.1}, {65.7,29.1}, {63.5,29.1}, {62.4,27.4}, {58.1,27.1}, {57.2,18.4} } },
     },
     ["Worg"] = {
-        { x1 = 40.8, y1 = 40.7, x2 = 50.5, y2 = 55.3, cx = 46.3, cy = 47.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\worg_1", poly = { {44.8,41.5}, {47.7,42.1}, {49.7,50.2}, {44.8,50.2}, {44.5,54.2}, {41.6,54.5} } },
-        { x1 = 55.1, y1 = 3.9, x2 = 72.1, y2 = 12.5, cx = 64.4, cy = 7.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\worg_2", poly = { {55.9,4.7}, {71.3,4.7}, {71.3,8.7}, {62.4,11.7}, {62.1,10.0}, {56.6,10.0} } },
+        { x1 = 49.5, y1 = 71.8, x2 = 58.0, y2 = 83.1, cx = 53.8, cy = 77.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\worg_forever_1", poly = { {52.6,72.6}, {57.2,74.9}, {55.7,82.3}, {50.3,79.6} } },
+    },
+    ["Young Black Bear"] = {
+        { x1 = 33.5, y1 = 41.7, x2 = 52.7, y2 = 69.7, cx = 46.2, cy = 51.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_black_bear_1", poly = { {42.1,42.5}, {45.0,42.5}, {45.0,43.5}, {47.9,47.8}, {51.4,49.2}, {51.9,53.5}, {49.2,53.5}, {46.3,57.9}, {46.1,60.9}, {43.4,64.9}, {43.2,68.9}, {40.5,68.9}, {40.5,66.9}, {37.6,62.5}, {34.3,62.5}, {34.3,60.5}, {34.5,57.9}, {39.4,57.9}, {42.3,53.5} } },
+    },
+    ["Young Black Ravager"] = {
+        { x1 = 18.6, y1 = 74.1, x2 = 25.3, y2 = 83.1, cx = 21.9, cy = 79.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_black_ravager_1", poly = { {19.8,74.9}, {24.5,77.6}, {24.3,82.3}, {19.4,81.3} } },
+        { x1 = 23.0, y1 = 58.4, x2 = 34.4, y2 = 70.0, cx = 26.7, cy = 66.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_black_ravager_2", poly = { {31.2,59.2}, {33.6,59.5}, {33.4,63.9}, {31.6,63.9}, {29.0,67.9}, {29.0,68.9}, {23.8,69.2}, {24.3,65.2} } },
+        { x1 = 36.2, y1 = 54.7, x2 = 63.2, y2 = 79.4, cx = 50.3, cy = 68.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_black_ravager_3", poly = { {57.9,55.5}, {62.1,56.9}, {62.4,63.9}, {59.9,63.9}, {57.0,68.2}, {56.6,75.3}, {51.0,78.6}, {49.9,76.9}, {46.8,76.9}, {45.2,72.2}, {42.3,67.9}, {37.0,67.9}, {37.6,61.2}, {51.9,61.5} } },
+        { x1 = 64.2, y1 = 20.3, x2 = 76.3, y2 = 32.9, cx = 68.9, cy = 28.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_black_ravager_4", poly = { {66.4,21.1}, {69.7,22.4}, {72.8,27.1}, {75.5,27.1}, {75.3,31.4}, {66.6,32.1}, {65.0,27.8} } },
+    },
+    ["Young Fleshripper"] = {
+        { x1 = 39.7, y1 = 9.2, x2 = 65.4, y2 = 48.0, cx = 52.5, cy = 25.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_fleshripper_1", poly = { {57.0,10.0}, {60.1,12.4}, {60.1,17.4}, {64.6,24.1}, {64.6,28.8}, {62.1,32.4}, {62.4,40.1}, {58.1,41.8}, {54.8,47.2}, {49.9,46.5}, {49.9,45.5}, {43.9,36.8}, {40.5,35.5}, {40.5,31.4}, {41.9,29.4}, {41.9,18.7}, {41.0,17.4}, {40.5,11.4}, {43.4,11.7}, {44.5,13.4}, {48.8,13.4}, {55.5,12.4} } },
     },
     ["Young Forest Bear"] = {
-        { x1 = 19.7, y1 = 55.4, x2 = 91.7, y2 = 94.8, cx = 75.1, cy = 70.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_forest_bear_1", poly = { {80.4,56.2}, {84.4,56.9}, {85.1,61.5}, {89.8,62.2}, {89.8,75.3}, {90.9,75.6}, {90.9,79.6}, {82.6,79.6}, {75.9,82.3}, {75.5,84.3}, {72.4,84.3}, {72.2,82.3}, {61.7,82.3}, {59.0,83.3}, {55.0,83.3}, {54.6,87.3}, {47.4,87.3}, {47.0,89.3}, {40.1,89.3}, {39.4,93.0}, {27.2,92.0}, {26.5,94.0}, {23.2,94.0}, {22.7,78.9}, {20.5,78.6}, {20.5,73.9}, {23.4,73.9}, {23.6,80.3}, {29.0,80.3}, {29.4,87.3}, {40.8,87.3}, {42.3,75.6}, {47.9,75.6}, {48.8,71.9}, {51.7,72.6}, {52.1,73.6}, {63.3,73.6}, {63.7,59.9}, {70.8,59.9}, {71.5,58.2}, {80.0,58.2} } },
+        { x1 = 19.5, y1 = 72.8, x2 = 29.1, y2 = 94.8, cx = 25.7, cy = 82.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_forest_bear_forever_1", poly = { {20.5,73.6}, {23.2,73.9}, {26.5,79.6}, {28.1,79.6}, {28.3,84.6}, {26.7,87.0}, {26.1,94.0}, {23.2,93.3}, {23.2,81.9}, {20.3,77.6} } },
+        { x1 = 33.3, y1 = 63.7, x2 = 52.2, y2 = 93.4, cx = 46.2, cy = 73.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_forest_bear_forever_2", poly = { {39.6,64.5}, {42.8,64.9}, {44.1,66.9}, {50.1,67.2}, {50.1,70.6}, {51.4,72.6}, {51.4,76.6}, {50.8,76.6}, {47.0,82.3}, {47.0,89.0}, {42.3,89.0}, {39.9,92.6}, {34.1,92.3}, {34.3,87.6}, {37.6,87.6}, {41.4,81.9}, {41.4,72.2}, {39.2,68.9} } },
+        { x1 = 61.3, y1 = 55.1, x2 = 92.1, y2 = 84.4, cx = 77.4, cy = 69.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_forest_bear_forever_3", poly = { {80.8,55.9}, {83.5,55.9}, {87.5,62.5}, {89.3,62.9}, {89.8,72.2}, {91.3,74.6}, {91.1,78.9}, {83.7,78.6}, {83.3,79.3}, {79.7,79.3}, {79.1,80.3}, {76.6,80.3}, {74.4,83.6}, {71.9,83.6}, {69.3,79.6}, {62.6,79.3}, {62.1,63.9}, {67.9,63.9}, {71.5,58.5}, {77.7,58.5} } },
     },
     ["Young Goretusk"] = {
-        { x1 = 43.5, y1 = 7.6, x2 = 61.4, y2 = 49.3, cx = 52.9, cy = 23.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_goretusk_1", poly = { {56.8,8.4}, {60.6,9.7}, {60.6,33.8}, {57.9,34.1}, {57.9,42.8}, {54.8,48.5}, {44.3,42.8}, {44.3,38.8}, {45.4,38.5}, {45.0,15.4}, {50.3,15.4}, {50.8,14.4}, {54.8,14.4} } },
+        { x1 = 40.2, y1 = 7.9, x2 = 63.6, y2 = 49.3, cx = 51.9, cy = 33.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_goretusk_forever_1", poly = { {56.8,8.7}, {59.5,8.7}, {60.1,13.4}, {60.1,20.4}, {62.6,24.1}, {62.1,32.4}, {62.8,33.4}, {62.8,35.5}, {62.6,37.8}, {61.2,37.8}, {58.1,42.5}, {55.5,48.5}, {44.5,43.8}, {44.3,40.8}, {41.0,35.8}, {43.0,27.4}, {45.2,24.1}, {45.0,15.7}, {53.2,15.7}, {56.3,11.0} } },
+    },
+    ["Young Jungle Stalker"] = {
+        { x1 = 27.9, y1 = 39.0, x2 = 34.2, y2 = 46.6, cx = 31.3, cy = 42.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_jungle_stalker_1", poly = { {29.4,39.8}, {33.4,40.1}, {33.4,44.5}, {28.7,45.8} } },
+    },
+    ["Young Lashtail Raptor"] = {
+        { x1 = 27.5, y1 = 17.6, x2 = 32.9, y2 = 26.6, cx = 30.2, cy = 23.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_lashtail_raptor_1", poly = { {28.7,18.4}, {31.8,19.7}, {32.1,25.8}, {28.3,25.4} } },
     },
     ["Young Mesa Buzzard"] = {
-        { x1 = 37.2, y1 = 52.2, x2 = 45.6, y2 = 67.3, cx = 41.4, cy = 61.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_mesa_buzzard_1", poly = { {38.6,53.0}, {44.6,53.7}, {44.8,66.5}, {38.0,63.7} } },
-        { x1 = 14.6, y1 = 16.3, x2 = 33.3, y2 = 50.3, cx = 27.4, cy = 36.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_mesa_buzzard_2", poly = { {27.2,17.1}, {30.7,17.1}, {30.5,23.1}, {28.1,23.4}, {28.1,31.1}, {32.1,32.8}, {32.5,41.1}, {24.1,42.5}, {23.6,43.5}, {20.7,43.5}, {20.5,49.5}, {17.8,49.5}, {17.4,46.2}, {15.4,46.2}, {15.4,41.5}, {17.6,41.1}, {17.6,35.1}, {22.9,35.1}, {23.4,31.8}, {23.2,20.1}, {26.7,20.1} } },
-        { x1 = 46.9, y1 = 26.0, x2 = 77.0, y2 = 60.7, cx = 65.5, cy = 40.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_mesa_buzzard_3", poly = { {62.8,26.8}, {65.7,28.8}, {72.2,28.1}, {71.7,42.5}, {75.3,43.5}, {76.2,49.5}, {70.4,59.9}, {67.5,59.9}, {65.5,57.9}, {64.4,45.8}, {60.4,45.8}, {50.8,51.2}, {50.6,50.5}, {47.7,34.8}, {52.8,35.8}, {54.3,39.8}, {57.9,39.8}, {58.8,36.8}, {63.0,34.1} } },
+        { x1 = 47.5, y1 = 38.0, x2 = 56.0, y2 = 49.6, cx = 52.4, cy = 45.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_mesa_buzzard_forever_1", poly = { {48.3,38.8}, {50.8,38.8}, {53.5,42.8}, {55.2,42.8}, {55.2,47.5}, {50.3,48.8} } },
+        { x1 = 21.5, y1 = 29.0, x2 = 32.0, y2 = 38.6, cx = 26.3, cy = 34.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_mesa_buzzard_forever_2", poly = { {28.7,29.8}, {31.2,30.1}, {30.1,37.8}, {23.2,37.5}, {22.3,30.8}, {28.1,30.8} } },
+        { x1 = 34.8, y1 = 49.4, x2 = 45.8, y2 = 67.4, cx = 41.9, cy = 55.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_mesa_buzzard_forever_3", poly = { {35.9,50.2}, {44.5,53.8}, {45.0,66.6}, {42.5,66.6}, {42.5,61.2}, {39.4,56.5}, {35.6,54.8} } },
+    },
+    ["Young Night Web Spider"] = {
+        { x1 = 23.9, y1 = 52.7, x2 = 32.0, y2 = 62.7, cx = 28.1, cy = 56.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_night_web_spider_1", poly = { {27.8,53.5}, {31.2,54.2}, {31.2,57.9}, {29.4,61.9}, {25.4,61.5}, {24.7,53.8} } },
+    },
+    ["Young Nightsaber"] = {
+        { x1 = 54.4, y1 = 35.0, x2 = 65.6, y2 = 49.6, cx = 59.8, cy = 43.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_nightsaber_1", poly = { {56.6,35.8}, {59.2,35.8}, {61.7,39.5}, {64.8,39.5}, {63.5,46.8}, {57.0,48.8}, {55.2,46.5}, {55.5,42.5}, {56.6,40.8} } },
+    },
+    ["Young Paletusk"] = {
+        { x1 = 21.7, y1 = 57.1, x2 = 29.8, y2 = 67.7, cx = 26.2, cy = 61.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_paletusk_1", poly = { {24.9,57.9}, {28.7,58.5}, {29.0,62.5}, {22.7,66.9}, {22.5,62.5} } },
+        { x1 = 31.3, y1 = 67.1, x2 = 37.3, y2 = 76.4, cx = 34.4, cy = 71.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_paletusk_2", poly = { {32.1,67.9}, {36.5,70.9}, {36.3,75.6}, {32.7,74.6} } },
+        { x1 = 64.9, y1 = 31.3, x2 = 81.6, y2 = 43.9, cx = 71.4, cy = 35.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_paletusk_3", poly = { {70.8,32.1}, {73.5,32.8}, {75.9,36.5}, {80.2,35.8}, {80.8,41.1}, {73.1,43.1}, {68.8,37.8}, {65.7,37.8}, {65.7,33.4} } },
+        { x1 = 51.1, y1 = 70.1, x2 = 67.8, y2 = 82.4, cx = 57.6, cy = 76.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_paletusk_4", poly = { {55.9,70.9}, {59.0,72.2}, {63.7,72.2}, {64.6,70.9}, {67.0,71.2}, {67.0,75.3}, {63.3,75.3}, {59.7,80.6}, {55.9,80.6}, {55.2,81.6}, {52.8,81.6}, {51.9,76.6} } },
     },
     ["Young Panther"] = {
-        { x1 = 32.3, y1 = 3.9, x2 = 44.9, y2 = 18.3, cx = 39.1, cy = 10.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_panther_1", poly = { {35.3,4.7}, {43.5,5.3}, {44.1,14.4}, {33.1,17.5} } },
+        { x1 = 32.2, y1 = 3.9, x2 = 45.1, y2 = 18.2, cx = 39.2, cy = 10.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_panther_forever_1", poly = { {35.2,4.7}, {44.3,6.0}, {43.9,14.0}, {33.4,17.4}, {33.0,11.0}, {35.2,7.7} } },
+    },
+    ["Young Pridewing"] = {
+        { x1 = 57.6, y1 = 55.1, x2 = 65.8, y2 = 66.7, cx = 61.2, cy = 62.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_pridewing_1", poly = { {61.2,55.9}, {65.0,56.2}, {62.6,65.9}, {58.4,63.9} } },
+    },
+    ["Young Reef Crawler"] = {
+        { x1 = 33.3, y1 = 48.4, x2 = 38.9, y2 = 63.7, cx = 36.2, cy = 51.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_reef_crawler_1", poly = { {34.5,49.2}, {38.1,49.5}, {37.0,62.9}, {34.1,61.2} } },
+    },
+    ["Young Sawtooth Crocolisk"] = {
+        { x1 = 18.4, y1 = 27.0, x2 = 44.0, y2 = 61.7, cx = 28.2, cy = 42.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_sawtooth_crocolisk_1", poly = { {32.3,27.8}, {37.9,30.4}, {41.6,30.4}, {43.2,29.4}, {43.2,37.1}, {39.6,37.5}, {37.0,41.5}, {37.0,46.2}, {38.1,48.5}, {38.1,53.8}, {33.9,54.8}, {31.0,59.2}, {30.5,60.9}, {27.8,60.9}, {20.5,55.5}, {20.3,46.2}, {19.2,40.1}, {19.8,40.1}, {22.7,35.8}, {24.7,29.8}, {28.5,30.1}, {29.2,29.1} } },
+    },
+    ["Young Scavenger"] = {
+        { x1 = 25.9, y1 = 54.7, x2 = 36.7, y2 = 72.0, cx = 31.1, cy = 61.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_scavenger_1", poly = { {30.3,55.5}, {35.9,55.5}, {35.9,59.5}, {35.0,60.9}, {34.3,71.2}, {26.7,69.9}, {27.4,57.9} } },
+    },
+    ["Young Stranglethorn Raptor"] = {
+        { x1 = 20.6, y1 = 9.6, x2 = 28.2, y2 = 17.2, cx = 24.8, cy = 13.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_stranglethorn_raptor_1", poly = { {24.7,10.4}, {27.4,11.0}, {27.4,15.1}, {22.0,16.4}, {21.4,12.0} } },
     },
     ["Young Stranglethorn Tiger"] = {
-        { x1 = 28.2, y1 = 3.9, x2 = 43.1, y2 = 18.2, cx = 35.6, cy = 10.1, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_stranglethorn_tiger_1", poly = { {29.0,4.7}, {31.4,5.7}, {39.0,5.7}, {42.3,4.7}, {42.3,8.7}, {39.9,11.0}, {39.4,16.1}, {33.0,17.4}, {31.2,11.0}, {29.4,10.4} } },
+        { x1 = 28.2, y1 = 3.9, x2 = 42.9, y2 = 19.2, cx = 35.9, cy = 10.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_stranglethorn_tiger_forever_1", poly = { {29.0,4.7}, {42.1,4.7}, {42.1,9.0}, {39.6,15.7}, {34.1,18.4}, {32.7,14.7}, {29.2,10.0} } },
     },
     ["Young Thistle Boar"] = {
-        { x1 = 53.0, y1 = 36.0, x2 = 65.3, y2 = 50.1, cx = 58.6, cy = 44.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_thistle_boar_1", poly = { {56.3,36.8}, {59.3,36.8}, {59.8,40.6}, {64.3,39.3}, {64.5,43.7}, {62.2,47.7}, {56.9,49.3}, {53.8,44.9} } },
+        { x1 = 52.9, y1 = 35.3, x2 = 65.4, y2 = 48.3, cx = 58.6, cy = 42.9, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_thistle_boar_forever_1", poly = { {56.6,36.1}, {58.8,36.1}, {61.0,39.5}, {64.6,39.1}, {63.5,46.5}, {55.7,47.5}, {53.7,40.5} } },
+    },
+    ["Young Wetlands Crocolisk"] = {
+        { x1 = 48.2, y1 = 27.3, x2 = 67.4, y2 = 79.4, cx = 53.0, cy = 38.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_wetlands_crocolisk_1", poly = { {49.0,28.1}, {54.1,30.8}, {58.4,45.8}, {61.0,49.8}, {63.9,49.8}, {66.6,72.2}, {65.3,78.6}, {59.9,77.3}, {61.5,72.9}, {61.5,67.9}, {59.5,63.2}, {59.5,55.2}, {49.7,40.1} } },
+        { x1 = -0.8, y1 = 28.3, x2 = 43.8, y2 = 72.7, cx = 10.8, cy = 50.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_wetlands_crocolisk_2", poly = { {24.7,29.1}, {29.2,30.1}, {31.0,32.8}, {40.1,32.1}, {43.0,34.8}, {43.0,37.8}, {34.5,37.8}, {24.9,42.5}, {23.2,42.5}, {19.4,48.2}, {19.4,53.5}, {14.5,60.2}, {14.0,62.9}, {12.2,62.9}, {9.1,67.6}, {4.9,71.9}, {2.4,71.6}, {0.2,64.9}, {0.0,59.2}, {0.0,54.2}, {2.2,50.8}, {2.4,49.2}, {2.2,37.1}, {4.5,37.1}, {8.0,42.5}, {20.9,41.8}, {24.7,36.1} } },
+    },
+    ["Young Wolf"] = {
+        { x1 = 43.3, y1 = 33.3, x2 = 52.7, y2 = 47.6, cx = 47.8, cy = 42.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\young_wolf_1", poly = { {44.5,34.1}, {51.0,35.1}, {51.0,40.5}, {51.9,41.8}, {51.9,46.5}, {47.2,46.2}, {46.8,46.8}, {44.1,45.8} } },
+    },
+    ["Zaricotl"] = {
+        { x1 = 30.4, y1 = 48.4, x2 = 35.8, y2 = 58.0, cx = 33.5, cy = 53.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\zaricotl_1", poly = { {32.7,49.2}, {35.0,49.5}, {35.0,53.5}, {33.6,57.2}, {31.2,57.2} } },
+        { x1 = 31.3, y1 = 63.7, x2 = 38.0, y2 = 70.4, cx = 34.7, cy = 66.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\zaricotl_2", poly = { {32.7,64.5}, {37.2,64.5}, {36.5,69.6}, {32.1,69.2} } },
+        { x1 = 53.1, y1 = 56.4, x2 = 60.3, y2 = 70.7, cx = 57.1, cy = 64.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\zaricotl_3", poly = { {55.9,57.2}, {59.5,59.2}, {59.5,66.9}, {53.9,69.9} } },
+    },
+    ["Zopilote"] = {
+        { x1 = 48.9, y1 = 26.6, x2 = 69.0, y2 = 42.3, cx = 55.2, cy = 30.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\zopilote_1", poly = { {53.9,27.4}, {57.9,28.8}, {60.1,32.1}, {62.4,32.1}, {65.9,37.5}, {68.2,37.5}, {67.7,41.5}, {65.0,40.5}, {62.1,36.1}, {59.9,36.1}, {57.9,33.1}, {50.1,33.8}, {49.7,29.8}, {52.3,29.8} } },
     },
 }

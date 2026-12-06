@@ -84,64 +84,61 @@ local raw = {
     { name = "Den Mother", zone = "Darkshore", fromAreas = true,
       description = "A bear denned in a hidden mountain cave due east of Bashal'Aran, up a hidden path north from Auberdine." },
 
-    { name = "Lady Sathrah", zone = "Teldrassil", x = 45.0, y = 25.0, radius = 4.0, extraPoints = { { x = 39.0, y = 26.0 } }, -- approximate (either side of the lake)
+    { name = "Lady Sathrah", zone = "Teldrassil", fromAreas = true,
       description = "A spider found at the falls atop Wellspring River, on either side of Wellspring Lake - she doesn't patrol between the two." },
 
-    { name = "Githyiss the Vile", zone = "Teldrassil", x = 39.0, y = 28.0, radius = 2.5, -- approximate (per warcraft.wiki.gg, Shadowthread Cave)
+    { name = "Githyiss the Vile", zone = "Teldrassil", fromAreas = true,
       description = "Guards the Webwood Egg inside Shadowthread Cave, home to Teldrassil's webwood spiders." },
 
-    { name = "Vulgara the Insatiable", zone = "Zephras Isle", x = 42.8, y = 52.2, radius = 2.5,
+    { name = "Vulgara the Insatiable", zone = "Zephras Isle", fromAreas = true,
       description = "A wolf found on Zephras Isle, at the spot marked on the map." },
 
     -- Lonely Lantern spot from wow-petopia.com/forever, plus the Felblood
     -- Scar pools where the figurine is found (wowhead.com/forever news,
     -- 2026-11-19).
-    { name = "Ta'shkal", zone = "Mount Hyjal", x = 26.8, y = 63.7, radius = 2.0,
-      extraPoints = { { x = 47.0, y = 75.0, r = 3.0 } },
+    { name = "Ta'shkal", zone = "Mount Hyjal", fromAreas = true,
       description = "An escaped experiment that shares its look with the Corrupted Cat. First get a Corrupted Cat Figurine by clicking the bone piles around the fel pools in the Felblood Scar, around 47, 75 (it can turn up in several spots there). Then click the glowing Lonely Lantern at about 26.8, 63.7 to summon Ta'shkal and tame it. Along with Broken Tooth, it's one of only two cats with Faster Attack VII." },
 
     -- wow-petopia.com/forever notes and wowhead.com/forever spawn maps (2026-11-22).
-    { name = "Ghostfang Alpha", zone = "Mount Hyjal", x = 25.6, y = 42.0, radius = 2.0,
+    { name = "Ghostfang Alpha", zone = "Mount Hyjal", fromAreas = true,
       description = "Found at one spot in the north-west of the zone, west of the Cradle of Tranquility and north of Mourning's Rest, around 26, 42." },
-    { name = "Old Rusthowl", zone = "Mount Hyjal", x = 54.2, y = 68.6, radius = 2.5,
+    { name = "Old Rusthowl", zone = "Mount Hyjal", fromAreas = true,
       description = "Found in an alcove above (north-east of) the Felblood Scar. To reach it, jump down from the Shrine of Aviana area above with some kind of slow fall." },
-    { name = "Methuselah Crab", zone = "Swamp of Sorrows", x = 79.0, y = 94.0, radius = 4.0,
+    { name = "Methuselah Crab", zone = "Swamp of Sorrows", fromAreas = true,
       description = "Found along the south-eastern shore of the Swamp of Sorrows. It's a higher level than most creatures in the zone." },
     { name = "Slavering Hound", zone = "Alcaz Prison", dungeon = true,
       description = "Found in the south-eastern part of Alcaz Prison." },
-    { name = "Famished Blackworg", zone = "Searing Gorge",
+    { name = "Famished Blackworg", zone = "Searing Gorge", fromAreas = true,
       description = "Found roughly north of the eastern end of the Cauldron, and south of the middle of the Cauldron." },
 
     -- wow-petopia.com/forever notes (2026-12-01).
-    { name = "Plaguewing Vulture", zone = "Western Plaguelands",
+    { name = "Plaguewing Vulture", zone = "Western Plaguelands", fromAreas = true,
       description = "Found around the edge of Darrowmere Lake and to the south of Andorhal." },
-    { name = "Tainted Hyjal Bear", zone = "Mount Hyjal", x = 44.0, y = 87.0, radius = 3.0,
-      extraPoints = { { x = 70.0, y = 77.5, r = 3.5 } },
+    { name = "Tainted Hyjal Bear", zone = "Mount Hyjal", fromAreas = true,
       description = "Found near the fel pools in the south of the zone: in the south of the Felblood Scar (around 42, 85 to 46, 89) and in the Tainted Foothills (around 67, 76 to 73, 79)." },
 
     -- wow-petopia.com/forever notes (2026-11-29).
-    { name = "Head Scratcher", zone = "Mount Hyjal",
+    { name = "Head Scratcher", zone = "Mount Hyjal", fromAreas = true,
       description = "Only appears when summoned during the quest Head Scratcher in Mount Hyjal." },
-    { name = "Nightsaber Guardian", zone = "Mount Hyjal",
+    { name = "Nightsaber Guardian", zone = "Mount Hyjal", fromAreas = true,
       description = "Found stealthed around the Summit of Eternity." },
-    { name = "Snickerfang Matriarch", zone = "Blasted Lands",
+    { name = "Snickerfang Matriarch", zone = "Blasted Lands", fromAreas = true,
       description = "Much higher level than the other creatures around it." },
 
     -- wow-petopia.com/forever notes (2026-11-26).
-    { name = "Gharrik", zone = "Badlands", x = 22.0, y = 67.0, radius = 2.0,
+    { name = "Gharrik", zone = "Badlands", fromAreas = true,
       description = "Summoned during a quest chain. It starts when a Primitive Drawing drops from one of the Badlands ogres, which begins Terror of the Desert Skies and sends you to Hemet Nesingwary in Stranglethorn Vale. His follow-up quest of the same name sends you back to the Badlands to summon Gharrik at a Large Nest north-east of Camp Cagg, around 22, 67. Taming her still completes the quest. If you can't get the quest, another player on it can summon her for you." },
-    { name = "Venomhide Ravasaur", zone = "Un'Goro Crater",
+    { name = "Venomhide Ravasaur", zone = "Un'Goro Crater", fromAreas = true,
       description = "Found in the east of Un'Goro Crater. It currently loses Savage Rend once dismissed, because its level is too low to keep it, but you can learn the ability from it before then." },
-    { name = "Gargantuan Plaguebat", zone = "Eastern Plaguelands", x = 11.3, y = 67.5, radius = 2.5,
-      extraPoints = { { x = 18.3, y = 51.5 }, { x = 25.7, y = 59.9 }, { x = 31.1, y = 58.4 }, { x = 35.6, y = 61.1 } },
+    { name = "Gargantuan Plaguebat", zone = "Eastern Plaguelands", fromAreas = true,
       description = "Found in the west of the zone, north and south of the road to the Western Plaguelands." },
-    { name = "Mirrorscale", zone = "Feralas", x = 49.0, y = 46.0, radius = 2.0,
+    { name = "Mirrorscale", zone = "Feralas", fromAreas = true,
       description = "Found around the bridge at about 49, 46 on the Forgotten Coast." },
 
     -- Riverglades (wow-petopia.com/forever and wowhead.com/forever, 2026-11-19).
-    { name = "Krek the Noxious", zone = "Riverglades", x = 59.3, y = 30.8, radius = 3.0,
+    { name = "Krek the Noxious", zone = "Riverglades", fromAreas = true,
       description = "An elite turtle found along a stretch of river in the north of the zone, around the base of a waterfall near 59, 30. He keeps his green poison cloud after being tamed." },
-    { name = "Hungry Crocolisk", zone = "Riverglades",
+    { name = "Hungry Crocolisk", zone = "Riverglades", fromAreas = true,
       description = "Only appears when summoned during the quest Helping Hands." },
 
     -- Spread across wide areas: the highlighted zones (and pin spots) come from
@@ -272,7 +269,7 @@ local raw = {
     { name = "Saltwater Snapjaw", zone = "The Hinterlands", fromAreas = true,
       description = "Found in several wide hunting grounds across The Hinterlands - see the highlighted zones on the map." },
 
-    { name = "Snapjaw", zone = "Hillsbrad Foothills", fromAreas = true,
+    { name = "Snapjaw", zone = "Western Plaguelands", fromAreas = true,
       description = "Found in several wide hunting grounds across Hillsbrad Foothills - see the highlighted zones on the map." },
 
     { name = "Snow Tracker Wolf", zone = "Dun Morogh", fromAreas = true,
@@ -311,7 +308,7 @@ local raw = {
     { name = "Wood Lurker", zone = "Loch Modan", fromAreas = true,
       description = "Found in several wide hunting grounds across Loch Modan - see the highlighted zones on the map." },
 
-    { name = "Worg", zone = "Silverpine Forest", fromAreas = true,
+    { name = "Worg", zone = "Tirisfal Glades", fromAreas = true,
       description = "Found in several wide hunting grounds across Silverpine Forest - see the highlighted zones on the map." },
 
     { name = "Deathstrike Tarantula", zone = "Swamp of Sorrows", fromAreas = true,
@@ -395,7 +392,7 @@ local raw = {
     { name = "Thistle Boar", zone = "Teldrassil", fromAreas = true,
       description = "Found in several wide hunting grounds across Teldrassil - see the highlighted zones on the map." },
 
-    { name = "Great Goretusk", zone = "Redridge Mountains", fromAreas = true,
+    { name = "Great Goretusk", zone = "Westfall", fromAreas = true,
       description = "Found in several wide hunting grounds across Redridge Mountains - see the highlighted zones on the map." },
 
     { name = "Young Goretusk", zone = "Westfall", fromAreas = true,
@@ -488,7 +485,7 @@ local raw = {
     { name = "Shadowgale Ursera", zone = "Zephras Isle", fromAreas = true,
       description = "Found in several wide hunting grounds across Zephras Isle - see the highlighted zones on the map." },
 
-    { name = "Shore Crawler", zone = "Westfall", fromAreas = true,
+    { name = "Shore Crawler", zone = "Riverglades", fromAreas = true,
       description = "Found in several wide hunting grounds across Westfall - see the highlighted zones on the map." },
 
     { name = "Elder Ashenvale Bear", zone = "Ashenvale", fromAreas = true,
@@ -767,7 +764,7 @@ local raw = {
     { name = "Venomous Cloud Serpent", zone = "Thousand Needles", fromAreas = true,
       description = "Found in several wide hunting grounds across Thousand Needles - see the highlighted zones on the map." },
 
-    { name = "Mountain Lion", zone = "Alterac Mountains", fromAreas = true,
+    { name = "Mountain Lion", zone = "Hillsbrad Foothills", fromAreas = true,
       description = "Found in several wide hunting grounds across Alterac Mountains - see the highlighted zones on the map." },
 
     { name = "Shadow Panther", zone = "Swamp of Sorrows", fromAreas = true,
@@ -835,6 +832,1080 @@ local raw = {
 
     { name = "Gray Fox", zone = "Duskwood", fromAreas = true,
       description = "Found in several wide hunting grounds across Duskwood - see the highlighted zones on the map." },
+
+    { name = "Mine Spider", zone = "Elwynn Forest", fromAreas = true,
+      description = "Found in several wide hunting grounds across Elwynn Forest - see the highlighted zones on the map." },
+
+    { name = "Timber Wolf", zone = "Elwynn Forest", fromAreas = true,
+      description = "Found in several wide hunting grounds across Elwynn Forest - see the highlighted zones on the map." },
+
+    { name = "Young Fleshripper", zone = "Westfall", fromAreas = true,
+      description = "Found in several wide hunting grounds across Westfall - see the highlighted zones on the map." },
+
+    { name = "Starving Dire Wolf", zone = "Duskwood", fromAreas = true,
+      description = "Found in several wide hunting grounds across Duskwood - see the highlighted zones on the map." },
+
+    { name = "Venom Web Spider", zone = "Duskwood", fromAreas = true,
+      description = "Found in several wide hunting grounds across Duskwood - see the highlighted zones on the map." },
+
+    { name = "Young Wolf", zone = "Elwynn Forest", fromAreas = true,
+      description = "Found in several wide hunting grounds across Elwynn Forest - see the highlighted zones on the map." },
+
+    { name = "Dire Condor", zone = "Redridge Mountains", fromAreas = true,
+      description = "Found in several wide hunting grounds across Redridge Mountains - see the highlighted zones on the map." },
+
+    { name = "Vultros", zone = "Westfall", fromAreas = true,
+      description = "Found in several wide hunting grounds across Westfall - see the highlighted zones on the map." },
+
+    { name = "Mother Fang", zone = "Elwynn Forest", fromAreas = true,
+      description = "Found in several wide hunting grounds across Elwynn Forest - see the highlighted zones on the map." },
+
+    { name = "Lupos", zone = "Duskwood", fromAreas = true,
+      description = "Found in several wide hunting grounds across Duskwood - see the highlighted zones on the map." },
+
+    { name = "Mangy Wolf", zone = "Elwynn Forest", fromAreas = true,
+      description = "Found in several wide hunting grounds across Elwynn Forest - see the highlighted zones on the map." },
+
+    { name = "Pygmy Venom Web Spider", zone = "Duskwood", fromAreas = true,
+      description = "Found in several wide hunting grounds across Duskwood - see the highlighted zones on the map." },
+
+    { name = "Rabid Dire Wolf", zone = "Duskwood", fromAreas = true,
+      description = "Found in several wide hunting grounds across Duskwood - see the highlighted zones on the map." },
+
+    { name = "Naraxis", zone = "Duskwood", fromAreas = true,
+      description = "Found in several wide hunting grounds across Duskwood - see the highlighted zones on the map." },
+
+    { name = "Chatter", zone = "Redridge Mountains", fromAreas = true,
+      description = "Found in several wide hunting grounds across Redridge Mountains - see the highlighted zones on the map." },
+
+    { name = "Stranglethorn Raptor", zone = "Stranglethorn Vale", fromAreas = true,
+      description = "Found in several wide hunting grounds across Stranglethorn Vale - see the highlighted zones on the map." },
+
+    { name = "Lashtail Raptor", zone = "Stranglethorn Vale", fromAreas = true,
+      description = "Found in several wide hunting grounds across Stranglethorn Vale - see the highlighted zones on the map." },
+
+    { name = "Jungle Stalker", zone = "Stranglethorn Vale", fromAreas = true,
+      description = "Found in several wide hunting grounds across Stranglethorn Vale - see the highlighted zones on the map." },
+
+    { name = "Ragged Timber Wolf", zone = "Dun Morogh", fromAreas = true,
+      description = "Found in several wide hunting grounds across Dun Morogh - see the highlighted zones on the map." },
+
+    { name = "Ragged Young Wolf", zone = "Dun Morogh", fromAreas = true,
+      description = "Found in several wide hunting grounds across Dun Morogh - see the highlighted zones on the map." },
+
+    { name = "Tethis", zone = "Stranglethorn Vale", fromAreas = true,
+      description = "Found in several wide hunting grounds across Stranglethorn Vale - see the highlighted zones on the map." },
+
+    { name = "Skullsplitter Panther", zone = "Stranglethorn Vale", fromAreas = true,
+      description = "Found in several wide hunting grounds across Stranglethorn Vale - see the highlighted zones on the map." },
+
+    { name = "Stranglethorn Tigress", zone = "Stranglethorn Vale", fromAreas = true,
+      description = "Found in several wide hunting grounds across Stranglethorn Vale - see the highlighted zones on the map." },
+
+    { name = "Sand Crawler", zone = "Riverglades", fromAreas = true,
+      description = "Found in several wide hunting grounds across Westfall - see the highlighted zones on the map." },
+
+    { name = "Sea Crawler", zone = "Westfall", fromAreas = true,
+      description = "Found in several wide hunting grounds across Westfall - see the highlighted zones on the map." },
+
+    { name = "Young Jungle Stalker", zone = "Stranglethorn Vale", fromAreas = true,
+      description = "Found in several wide hunting grounds across Stranglethorn Vale - see the highlighted zones on the map." },
+
+    { name = "Young Stranglethorn Raptor", zone = "Stranglethorn Vale", fromAreas = true,
+      description = "Found in several wide hunting grounds across Stranglethorn Vale - see the highlighted zones on the map." },
+
+    { name = "Young Lashtail Raptor", zone = "Stranglethorn Vale", fromAreas = true,
+      description = "Found in several wide hunting grounds across Stranglethorn Vale - see the highlighted zones on the map." },
+
+    { name = "Sorrow Spinner", zone = "Swamp of Sorrows", fromAreas = true,
+      description = "Found in several wide hunting grounds across Swamp of Sorrows - see the highlighted zones on the map." },
+
+    { name = "Young Black Ravager", zone = "Duskwood", fromAreas = true,
+      description = "Found in several wide hunting grounds across Duskwood - see the highlighted zones on the map." },
+
+    { name = "Black Widow Hatchling", zone = "Duskwood", fromAreas = true,
+      description = "Found in several wide hunting grounds across Duskwood - see the highlighted zones on the map." },
+
+    { name = "Carrion Recluse", zone = "Duskwood", fromAreas = true,
+      description = "Found in several wide hunting grounds across Duskwood - see the highlighted zones on the map." },
+
+    { name = "Kurzen War Panther", zone = "Stranglethorn Vale", fromAreas = true,
+      description = "Found in several wide hunting grounds across Stranglethorn Vale - see the highlighted zones on the map." },
+
+    { name = "Highland Raptor", zone = "Wetlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Wetlands - see the highlighted zones on the map." },
+
+    { name = "Highland Lashtail", zone = "Wetlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Wetlands - see the highlighted zones on the map." },
+
+    { name = "Highland Scytheclaw", zone = "Wetlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Wetlands - see the highlighted zones on the map." },
+
+    { name = "Highland Razormaw", zone = "Wetlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Wetlands - see the highlighted zones on the map." },
+
+    { name = "Elder Razormaw", zone = "Wetlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Wetlands - see the highlighted zones on the map." },
+
+    { name = "Mottled Raptor", zone = "Wetlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Wetlands - see the highlighted zones on the map." },
+
+    { name = "Mottled Screecher", zone = "Wetlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Wetlands - see the highlighted zones on the map." },
+
+    { name = "Mottled Scytheclaw", zone = "Wetlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Wetlands - see the highlighted zones on the map." },
+
+    { name = "Mottled Razormaw", zone = "Wetlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Wetlands - see the highlighted zones on the map." },
+
+    { name = "Sawtooth Crocolisk", zone = "Swamp of Sorrows", fromAreas = true,
+      description = "Found in several wide hunting grounds across Swamp of Sorrows - see the highlighted zones on the map." },
+
+    { name = "Young Sawtooth Crocolisk", zone = "Swamp of Sorrows", fromAreas = true,
+      description = "Found in several wide hunting grounds across Swamp of Sorrows - see the highlighted zones on the map." },
+
+    { name = "Elder Stranglethorn Tiger", zone = "Stranglethorn Vale", fromAreas = true,
+      description = "Found in several wide hunting grounds across Stranglethorn Vale - see the highlighted zones on the map." },
+
+    { name = "Fleshripper", zone = "Westfall", fromAreas = true,
+      description = "Found in several wide hunting grounds across Westfall - see the highlighted zones on the map." },
+
+    { name = "Leech Stalker", zone = "Wetlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Wetlands - see the highlighted zones on the map." },
+
+    { name = "Young Black Bear", zone = "Dun Morogh", fromAreas = true,
+      description = "Found in several wide hunting grounds across Dun Morogh - see the highlighted zones on the map." },
+
+    { name = "Black Bear", zone = "Dun Morogh", fromAreas = true,
+      description = "Found in several wide hunting grounds across Dun Morogh - see the highlighted zones on the map." },
+
+    { name = "Bjarn", zone = "Dun Morogh", fromAreas = true,
+      description = "Found in several wide hunting grounds across Dun Morogh - see the highlighted zones on the map." },
+
+    { name = "Timber", zone = "Dun Morogh", fromAreas = true,
+      description = "Found in several wide hunting grounds across Dun Morogh - see the highlighted zones on the map." },
+
+    { name = "Razormaw Matriarch", zone = "Wetlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Wetlands - see the highlighted zones on the map." },
+
+    { name = "River Crocolisk", zone = "Stranglethorn Vale", fromAreas = true,
+      description = "Found in several wide hunting grounds across Stranglethorn Vale - see the highlighted zones on the map." },
+
+    { name = "Saltwater Crocolisk", zone = "Stranglethorn Vale", fromAreas = true,
+      description = "Found in several wide hunting grounds across Stranglethorn Vale - see the highlighted zones on the map." },
+
+    { name = "Snapjaw Crocolisk", zone = "Stranglethorn Vale", fromAreas = true,
+      description = "Found in several wide hunting grounds across Stranglethorn Vale - see the highlighted zones on the map." },
+
+    { name = "Cliff Lurker", zone = "Loch Modan", fromAreas = true,
+      description = "Found in several wide hunting grounds across Loch Modan - see the highlighted zones on the map." },
+
+    { name = "Elder Black Bear", zone = "Loch Modan", fromAreas = true,
+      description = "Found in several wide hunting grounds across Loch Modan - see the highlighted zones on the map." },
+
+    { name = "Grizzled Black Bear", zone = "Loch Modan", fromAreas = true,
+      description = "Found in several wide hunting grounds across Loch Modan - see the highlighted zones on the map." },
+
+    { name = "Mountain Buzzard", zone = "Loch Modan", fromAreas = true,
+      description = "Found in several wide hunting grounds across Loch Modan - see the highlighted zones on the map." },
+
+    { name = "Snow Leopard", zone = "Dun Morogh", fromAreas = true,
+      description = "Found in several wide hunting grounds across Dun Morogh - see the highlighted zones on the map." },
+
+    { name = "Sarltooth", zone = "Wetlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Wetlands - see the highlighted zones on the map." },
+
+    { name = "Wetlands Crocolisk", zone = "Wetlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Wetlands - see the highlighted zones on the map." },
+
+    { name = "Young Wetlands Crocolisk", zone = "Wetlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Wetlands - see the highlighted zones on the map." },
+
+    { name = "Young Night Web Spider", zone = "Tirisfal Glades", fromAreas = true,
+      description = "Found in several wide hunting grounds across Tirisfal Glades - see the highlighted zones on the map." },
+
+    { name = "Young Scavenger", zone = "Tirisfal Glades", fromAreas = true,
+      description = "Found in several wide hunting grounds across Tirisfal Glades - see the highlighted zones on the map." },
+
+    { name = "Enraged Silverback Gorilla", zone = "Stranglethorn Vale", fromAreas = true,
+      description = "Found in several wide hunting grounds across Stranglethorn Vale - see the highlighted zones on the map." },
+
+    { name = "Duskbat", zone = "Tirisfal Glades", fromAreas = true,
+      description = "Found in several wide hunting grounds across Tirisfal Glades - see the highlighted zones on the map." },
+
+    { name = "Mangy Duskbat", zone = "Tirisfal Glades", fromAreas = true,
+      description = "Found in several wide hunting grounds across Tirisfal Glades - see the highlighted zones on the map." },
+
+    { name = "Konda", zone = "Stranglethorn Vale", fromAreas = true,
+      description = "Found in several wide hunting grounds across Stranglethorn Vale - see the highlighted zones on the map." },
+
+    { name = "Vampiric Duskbat", zone = "Tirisfal Glades", fromAreas = true,
+      description = "Found in several wide hunting grounds across Tirisfal Glades - see the highlighted zones on the map." },
+
+    { name = "Silverback Patriarch", zone = "Stranglethorn Vale", fromAreas = true,
+      description = "Found in several wide hunting grounds across Stranglethorn Vale - see the highlighted zones on the map." },
+
+    { name = "Mottled Worg", zone = "Silverpine Forest", fromAreas = true,
+      description = "Found in several wide hunting grounds across Silverpine Forest - see the highlighted zones on the map." },
+
+    { name = "Mist Creeper", zone = "Silverpine Forest", fromAreas = true,
+      description = "Found in several wide hunting grounds across Silverpine Forest - see the highlighted zones on the map." },
+
+    { name = "Giant Grizzled Bear", zone = "Silverpine Forest", fromAreas = true,
+      description = "Found in several wide hunting grounds across Silverpine Forest - see the highlighted zones on the map." },
+
+    { name = "Diseased Black Bear", zone = "Western Plaguelands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Western Plaguelands - see the highlighted zones on the map." },
+
+    { name = "Carrion Lurker", zone = "Western Plaguelands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Western Plaguelands - see the highlighted zones on the map." },
+
+    { name = "Venom Mist Lurker", zone = "Western Plaguelands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Western Plaguelands - see the highlighted zones on the map." },
+
+    { name = "Webwood Spider", zone = "Teldrassil", fromAreas = true,
+      description = "Found in several wide hunting grounds across Teldrassil - see the highlighted zones on the map." },
+
+    { name = "Strigid Screecher", zone = "Teldrassil", fromAreas = true,
+      description = "Found in several wide hunting grounds across Teldrassil - see the highlighted zones on the map." },
+
+    { name = "Webwood Lurker", zone = "Teldrassil", fromAreas = true,
+      description = "Found in several wide hunting grounds across Teldrassil - see the highlighted zones on the map." },
+
+    { name = "Young Nightsaber", zone = "Teldrassil", fromAreas = true,
+      description = "Found in several wide hunting grounds across Teldrassil - see the highlighted zones on the map." },
+
+    { name = "Mangy Nightsaber", zone = "Teldrassil", fromAreas = true,
+      description = "Found in several wide hunting grounds across Teldrassil - see the highlighted zones on the map." },
+
+    { name = "Elder Nightsaber", zone = "Teldrassil", fromAreas = true,
+      description = "Found in several wide hunting grounds across Teldrassil - see the highlighted zones on the map." },
+
+    { name = "Feral Nightsaber", zone = "Teldrassil", fromAreas = true,
+      description = "Found in several wide hunting grounds across Teldrassil - see the highlighted zones on the map." },
+
+    { name = "Nightsaber Stalker", zone = "Teldrassil", fromAreas = true,
+      description = "Found in several wide hunting grounds across Teldrassil - see the highlighted zones on the map." },
+
+    { name = "Moonstalker", zone = "Darkshore", fromAreas = true,
+      description = "Found in several wide hunting grounds across Darkshore - see the highlighted zones on the map." },
+
+    { name = "Moonstalker Matriarch", zone = "Darkshore", fromAreas = true,
+      description = "Found in several wide hunting grounds across Darkshore - see the highlighted zones on the map." },
+
+    { name = "Grizzled Thistle Bear", zone = "Darkshore", fromAreas = true,
+      description = "Found in several wide hunting grounds across Darkshore - see the highlighted zones on the map." },
+
+    { name = "Strider Clutchmother", zone = "Darkshore", fromAreas = true,
+      description = "Found in several wide hunting grounds across Darkshore - see the highlighted zones on the map." },
+
+    { name = "Shadowclaw", zone = "Darkshore", fromAreas = true,
+      description = "Found in several wide hunting grounds across Darkshore - see the highlighted zones on the map." },
+
+    { name = "Pygmy Tide Crawler", zone = "Darkshore", fromAreas = true,
+      description = "Found in several wide hunting grounds across Darkshore - see the highlighted zones on the map." },
+
+    { name = "Encrusted Tide Crawler", zone = "Darkshore", fromAreas = true,
+      description = "Found in several wide hunting grounds across Darkshore - see the highlighted zones on the map." },
+
+    { name = "Young Reef Crawler", zone = "Darkshore", fromAreas = true,
+      description = "Found in several wide hunting grounds across Darkshore - see the highlighted zones on the map." },
+
+    { name = "Reef Crawler", zone = "Darkshore", fromAreas = true,
+      description = "Found in several wide hunting grounds across Darkshore - see the highlighted zones on the map." },
+
+    { name = "Raging Reef Crawler", zone = "Darkshore", fromAreas = true,
+      description = "Found in several wide hunting grounds across Darkshore - see the highlighted zones on the map." },
+
+    { name = "Foreststrider", zone = "Darkshore", fromAreas = true,
+      description = "Found in several wide hunting grounds across Darkshore - see the highlighted zones on the map." },
+
+    { name = "Vicious Gray Bear", zone = "Hillsbrad Foothills", fromAreas = true,
+      description = "Found in several wide hunting grounds across Hillsbrad Foothills - see the highlighted zones on the map." },
+
+    { name = "Elder Gray Bear", zone = "Hillsbrad Foothills", fromAreas = true,
+      description = "Found in several wide hunting grounds across Alterac Mountains - see the highlighted zones on the map." },
+
+    { name = "Hulking Mountain Lion", zone = "Hillsbrad Foothills", fromAreas = true,
+      description = "Found in several wide hunting grounds across Alterac Mountains - see the highlighted zones on the map." },
+
+    { name = "Skymane Gorilla", zone = "Stranglethorn Vale", fromAreas = true,
+      description = "Found in several wide hunting grounds across Stranglethorn Vale - see the highlighted zones on the map." },
+
+    { name = "Southern Sand Crawler", zone = "Stranglethorn Vale", fromAreas = true,
+      description = "Found in several wide hunting grounds across Stranglethorn Vale - see the highlighted zones on the map." },
+
+    { name = "Highland Strider", zone = "Arathi Highlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Arathi Highlands - see the highlighted zones on the map." },
+
+    { name = "Highland Thrasher", zone = "Arathi Highlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Arathi Highlands - see the highlighted zones on the map." },
+
+    { name = "Highland Fleshstalker", zone = "Arathi Highlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Arathi Highlands - see the highlighted zones on the map." },
+
+    { name = "Elder Mesa Buzzard", zone = "Arathi Highlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Arathi Highlands - see the highlighted zones on the map." },
+
+    { name = "Elder Saltwater Crocolisk", zone = "Stranglethorn Vale", fromAreas = true,
+      description = "Found in several wide hunting grounds across Stranglethorn Vale - see the highlighted zones on the map." },
+
+    { name = "Vilebranch Wolf Pup", zone = "The Hinterlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across The Hinterlands - see the highlighted zones on the map." },
+
+    { name = "Witherbark Broodguard", zone = "The Hinterlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across The Hinterlands - see the highlighted zones on the map." },
+
+    { name = "Barnabus", zone = "Badlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Badlands - see the highlighted zones on the map." },
+
+    { name = "Starving Buzzard", zone = "Badlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Badlands - see the highlighted zones on the map." },
+
+    { name = "Buzzard", zone = "Badlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Badlands - see the highlighted zones on the map." },
+
+    { name = "Giant Buzzard", zone = "Badlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Badlands - see the highlighted zones on the map." },
+
+    { name = "Broken Tooth", zone = "Badlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Badlands - see the highlighted zones on the map." },
+
+    { name = "Mangy Silvermane", zone = "The Hinterlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across The Hinterlands - see the highlighted zones on the map." },
+
+    { name = "Zaricotl", zone = "Badlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Badlands - see the highlighted zones on the map." },
+
+    { name = "Plainstrider", zone = "Mulgore", fromAreas = true,
+      description = "Found in several wide hunting grounds across Mulgore - see the highlighted zones on the map." },
+
+    { name = "Adult Plainstrider", zone = "Mulgore", fromAreas = true,
+      description = "Found in several wide hunting grounds across Mulgore - see the highlighted zones on the map." },
+
+    { name = "Mountain Cougar", zone = "Mulgore", fromAreas = true,
+      description = "Found in several wide hunting grounds across Mulgore - see the highlighted zones on the map." },
+
+    { name = "Wiry Swoop", zone = "Mulgore", fromAreas = true,
+      description = "Found in several wide hunting grounds across Mulgore - see the highlighted zones on the map." },
+
+    { name = "Swoop", zone = "Mulgore", fromAreas = true,
+      description = "Found in several wide hunting grounds across Mulgore - see the highlighted zones on the map." },
+
+    { name = "Taloned Swoop", zone = "Mulgore", fromAreas = true,
+      description = "Found in several wide hunting grounds across Mulgore - see the highlighted zones on the map." },
+
+    { name = "Mazzranache", zone = "Mulgore", fromAreas = true,
+      description = "Found in several wide hunting grounds across Mulgore - see the highlighted zones on the map." },
+
+    { name = "Surf Crawler", zone = "Durotar", fromAreas = true,
+      description = "Found in several wide hunting grounds across Durotar - see the highlighted zones on the map." },
+
+    { name = "Bloodtalon Taillasher", zone = "Durotar", fromAreas = true,
+      description = "Found in several wide hunting grounds across Durotar - see the highlighted zones on the map." },
+
+    { name = "Bloodtalon Scythemaw", zone = "Durotar", fromAreas = true,
+      description = "Found in several wide hunting grounds across Durotar - see the highlighted zones on the map." },
+
+    { name = "Clattering Scorpid", zone = "Durotar", fromAreas = true,
+      description = "Found in several wide hunting grounds across Durotar - see the highlighted zones on the map." },
+
+    { name = "Armored Scorpid", zone = "Durotar", fromAreas = true,
+      description = "Found in several wide hunting grounds across Durotar - see the highlighted zones on the map." },
+
+    { name = "Corrupted Bloodtalon Scythemaw", zone = "Durotar", fromAreas = true,
+      description = "Found in several wide hunting grounds across Durotar - see the highlighted zones on the map." },
+
+    { name = "Corrupted Surf Crawler", zone = "Durotar", fromAreas = true,
+      description = "Found in several wide hunting grounds across Durotar - see the highlighted zones on the map." },
+
+    { name = "Corrupted Dreadmaw Crocolisk", zone = "Durotar", fromAreas = true,
+      description = "Found in several wide hunting grounds across Durotar - see the highlighted zones on the map." },
+
+    { name = "Savannah Highmane", zone = "The Barrens", fromAreas = true,
+      description = "Found in several wide hunting grounds across The Barrens - see the highlighted zones on the map." },
+
+    { name = "Greater Plainstrider", zone = "The Barrens", fromAreas = true,
+      description = "Found in several wide hunting grounds across The Barrens - see the highlighted zones on the map." },
+
+    { name = "Sunscale Lashtail", zone = "The Barrens", fromAreas = true,
+      description = "Found in several wide hunting grounds across The Barrens - see the highlighted zones on the map." },
+
+    { name = "Sunscale Screecher", zone = "The Barrens", fromAreas = true,
+      description = "Found in several wide hunting grounds across The Barrens - see the highlighted zones on the map." },
+
+    { name = "Sunscale Scytheclaw", zone = "The Barrens", fromAreas = true,
+      description = "Found in several wide hunting grounds across The Barrens - see the highlighted zones on the map." },
+
+    { name = "Ishamuhale", zone = "The Barrens", fromAreas = true,
+      description = "Found in several wide hunting grounds across The Barrens - see the highlighted zones on the map." },
+
+    { name = "Savannah Huntress", zone = "The Barrens", fromAreas = true,
+      description = "Found in several wide hunting grounds across The Barrens - see the highlighted zones on the map." },
+
+    { name = "Savannah Matriarch", zone = "The Barrens", fromAreas = true,
+      description = "Found in several wide hunting grounds across The Barrens - see the highlighted zones on the map." },
+
+    { name = "Savannah Prowler", zone = "The Barrens", fromAreas = true,
+      description = "Found in several wide hunting grounds across The Barrens - see the highlighted zones on the map." },
+
+    { name = "Echeyakee", zone = "The Barrens", fromAreas = true,
+      description = "Found in several wide hunting grounds across The Barrens - see the highlighted zones on the map." },
+
+    { name = "Silithid Protector", zone = "The Barrens", fromAreas = true,
+      description = "Found in several wide hunting grounds across The Barrens - see the highlighted zones on the map." },
+
+    { name = "Flatland Prowler", zone = "Mulgore", fromAreas = true,
+      description = "Found in several wide hunting grounds across Mulgore - see the highlighted zones on the map." },
+
+    { name = "Sewer Beast", zone = "Stormwind City", fromAreas = true,
+      description = "Found in several wide hunting grounds across Stormwind City - see the highlighted zones on the map." },
+
+    { name = "Deviate Coiler", zone = "The Barrens", fromAreas = true,
+      description = "Found in several wide hunting grounds across The Barrens - see the highlighted zones on the map." },
+
+    { name = "Deviate Stinglash", zone = "The Barrens", fromAreas = true,
+      description = "Found in several wide hunting grounds across The Barrens - see the highlighted zones on the map." },
+
+    { name = "Deviate Creeper", zone = "The Barrens", fromAreas = true,
+      description = "Found in several wide hunting grounds across The Barrens - see the highlighted zones on the map." },
+
+    { name = "Deviate Slayer", zone = "The Barrens", fromAreas = true,
+      description = "Found in several wide hunting grounds across The Barrens - see the highlighted zones on the map." },
+
+    { name = "Deviate Stalker", zone = "The Barrens", fromAreas = true,
+      description = "Found in several wide hunting grounds across The Barrens - see the highlighted zones on the map." },
+
+    { name = "Giant Ashenvale Bear", zone = "Ashenvale", fromAreas = true,
+      description = "Found in several wide hunting grounds across Ashenvale - see the highlighted zones on the map." },
+
+    { name = "Spined Crawler", zone = "Ashenvale", fromAreas = true,
+      description = "Found in several wide hunting grounds across Ashenvale - see the highlighted zones on the map." },
+
+    { name = "Wildthorn Stalker", zone = "Ashenvale", fromAreas = true,
+      description = "Found in several wide hunting grounds across Ashenvale - see the highlighted zones on the map." },
+
+    { name = "Wildthorn Venomspitter", zone = "Ashenvale", fromAreas = true,
+      description = "Found in several wide hunting grounds across Ashenvale - see the highlighted zones on the map." },
+
+    { name = "Ghostpaw Howler", zone = "Ashenvale", fromAreas = true,
+      description = "Found in several wide hunting grounds across Ashenvale - see the highlighted zones on the map." },
+
+    { name = "Deepmoss Venomspitter", zone = "Stonetalon Mountains", fromAreas = true,
+      description = "Found in several wide hunting grounds across Stonetalon Mountains - see the highlighted zones on the map." },
+
+    { name = "Young Pridewing", zone = "Stonetalon Mountains", fromAreas = true,
+      description = "Found in several wide hunting grounds across Stonetalon Mountains - see the highlighted zones on the map." },
+
+    { name = "Cave Stalker", zone = "Wetlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Wetlands - see the highlighted zones on the map." },
+
+    { name = "Needles Cougar", zone = "Thousand Needles", fromAreas = true,
+      description = "Found in several wide hunting grounds across Thousand Needles - see the highlighted zones on the map." },
+
+    { name = "Hecklefang Hyena", zone = "The Barrens", fromAreas = true,
+      description = "Found in several wide hunting grounds across The Barrens - see the highlighted zones on the map." },
+
+    { name = "Hecklefang Stalker", zone = "The Barrens", fromAreas = true,
+      description = "Found in several wide hunting grounds across The Barrens - see the highlighted zones on the map." },
+
+    { name = "Hecklefang Snarler", zone = "The Barrens", fromAreas = true,
+      description = "Found in several wide hunting grounds across The Barrens - see the highlighted zones on the map." },
+
+    { name = "Sparkleshell Tortoise", zone = "Thousand Needles", fromAreas = true,
+      description = "Found in several wide hunting grounds across Thousand Needles - see the highlighted zones on the map." },
+
+    { name = "Sparkleshell Borer", zone = "Thousand Needles", fromAreas = true,
+      description = "Found in several wide hunting grounds across Thousand Needles - see the highlighted zones on the map." },
+
+    { name = "Salt Flats Scavenger", zone = "Thousand Needles", fromAreas = true,
+      description = "Found in several wide hunting grounds across Thousand Needles - see the highlighted zones on the map." },
+
+    { name = "Pesterhide Hyena", zone = "Thousand Needles", fromAreas = true,
+      description = "Found in several wide hunting grounds across Thousand Needles - see the highlighted zones on the map." },
+
+    { name = "Pesterhide Snarler", zone = "Thousand Needles", fromAreas = true,
+      description = "Found in several wide hunting grounds across Thousand Needles - see the highlighted zones on the map." },
+
+    { name = "Galak Packhound", zone = "Thousand Needles", fromAreas = true,
+      description = "Found in several wide hunting grounds across Thousand Needles - see the highlighted zones on the map." },
+
+    { name = "Deepmoss Hatchling", zone = "Stonetalon Mountains", fromAreas = true,
+      description = "Found in several wide hunting grounds across Stonetalon Mountains - see the highlighted zones on the map." },
+
+    { name = "Deepmoss Matriarch", zone = "Stonetalon Mountains", fromAreas = true,
+      description = "Found in several wide hunting grounds across Stonetalon Mountains - see the highlighted zones on the map." },
+
+    { name = "Kolkar Packhound", zone = "The Barrens", fromAreas = true,
+      description = "Found in several wide hunting grounds across The Barrens - see the highlighted zones on the map." },
+
+    { name = "Drywallow Vicejaw", zone = "Dustwallow Marsh", fromAreas = true,
+      description = "Found in several wide hunting grounds across Dustwallow Marsh - see the highlighted zones on the map." },
+
+    { name = "Bloodfen Raptor", zone = "Dustwallow Marsh", fromAreas = true,
+      description = "Found in several wide hunting grounds across Dustwallow Marsh - see the highlighted zones on the map." },
+
+    { name = "Bloodfen Screecher", zone = "Dustwallow Marsh", fromAreas = true,
+      description = "Found in several wide hunting grounds across Dustwallow Marsh - see the highlighted zones on the map." },
+
+    { name = "Bloodfen Scytheclaw", zone = "Dustwallow Marsh", fromAreas = true,
+      description = "Found in several wide hunting grounds across Dustwallow Marsh - see the highlighted zones on the map." },
+
+    { name = "Bloodfen Razormaw", zone = "Dustwallow Marsh", fromAreas = true,
+      description = "Found in several wide hunting grounds across Dustwallow Marsh - see the highlighted zones on the map." },
+
+    { name = "Bloodfen Lashtail", zone = "Dustwallow Marsh", fromAreas = true,
+      description = "Found in several wide hunting grounds across Dustwallow Marsh - see the highlighted zones on the map." },
+
+    { name = "Darkmist Spider", zone = "Dustwallow Marsh", fromAreas = true,
+      description = "Found in several wide hunting grounds across Dustwallow Marsh - see the highlighted zones on the map." },
+
+    { name = "Darkmist Lurker", zone = "Dustwallow Marsh", fromAreas = true,
+      description = "Found in several wide hunting grounds across Dustwallow Marsh - see the highlighted zones on the map." },
+
+    { name = "Darkmist Recluse", zone = "Dustwallow Marsh", fromAreas = true,
+      description = "Found in several wide hunting grounds across Dustwallow Marsh - see the highlighted zones on the map." },
+
+    { name = "Darkmist Silkspinner", zone = "Dustwallow Marsh", fromAreas = true,
+      description = "Found in several wide hunting grounds across Dustwallow Marsh - see the highlighted zones on the map." },
+
+    { name = "Darkmist Widow", zone = "Dustwallow Marsh", fromAreas = true,
+      description = "Found in several wide hunting grounds across Dustwallow Marsh - see the highlighted zones on the map." },
+
+    { name = "Mudrock Spikeshell", zone = "Dustwallow Marsh", fromAreas = true,
+      description = "Found in several wide hunting grounds across Dustwallow Marsh - see the highlighted zones on the map." },
+
+    { name = "Mudrock Burrower", zone = "Dustwallow Marsh", fromAreas = true,
+      description = "Found in several wide hunting grounds across Dustwallow Marsh - see the highlighted zones on the map." },
+
+    { name = "Mudrock Borer", zone = "Dustwallow Marsh", fromAreas = true,
+      description = "Found in several wide hunting grounds across Dustwallow Marsh - see the highlighted zones on the map." },
+
+    { name = "Mudrock Snapjaw", zone = "Dustwallow Marsh", fromAreas = true,
+      description = "Found in several wide hunting grounds across Dustwallow Marsh - see the highlighted zones on the map." },
+
+    { name = "Darkfang Venomspitter", zone = "Dustwallow Marsh", fromAreas = true,
+      description = "Found in several wide hunting grounds across Dustwallow Marsh - see the highlighted zones on the map." },
+
+    { name = "Giant Darkfang Spider", zone = "Dustwallow Marsh", fromAreas = true,
+      description = "Found in several wide hunting grounds across Dustwallow Marsh - see the highlighted zones on the map." },
+
+    { name = "Steelsnap", zone = "Thousand Needles", fromAreas = true,
+      description = "Found in several wide hunting grounds across Thousand Needles - see the highlighted zones on the map." },
+
+    { name = "Maraudine Bonepaw", zone = "Desolace", fromAreas = true,
+      description = "Found in several wide hunting grounds across Desolace - see the highlighted zones on the map." },
+
+    { name = "Starving Bonepaw", zone = "Desolace", fromAreas = true,
+      description = "Found in several wide hunting grounds across Desolace - see the highlighted zones on the map." },
+
+    { name = "Rabid Bonepaw", zone = "Desolace", fromAreas = true,
+      description = "Found in several wide hunting grounds across Desolace - see the highlighted zones on the map." },
+
+    { name = "Dread Swoop", zone = "Desolace", fromAreas = true,
+      description = "Found in several wide hunting grounds across Desolace - see the highlighted zones on the map." },
+
+    { name = "Carrion Horror", zone = "Desolace", fromAreas = true,
+      description = "Found in several wide hunting grounds across Desolace - see the highlighted zones on the map." },
+
+    { name = "Sandstrider", zone = "Desolace", fromAreas = true,
+      description = "Found in several wide hunting grounds across Desolace - see the highlighted zones on the map." },
+
+    { name = "Crazed Sandstrider", zone = "Desolace", fromAreas = true,
+      description = "Found in several wide hunting grounds across Desolace - see the highlighted zones on the map." },
+
+    { name = "Groddoc Ape", zone = "Feralas", fromAreas = true,
+      description = "Found in several wide hunting grounds across Feralas - see the highlighted zones on the map." },
+
+    { name = "Grizzled Ironfur Bear", zone = "Feralas", fromAreas = true,
+      description = "Found in several wide hunting grounds across Feralas - see the highlighted zones on the map." },
+
+    { name = "Rabid Longtooth", zone = "Tirisfal Glades", fromAreas = true,
+      description = "Found in several wide hunting grounds across Feralas - see the highlighted zones on the map." },
+
+    { name = "Arash-ethis", zone = "Feralas", fromAreas = true,
+      description = "Found in several wide hunting grounds across Feralas - see the highlighted zones on the map." },
+
+    { name = "Old Grizzlegut", zone = "Feralas", fromAreas = true,
+      description = "Found in several wide hunting grounds across Feralas - see the highlighted zones on the map." },
+
+    { name = "Snarler", zone = "Feralas", fromAreas = true,
+      description = "Found in several wide hunting grounds across Feralas - see the highlighted zones on the map." },
+
+    { name = "Scorpid Tail Lasher", zone = "Tanaris", fromAreas = true,
+      description = "Found in several wide hunting grounds across Tanaris - see the highlighted zones on the map." },
+
+    { name = "Scorpid Dunestalker", zone = "Tanaris", fromAreas = true,
+      description = "Found in several wide hunting grounds across Tanaris - see the highlighted zones on the map." },
+
+    { name = "Surf Glider", zone = "Tanaris", fromAreas = true,
+      description = "Found in several wide hunting grounds across Tanaris - see the highlighted zones on the map." },
+
+    { name = "The Rake", zone = "Mulgore", fromAreas = true,
+      description = "Found in several wide hunting grounds across Mulgore - see the highlighted zones on the map." },
+
+    { name = "Death Flayer", zone = "Durotar", fromAreas = true,
+      description = "Found in several wide hunting grounds across Durotar - see the highlighted zones on the map." },
+
+    { name = "Humar The Pridelord", zone = "The Barrens", fromAreas = true,
+      description = "Found in several wide hunting grounds across The Barrens - see the highlighted zones on the map." },
+
+    { name = "Snort the Heckler", zone = "The Barrens", fromAreas = true,
+      description = "Found in several wide hunting grounds across The Barrens - see the highlighted zones on the map." },
+
+    { name = "Azzere the Skyblade", zone = "The Barrens", fromAreas = true,
+      description = "Found in several wide hunting grounds across The Barrens - see the highlighted zones on the map." },
+
+    { name = "Takk the Leaper", zone = "The Barrens", fromAreas = true,
+      description = "Found in several wide hunting grounds across The Barrens - see the highlighted zones on the map." },
+
+    { name = "Glassweb Spider", zone = "Searing Gorge", fromAreas = true,
+      description = "Found in several wide hunting grounds across Searing Gorge - see the highlighted zones on the map." },
+
+    { name = "Searing Lava Spider", zone = "Searing Gorge", fromAreas = true,
+      description = "Found in several wide hunting grounds across Searing Gorge - see the highlighted zones on the map." },
+
+    { name = "Dishu", zone = "The Barrens", fromAreas = true,
+      description = "Found in several wide hunting grounds across The Barrens - see the highlighted zones on the map." },
+
+    { name = "Vile Sting", zone = "Thousand Needles", fromAreas = true,
+      description = "Found in several wide hunting grounds across Thousand Needles - see the highlighted zones on the map." },
+
+    { name = "Black Slayer", zone = "Blasted Lands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Blasted Lands - see the highlighted zones on the map." },
+
+    { name = "Starving Snickerfang", zone = "Blasted Lands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Blasted Lands - see the highlighted zones on the map." },
+
+    { name = "Snickerfang Hyena", zone = "Blasted Lands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Blasted Lands - see the highlighted zones on the map." },
+
+    { name = "Scorpok Stinger", zone = "Blasted Lands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Blasted Lands - see the highlighted zones on the map." },
+
+    { name = "Coralshell Lurker", zone = "Azshara", fromAreas = true,
+      description = "Found in several wide hunting grounds across Azshara - see the highlighted zones on the map." },
+
+    { name = "Coralshell Tortoise", zone = "Azshara", fromAreas = true,
+      description = "Found in several wide hunting grounds across Azshara - see the highlighted zones on the map." },
+
+    { name = "Un'Goro Stomper", zone = "Un'Goro Crater", fromAreas = true,
+      description = "Found in several wide hunting grounds across Un'Goro Crater - see the highlighted zones on the map." },
+
+    { name = "Un'Goro Gorilla", zone = "Un'Goro Crater", fromAreas = true,
+      description = "Found in several wide hunting grounds across Un'Goro Crater - see the highlighted zones on the map." },
+
+    { name = "Uhk'loc", zone = "Un'Goro Crater", fromAreas = true,
+      description = "Found in several wide hunting grounds across Un'Goro Crater - see the highlighted zones on the map." },
+
+    { name = "Frostsaber", zone = "Winterspring", fromAreas = true,
+      description = "Found in several wide hunting grounds across Winterspring - see the highlighted zones on the map." },
+
+    { name = "Frostsaber Pride Watcher", zone = "Winterspring", fromAreas = true,
+      description = "Found in several wide hunting grounds across Winterspring - see the highlighted zones on the map." },
+
+    { name = "Shardtooth Mauler", zone = "Winterspring", fromAreas = true,
+      description = "Found in several wide hunting grounds across Winterspring - see the highlighted zones on the map." },
+
+    { name = "Rabid Shardtooth", zone = "Winterspring", fromAreas = true,
+      description = "Found in several wide hunting grounds across Winterspring - see the highlighted zones on the map." },
+
+    { name = "Scorpid Duneburrower", zone = "Tanaris", fromAreas = true,
+      description = "Found in several wide hunting grounds across Tanaris - see the highlighted zones on the map." },
+
+    { name = "Greater Firebird", zone = "Tanaris", fromAreas = true,
+      description = "Found in several wide hunting grounds across Tanaris - see the highlighted zones on the map." },
+
+    { name = "Murderous Blisterpaw", zone = "Tanaris", fromAreas = true,
+      description = "Found in several wide hunting grounds across Tanaris - see the highlighted zones on the map." },
+
+    { name = "Old Cliff Jumper", zone = "The Hinterlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across The Hinterlands - see the highlighted zones on the map." },
+
+    { name = "Ironback", zone = "The Hinterlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across The Hinterlands - see the highlighted zones on the map." },
+
+    { name = "Rekk'tilac", zone = "Searing Gorge", fromAreas = true,
+      description = "Found in several wide hunting grounds across Searing Gorge - see the highlighted zones on the map." },
+
+    { name = "Spiteflayer", zone = "Blasted Lands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Blasted Lands - see the highlighted zones on the map." },
+
+    { name = "Ravage", zone = "Blasted Lands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Blasted Lands - see the highlighted zones on the map." },
+
+    { name = "Clack the Reaver", zone = "Blasted Lands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Blasted Lands - see the highlighted zones on the map." },
+
+    { name = "Grunter", zone = "Blasted Lands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Blasted Lands - see the highlighted zones on the map." },
+
+    { name = "Angerclaw Bear", zone = "Felwood", fromAreas = true,
+      description = "Found in several wide hunting grounds across Felwood - see the highlighted zones on the map." },
+
+    { name = "Angerclaw Grizzly", zone = "Felwood", fromAreas = true,
+      description = "Found in several wide hunting grounds across Felwood - see the highlighted zones on the map." },
+
+    { name = "Felpaw Scavenger", zone = "Felwood", fromAreas = true,
+      description = "Found in several wide hunting grounds across Felwood - see the highlighted zones on the map." },
+
+    { name = "Ember Worg", zone = "Burning Steppes", fromAreas = true,
+      description = "Found in several wide hunting grounds across Burning Steppes - see the highlighted zones on the map." },
+
+    { name = "Venomtip Scorpid", zone = "Burning Steppes", fromAreas = true,
+      description = "Found in several wide hunting grounds across Burning Steppes - see the highlighted zones on the map." },
+
+    { name = "Slavering Ember Worg", zone = "Burning Steppes", fromAreas = true,
+      description = "Found in several wide hunting grounds across Burning Steppes - see the highlighted zones on the map." },
+
+    { name = "Giant Ember Worg", zone = "Burning Steppes", fromAreas = true,
+      description = "Found in several wide hunting grounds across Burning Steppes - see the highlighted zones on the map." },
+
+    { name = "Deathmaw", zone = "Burning Steppes", fromAreas = true,
+      description = "Found in several wide hunting grounds across Burning Steppes - see the highlighted zones on the map." },
+
+    { name = "Rak'Shiri", zone = "Winterspring", fromAreas = true,
+      description = "Found in several wide hunting grounds across Winterspring - see the highlighted zones on the map." },
+
+    { name = "Ressan the Needler", zone = "Tirisfal Glades", fromAreas = true,
+      description = "Found in several wide hunting grounds across Tirisfal Glades - see the highlighted zones on the map." },
+
+    { name = "Sri'skulk", zone = "Tirisfal Glades", fromAreas = true,
+      description = "Found in several wide hunting grounds across Tirisfal Glades - see the highlighted zones on the map." },
+
+    { name = "Mist Howler", zone = "Ashenvale", fromAreas = true,
+      description = "Found in several wide hunting grounds across Ashenvale - see the highlighted zones on the map." },
+
+    { name = "Shy-Rotam", zone = "Winterspring", fromAreas = true,
+      description = "Found in several wide hunting grounds across Winterspring - see the highlighted zones on the map." },
+
+    { name = "Sian-Rotam", zone = "Winterspring", fromAreas = true,
+      description = "Found in several wide hunting grounds across Winterspring - see the highlighted zones on the map." },
+
+    { name = "Ursius", zone = "Winterspring", fromAreas = true,
+      description = "Found in several wide hunting grounds across Winterspring - see the highlighted zones on the map." },
+
+    { name = "Arikara", zone = "Thousand Needles", fromAreas = true,
+      description = "Found in several wide hunting grounds across Thousand Needles - see the highlighted zones on the map." },
+
+    { name = "Frostwolf", zone = "Alterac Valley", fromAreas = true,
+      description = "Found in several wide hunting grounds across Alterac Valley - see the highlighted zones on the map." },
+
+    { name = "Stonelash Scorpid", zone = "Silithus", fromAreas = true,
+      description = "Found in several wide hunting grounds across Silithus - see the highlighted zones on the map." },
+
+    { name = "Sand Skitterer", zone = "Silithus", fromAreas = true,
+      description = "Found in several wide hunting grounds across Silithus - see the highlighted zones on the map." },
+
+    { name = "Rock Stalker", zone = "Silithus", fromAreas = true,
+      description = "Found in several wide hunting grounds across Silithus - see the highlighted zones on the map." },
+
+    { name = "Ursol'lok", zone = "Ashenvale", fromAreas = true,
+      description = "Found in several wide hunting grounds across Ashenvale - see the highlighted zones on the map." },
+
+    { name = "Enraged Reef Crawler", zone = "Desolace", fromAreas = true,
+      description = "Found in several wide hunting grounds across Desolace - see the highlighted zones on the map." },
+
+    { name = "Gorefang", zone = "Silverpine Forest", fromAreas = true,
+      description = "Found in several wide hunting grounds across Silverpine Forest - see the highlighted zones on the map." },
+
+    { name = "Old Vicejaw", zone = "Silverpine Forest", fromAreas = true,
+      description = "Found in several wide hunting grounds across Silverpine Forest - see the highlighted zones on the map." },
+
+    { name = "Krethis Shadowspinner", zone = "Silverpine Forest", fromAreas = true,
+      description = "Found in several wide hunting grounds across Silverpine Forest - see the highlighted zones on the map." },
+
+    { name = "Steeljaw Snapper", zone = "Tanaris", fromAreas = true,
+      description = "Found in several wide hunting grounds across Tanaris - see the highlighted zones on the map." },
+
+    { name = "Araga", zone = "Alterac Mountains", fromAreas = true,
+      description = "Found in several wide hunting grounds across Alterac Mountains - see the highlighted zones on the map." },
+
+    { name = "Cranky Benj", zone = "Alterac Mountains", fromAreas = true,
+      description = "Found in several wide hunting grounds across Alterac Mountains - see the highlighted zones on the map." },
+
+    { name = "Giggler", zone = "Desolace", fromAreas = true,
+      description = "Found in several wide hunting grounds across Desolace - see the highlighted zones on the map." },
+
+    { name = "Dart", zone = "Dustwallow Marsh", fromAreas = true,
+      description = "Found in several wide hunting grounds across Dustwallow Marsh - see the highlighted zones on the map." },
+
+    { name = "Ripscale", zone = "Dustwallow Marsh", fromAreas = true,
+      description = "Found in several wide hunting grounds across Dustwallow Marsh - see the highlighted zones on the map." },
+
+    { name = "Hayoc", zone = "Dustwallow Marsh", fromAreas = true,
+      description = "Found in several wide hunting grounds across Dustwallow Marsh - see the highlighted zones on the map." },
+
+    { name = "Shanda the Spinner", zone = "Loch Modan", fromAreas = true,
+      description = "Found in several wide hunting grounds across Loch Modan - see the highlighted zones on the map." },
+
+    { name = "Lord Condar", zone = "Loch Modan", fromAreas = true,
+      description = "Found in several wide hunting grounds across Loch Modan - see the highlighted zones on the map." },
+
+    { name = "Creepthess", zone = "Hillsbrad Foothills", fromAreas = true,
+      description = "Found in several wide hunting grounds across Hillsbrad Foothills - see the highlighted zones on the map." },
+
+    { name = "Big Samras", zone = "Hillsbrad Foothills", fromAreas = true,
+      description = "Found in several wide hunting grounds across Hillsbrad Foothills - see the highlighted zones on the map." },
+
+    { name = "Stormpike Owl", zone = "Alterac Valley", fromAreas = true,
+      description = "Found in several wide hunting grounds across Alterac Valley - see the highlighted zones on the map." },
+
+    { name = "Death Howl", zone = "Felwood", fromAreas = true,
+      description = "Found in several wide hunting grounds across Felwood - see the highlighted zones on the map." },
+
+    { name = "Mongress", zone = "Felwood", fromAreas = true,
+      description = "Found in several wide hunting grounds across Felwood - see the highlighted zones on the map." },
+
+    { name = "Duskstalker", zone = "Teldrassil", fromAreas = true,
+      description = "Found in several wide hunting grounds across Teldrassil - see the highlighted zones on the map." },
+
+    { name = "Gretheer", zone = "Silithus", fromAreas = true,
+      description = "Found in several wide hunting grounds across Silithus - see the highlighted zones on the map." },
+
+    { name = "Kurmokk", zone = "Stranglethorn Vale", fromAreas = true,
+      description = "Found in several wide hunting grounds across Stranglethorn Vale - see the highlighted zones on the map." },
+
+    { name = "Mokwa", zone = "Mulgore", fromAreas = true,
+      description = "Found in several wide hunting grounds across Mulgore - see the highlighted zones on the map." },
+
+    { name = "Raluk", zone = "Durotar", fromAreas = true,
+      description = "Found in several wide hunting grounds across Durotar - see the highlighted zones on the map." },
+
+    { name = "Fyodi", zone = "Dun Morogh", fromAreas = true,
+      description = "Found in several wide hunting grounds across Dun Morogh - see the highlighted zones on the map." },
+
+    { name = "Jorul", zone = "Dun Morogh", fromAreas = true,
+      description = "Found in several wide hunting grounds across Dun Morogh - see the highlighted zones on the map." },
+
+    { name = "Mowgh", zone = "Teldrassil", fromAreas = true,
+      description = "Found in several wide hunting grounds across Teldrassil - see the highlighted zones on the map." },
+
+    { name = "Kackle", zone = "Loch Modan", fromAreas = true,
+      description = "Found in several wide hunting grounds across Loch Modan - see the highlighted zones on the map." },
+
+    { name = "Silverspur", zone = "Westfall", fromAreas = true,
+      description = "Found in several wide hunting grounds across Westfall - see the highlighted zones on the map." },
+
+    { name = "Koartul", zone = "Hillsbrad Foothills", fromAreas = true,
+      description = "Found in several wide hunting grounds across Hillsbrad Foothills - see the highlighted zones on the map." },
+
+    { name = "Carrodin", zone = "Wetlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Wetlands - see the highlighted zones on the map." },
+
+    { name = "Dire Wolf Alpha", zone = "Duskwood", fromAreas = true,
+      description = "Found in several wide hunting grounds across Duskwood - see the highlighted zones on the map." },
+
+    { name = "Black Widow Broodmother", zone = "Duskwood", fromAreas = true,
+      description = "Found in several wide hunting grounds across Duskwood - see the highlighted zones on the map." },
+
+    { name = "Nightmare Grizzly", zone = "Ashenvale", fromAreas = true,
+      description = "Found in several wide hunting grounds across Ashenvale - see the highlighted zones on the map." },
+
+    { name = "Dreamthorn Stalker", zone = "Ashenvale", fromAreas = true,
+      description = "Found in several wide hunting grounds across Ashenvale - see the highlighted zones on the map." },
+
+    { name = "Dreamwater Vicejaw", zone = "The Hinterlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across The Hinterlands - see the highlighted zones on the map." },
+
+    { name = "Zopilote", zone = "Tanaris", fromAreas = true,
+      description = "Found in several wide hunting grounds across Tanaris - see the highlighted zones on the map." },
+
+    { name = "Enraged Stormcrow", zone = "Searing Gorge", fromAreas = true,
+      description = "Found in several wide hunting grounds across Searing Gorge - see the highlighted zones on the map." },
+
+    { name = "Scalebeard", zone = "Azshara", fromAreas = true,
+      description = "Found in several wide hunting grounds across Azshara - see the highlighted zones on the map." },
+
+    { name = "Hyjal Bear", zone = "Mount Hyjal", fromAreas = true,
+      description = "Found in several wide hunting grounds across Mount Hyjal - see the highlighted zones on the map." },
+
+    { name = "Hyjal Owl", zone = "Mount Hyjal", fromAreas = true,
+      description = "Found in several wide hunting grounds across Mount Hyjal - see the highlighted zones on the map." },
+
+    { name = "Child of Tortolla", zone = "Mount Hyjal", fromAreas = true,
+      description = "Found in several wide hunting grounds across Mount Hyjal - see the highlighted zones on the map." },
+
+    { name = "Rustleaf Fox", zone = "Mount Hyjal", fromAreas = true,
+      description = "Found in several wide hunting grounds across Mount Hyjal - see the highlighted zones on the map." },
+
+    { name = "Bristleback Snortsnout", zone = "Shen'dralas", fromAreas = true,
+      description = "Found in several wide hunting grounds across Shen'dralas - see the highlighted zones on the map." },
+
+    { name = "Blind Screecher", zone = "Shen'dralas", fromAreas = true,
+      description = "Found in several wide hunting grounds across Shen'dralas - see the highlighted zones on the map." },
+
+    { name = "Mature Paletusk", zone = "Riverglades", fromAreas = true,
+      description = "Found in several wide hunting grounds across Riverglades - see the highlighted zones on the map." },
+
+    { name = "Slydris", zone = "Zephras Isle", fromAreas = true,
+      description = "Found in several wide hunting grounds across Zephras Isle - see the highlighted zones on the map." },
+
+    { name = "Fernfeather", zone = "Zephras Isle", fromAreas = true,
+      description = "Found in several wide hunting grounds across Zephras Isle - see the highlighted zones on the map." },
+
+    { name = "Twilight Worg", zone = "Riverglades", fromAreas = true,
+      description = "Found in several wide hunting grounds across Riverglades - see the highlighted zones on the map." },
+
+    { name = "Young Paletusk", zone = "Riverglades", fromAreas = true,
+      description = "Found in several wide hunting grounds across Riverglades - see the highlighted zones on the map." },
+
+    { name = "Sootfur", zone = "Riverglades", fromAreas = true,
+      description = "Found in several wide hunting grounds across Riverglades - see the highlighted zones on the map." },
+
+    { name = "Freshwater Crocolisk", zone = "Riverglades", fromAreas = true,
+      description = "Found in several wide hunting grounds across Riverglades - see the highlighted zones on the map." },
+
+    { name = "Wildplains Patriarch", zone = "Riverglades", fromAreas = true,
+      description = "Found in several wide hunting grounds across Riverglades - see the highlighted zones on the map." },
+
+    { name = "Wildplains Huntress", zone = "Riverglades", fromAreas = true,
+      description = "Found in several wide hunting grounds across Riverglades - see the highlighted zones on the map." },
+
+    { name = "Coyote Prowler", zone = "Riverglades", fromAreas = true,
+      description = "Found in several wide hunting grounds across Riverglades - see the highlighted zones on the map." },
+
+    { name = "Plains Coyote", zone = "Riverglades", fromAreas = true,
+      description = "Found in several wide hunting grounds across Riverglades - see the highlighted zones on the map." },
+
+    { name = "High Plains Buzzard", zone = "Riverglades", fromAreas = true,
+      description = "Found in several wide hunting grounds across Riverglades - see the highlighted zones on the map." },
+
+    { name = "Mystmane", zone = "Zephras Isle", fromAreas = true,
+      description = "Found in several wide hunting grounds across Zephras Isle - see the highlighted zones on the map." },
+
+    { name = "Elder Snow Leopard", zone = "Dun Morogh", fromAreas = true,
+      description = "Found in several wide hunting grounds across Dun Morogh - see the highlighted zones on the map." },
+
+    { name = "Trapclaw", zone = "Riverglades", fromAreas = true,
+      description = "Found in several wide hunting grounds across Riverglades - see the highlighted zones on the map." },
+
+    { name = "Highland Spider", zone = "Wetlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Wetlands - see the highlighted zones on the map." },
+
+    { name = "Highland Lurker", zone = "Wetlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Wetlands - see the highlighted zones on the map." },
+
+    { name = "Highland Tortoise", zone = "Wetlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Wetlands - see the highlighted zones on the map." },
+
+    { name = "Tainted Hyjal Owl", zone = "Mount Hyjal", fromAreas = true,
+      description = "Found in several wide hunting grounds across Mount Hyjal - see the highlighted zones on the map." },
+
+    { name = "Roosting Duskbat", zone = "Riverglades", fromAreas = true,
+      description = "Found in several wide hunting grounds across Riverglades - see the highlighted zones on the map." },
+
+    { name = "Ombassa", zone = "Riverglades", fromAreas = true,
+      description = "Found in several wide hunting grounds across Riverglades - see the highlighted zones on the map." },
+
+    { name = "Low Plains Buzzard", zone = "Riverglades", fromAreas = true,
+      description = "Found in several wide hunting grounds across Riverglades - see the highlighted zones on the map." },
+
+    { name = "Roving Tallstrider", zone = "Riverglades", fromAreas = true,
+      description = "Found in several wide hunting grounds across Riverglades - see the highlighted zones on the map." },
+
+    { name = "Ghostmaw", zone = "Riverglades", fromAreas = true,
+      description = "Found in several wide hunting grounds across Riverglades - see the highlighted zones on the map." },
+
+    { name = "Bear", zone = "Shen'dralas", fromAreas = true,
+      description = "Found in several wide hunting grounds across Shen'dralas - see the highlighted zones on the map." },
+
+    { name = "Gloomrise Hatchling", zone = "Mulgore", fromAreas = true,
+      description = "Found in several wide hunting grounds across Mulgore - see the highlighted zones on the map." },
+
+    { name = "Gloomrise Spinner", zone = "Stonetalon Mountains", fromAreas = true,
+      description = "Found in several wide hunting grounds across Mulgore - see the highlighted zones on the map." },
+
+    { name = "Gloomrise Soldier", zone = "Stonetalon Mountains", fromAreas = true,
+      description = "Found in several wide hunting grounds across Mulgore - see the highlighted zones on the map." },
+
+    { name = "Ridgeshade Lurker", zone = "Durotar", fromAreas = true,
+      description = "Found in several wide hunting grounds across Durotar - see the highlighted zones on the map." },
+
+    { name = "Ridgeshade Creeper", zone = "Durotar", fromAreas = true,
+      description = "Found in several wide hunting grounds across Durotar - see the highlighted zones on the map." },
+
+    { name = "Juvenile Paletusk", zone = "Riverglades", fromAreas = true,
+      description = "Found in several wide hunting grounds across Riverglades - see the highlighted zones on the map." },
+
+    { name = "Bloodtalon Matriarch", zone = "Durotar", fromAreas = true,
+      description = "Found in several wide hunting grounds across Durotar - see the highlighted zones on the map." },
+
+    { name = "Chakuyak", zone = "Mulgore", fromAreas = true,
+      description = "Found in several wide hunting grounds across Mulgore - see the highlighted zones on the map." },
+
+    { name = "Plains Prowler", zone = "Riverglades", fromAreas = true,
+      description = "Found in several wide hunting grounds across Riverglades - see the highlighted zones on the map." },
+
+    { name = "Snow Leopard Prowler", zone = "Dun Morogh", fromAreas = true,
+      description = "Found in several wide hunting grounds across Dun Morogh - see the highlighted zones on the map." },
+
+    { name = "Kuroma", zone = "Winterspring", fromAreas = true,
+      description = "Found in several wide hunting grounds across Winterspring - see the highlighted zones on the map." },
+
+    { name = "Kamuro", zone = "Winterspring", fromAreas = true,
+      description = "Found in several wide hunting grounds across Winterspring - see the highlighted zones on the map." },
+
+    { name = "Jai'vhanel", zone = "Darkshore", fromAreas = true,
+      description = "Found in several wide hunting grounds across Darkshore - see the highlighted zones on the map." },
+
+    { name = "Venomweb Spitter", zone = "Riverglades", fromAreas = true,
+      description = "Found in several wide hunting grounds across Riverglades - see the highlighted zones on the map." },
+
+    { name = "Daggerfang", zone = "Loch Modan", fromAreas = true,
+      description = "Found in several wide hunting grounds across Loch Modan - see the highlighted zones on the map." },
+
+    { name = "Maddened Rotclaw", zone = "Wetlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Wetlands - see the highlighted zones on the map." },
+
+    { name = "Carnage", zone = "Wetlands", fromAreas = true,
+      description = "Found in several wide hunting grounds across Wetlands - see the highlighted zones on the map." },
+
+    { name = "Befouled Webwood", zone = "Teldrassil", fromAreas = true,
+      description = "Found in several wide hunting grounds across Teldrassil - see the highlighted zones on the map." },
+
+    { name = "Enormous Crustacean", zone = "Azshara", fromAreas = true,
+      description = "Found in several wide hunting grounds across Azshara - see the highlighted zones on the map." },
+
+    { name = "Elder Daggermaw", zone = "Dustwallow Marsh", fromAreas = true,
+      description = "Found in several wide hunting grounds across Dustwallow Marsh - see the highlighted zones on the map." },
+
+    { name = "Marsh Owl", zone = "Alterac Mountains", fromAreas = true,
+      description = "Found in several wide hunting grounds across Alterac Mountains - see the highlighted zones on the map." },
+
+    { name = "Moonstrider", zone = "Moonglade", fromAreas = true,
+      description = "Found in several wide hunting grounds across Moonglade - see the highlighted zones on the map." },
+
+    { name = "Giant Moonstrider", zone = "Moonglade", fromAreas = true,
+      description = "Found in several wide hunting grounds across Moonglade - see the highlighted zones on the map." },
+
+    { name = "Vale Screamer", zone = "Feralas", fromAreas = true,
+      description = "Found in several wide hunting grounds across Feralas - see the highlighted zones on the map." },
+
+    { name = "Coldrasp", zone = "Tirisfal Glades", fromAreas = true,
+      description = "Found in several wide hunting grounds across Tirisfal Glades - see the highlighted zones on the map." },
+
+    { name = "Nightscreech", zone = "Teldrassil", fromAreas = true,
+      description = "Found in several wide hunting grounds across Teldrassil - see the highlighted zones on the map." },
+
+    { name = "Ghostfang", zone = "Dun Morogh", fromAreas = true,
+      description = "Found in several wide hunting grounds across Dun Morogh - see the highlighted zones on the map." },
+
+    { name = "Matriarch Bristlefur", zone = "Elwynn Forest", fromAreas = true,
+      description = "Found in several wide hunting grounds across Elwynn Forest - see the highlighted zones on the map." },
+
+    { name = "Shal'ma", zone = "Durotar", fromAreas = true,
+      description = "Found in several wide hunting grounds across Durotar - see the highlighted zones on the map." },
+
+    { name = "Rabid Forest Wolf", zone = "Tirisfal Glades", fromAreas = true,
+      description = "Found in several wide hunting grounds across Tirisfal Glades - see the highlighted zones on the map." },
+
+    { name = "Krellack", zone = "Silithus", fromAreas = true,
+      description = "Found in several wide hunting grounds across Silithus - see the highlighted zones on the map." },
+
+    { name = "Thistle Cub", zone = "Darkshore", fromAreas = true,
+      description = "Found in several wide hunting grounds across Darkshore - see the highlighted zones on the map." },
 
     -- No exact point found - zone and flavor text only, no Track button.
     { name = "Ukorsbane", zone = "Durotar", fromAreas = true,
