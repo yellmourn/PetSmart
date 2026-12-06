@@ -1,5 +1,14 @@
 # PetSmart Changelog
 
+## v1.60.1r
+
+### WoW: Forever pet updates
+- **Tracking for every tameable creature:** all of them now have highlighted spawn areas and a Track button, except ones that live inside dungeons or raids.
+- **Dungeon and raid creatures** no longer show a Track button, since they can't be tracked on the map.
+- **Creatures in Forever's new dungeons** (Blackmaw Hold, Shaper's Terrace, The Drowned City, Alcaz Prison and Ruins of Lordaeron) are now marked as dungeon creatures.
+- **Same-named creatures** in different zones (Sand Crawler, Shore Crawler and Prowler) each have their own spawn areas.
+- **Corrupted Dreadmaw Crocolisk** is now listed in Durotar.
+
 ## v1.60.1q
 
 ### WoW: Forever pet updates
