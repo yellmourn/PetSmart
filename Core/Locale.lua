@@ -53,6 +53,8 @@ ns.ZONE_UIMAP = {
     ["Felwood"] = 1448, ["Un'Goro Crater"] = 1449, ["Moonglade"] = 1450, ["Silithus"] = 1451,
     ["Winterspring"] = 1452, ["Stormwind City"] = 1453, ["Orgrimmar"] = 1454,
     ["Ironforge"] = 1455, ["Thunder Bluff"] = 1456, ["Darnassus"] = 1457, ["Undercity"] = 1458,
+    -- Battlegrounds (tameable beasts live in Alterac Valley; Wowhead's zone id 2597)
+    ["Alterac Valley"] = 1459,
     -- The Burning Crusade
     ["Eversong Woods"] = 1941, ["Ghostlands"] = 1942, ["Azuremyst Isle"] = 1943,
     ["Hellfire Peninsula"] = 1944, ["Zangarmarsh"] = 1946, ["Shadowmoon Valley"] = 1948,

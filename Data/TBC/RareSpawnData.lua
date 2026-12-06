@@ -34,6 +34,7 @@ if not ns.IS_TBC then return end
 
 ns.ZONE_MAP_IDS = {
     ["Alterac Mountains"]      = 36,   -- verify in-game (small contested zone, less documented)
+    ["Alterac Valley"]         = 1459, -- battleground (Wowhead zone 2597); the login map scan confirms it by name
     ["Arathi Highlands"]       = 45,
     ["Ashenvale"]              = 63,
     ["Azshara"]                = 16,
