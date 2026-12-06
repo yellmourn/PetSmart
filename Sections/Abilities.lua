@@ -473,7 +473,7 @@ ns.Pages.tamedetail = function(ctx)
     -- No Track button for a description-only entry (no map spot on record)
     -- or a dungeon/raid creature.
     if ns.CanTrackSpawn(spawnInfo, mob and mob.zone) then
-        local tracked = Tame.IsTracking(mob.name)
+        local tracked = Tame.IsTracking(mob.name, mob.zone)
         rareTrackBtn:SetState(tracked,
             nil,
             function()

@@ -30,8 +30,13 @@ end
 -- to, since that's the only source of real coordinates this addon has.
 ns.trackedTameTeacher = nil
 local Tame = {} -- tame-teacher tracking API, shared with the other files as ns.Tame
-function Tame.IsTracking(name)
-    return ns.trackedTameTeacher ~= nil and ns.trackedTameTeacher.name == name
+-- zone (optional) tells apart two creatures with the same name in
+-- different zones (the Westfall and Riverglades Sand Crawlers).
+function Tame.IsTracking(name, zone)
+    local t = ns.trackedTameTeacher
+    if t == nil or t.name ~= name then return false end
+    if zone and t.spawnInfo and t.spawnInfo.zone and not ns.SameZone(t.spawnInfo.zone, zone) then return false end
+    return true
 end
 -- "Name (Lv 5-6)" label for a tracked teacher pet's pins/tooltips. The level
 -- comes from the Abilities Index tame lists (first entry with that name),
@@ -109,12 +114,12 @@ end
 
 -- Spawn info for a creature by name, only if it's for the same zone.
 function ns.SpawnInfoFor(name, zone)
-    local info = Tame.GetSpawnInfo(name)
+    local info = Tame.GetSpawnInfo(name, zone)
     if info and zone and info.zone and not ns.SameZone(info.zone, zone) then return nil end
     return info
 end
 
-function Tame.GetSpawnInfo(name)
+function Tame.GetSpawnInfo(name, zone)
     if not name then return nil end
     if ns.RARE_SPAWNS then
         for _, rare in ipairs(ns.RARE_SPAWNS) do
@@ -124,11 +129,16 @@ function Tame.GetSpawnInfo(name)
         end
     end
     if ns.TAME_TEACHER_SPAWNS then
+        -- Same-named creatures in different zones each have their own entry:
+        -- prefer the one for the asked-for zone.
+        local first
         for _, spawn in ipairs(ns.TAME_TEACHER_SPAWNS) do
             if spawn.name == name then
-                return spawn
+                if not zone or ns.SameZone(spawn.zone, zone) then return spawn end
+                first = first or spawn
             end
         end
+        if first then return first end
     end
     -- Any creature the tame lists place ONLY inside a dungeon/raid (zone text
     -- ending in "(Dungeon)" / "(Raid)") gets a stand-in entry flagged

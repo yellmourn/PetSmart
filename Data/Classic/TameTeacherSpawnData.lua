@@ -764,7 +764,9 @@ for _, r in ipairs(raw) do
     end
     local areas
     if r.fromAreas then
-        areas = ns.TAME_TEACHER_AREAS and ns.TAME_TEACHER_AREAS[r.name]
+        -- areaKey: a same-named creature in another zone keeps its own
+        -- zones under "Name@Zone" (written by the area tool).
+        areas = ns.TAME_TEACHER_AREAS and ns.TAME_TEACHER_AREAS[r.areaKey or r.name]
         points = nil
         if areas then
             points = {}

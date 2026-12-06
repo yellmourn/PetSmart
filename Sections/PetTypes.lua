@@ -347,7 +347,7 @@ ns.Pages.creaturedetail = function(ctx)
             ns.RefreshAbilitiesPanel()
         end)
     elseif ns.CanTrackSpawn(spawnInfo, c.zone) then
-        rareTrackBtn:SetState(Tame.IsTracking(c.name), nil, function()
+        rareTrackBtn:SetState(Tame.IsTracking(c.name, c.zone), nil, function()
             Tame.Set(c.name, spawnInfo)
             ns.RefreshAbilitiesPanel()
         end)

@@ -180,6 +180,8 @@ end
 function Tame.Save()
     if not ns.profile then return end
     ns.profile.trackedTameTeacherName = ns.trackedTameTeacher and ns.trackedTameTeacher.name or nil
+    ns.profile.trackedTameTeacherZone = ns.trackedTameTeacher and ns.trackedTameTeacher.spawnInfo
+        and ns.trackedTameTeacher.spawnInfo.zone or nil
 end
 
 -- Toggles tracking for one tameable "teacher" pet. Unlike SetTrackedRare,
@@ -189,7 +191,7 @@ end
 -- system's own header comment above for why).
 function Tame.Set(name, spawnInfo)
     if not name then return end
-    if Tame.IsTracking(name) then
+    if Tame.IsTracking(name, spawnInfo and spawnInfo.zone) then
         ns.trackedTameTeacher = nil
     elseif spawnInfo and spawnInfo.isDungeon then
         -- Same refusal SetTrackedRare applies to dungeon rares: no usable
@@ -244,7 +246,7 @@ end
 function Tame.Restore()
     ns.trackedTameTeacher = nil
     if ns.profile and ns.profile.trackedTameTeacherName then
-        local info = Tame.GetSpawnInfo(ns.profile.trackedTameTeacherName)
+        local info = Tame.GetSpawnInfo(ns.profile.trackedTameTeacherName, ns.profile.trackedTameTeacherZone)
         if info then
             ns.trackedTameTeacher = { name = ns.profile.trackedTameTeacherName, spawnInfo = info }
         else

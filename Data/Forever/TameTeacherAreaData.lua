@@ -1308,6 +1308,9 @@ ns.TAME_TEACHER_AREAS = {
         { x1 = 64.0, y1 = 37.3, x2 = 73.4, y2 = 44.3, cx = 67.1, cy = 41.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\prowler_forever_1", poly = { {70.2,38.1}, {72.6,38.8}, {72.4,42.8}, {64.8,43.5}, {65.0,39.1}, {69.5,39.1} } },
         { x1 = 70.2, y1 = 56.7, x2 = 89.9, y2 = 86.1, cx = 80.0, cy = 67.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\prowler_forever_2", poly = { {79.5,57.5}, {86.0,59.2}, {87.1,64.5}, {89.1,67.6}, {88.4,69.9}, {88.4,76.6}, {89.1,79.6}, {84.9,79.6}, {82.4,83.3}, {78.4,85.3}, {74.4,78.3}, {74.4,72.6}, {71.0,67.6}, {71.0,66.6}, {71.5,63.2}, {73.5,63.2}, {76.2,59.2} } },
     },
+    ["Prowler@Shen'dralas"] = {
+        { x1 = 41.5, y1 = 40.0, x2 = 60.0, y2 = 63.0, cx = 49.1, cy = 54.2, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\prowler_shen_dralas_1", poly = { {46.1,40.8}, {48.3,41.5}, {48.8,44.1}, {51.7,48.5}, {53.5,48.5}, {55.2,51.2}, {59.2,51.2}, {59.2,54.8}, {56.3,59.2}, {56.3,62.2}, {53.5,62.2}, {52.6,60.9}, {48.8,60.9}, {47.9,62.2}, {45.0,62.2}, {45.0,60.9}, {42.3,56.9}, {42.3,52.8}, {43.4,51.2}, {43.4,46.2}, {46.1,42.1} } },
+    },
     ["Pygmy Surf Crawler"] = {
         { x1 = 49.1, y1 = 67.1, x2 = 62.9, y2 = 87.4, cx = 56.9, cy = 79.6, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\pygmy_surf_crawler_forever_1", poly = { {59.5,67.9}, {62.1,67.9}, {62.1,72.2}, {59.2,81.3}, {50.1,86.6}, {49.9,82.9}, {54.1,78.9}, {57.2,74.2} } },
     },
@@ -1437,6 +1440,9 @@ ns.TAME_TEACHER_AREAS = {
     },
     ["Sand Crawler"] = {
         { x1 = 54.9, y1 = 57.1, x2 = 80.8, y2 = 91.8, cx = 66.6, cy = 77.8, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\sand_crawler_1", poly = { {76.6,57.9}, {80.0,58.5}, {79.5,63.9}, {77.5,66.9}, {77.5,71.6}, {78.4,72.9}, {77.5,79.6}, {72.6,80.9}, {69.9,84.9}, {69.7,87.0}, {66.8,87.3}, {65.7,85.6}, {62.6,85.6}, {59.9,90.0}, {57.2,91.0}, {55.7,84.3}, {57.0,80.3}, {57.7,80.3}, {60.4,76.3}, {60.8,72.9}, {66.6,70.6}, {69.3,66.6}, {70.4,61.2} } },
+    },
+    ["Sand Crawler@Westfall"] = {
+        { x1 = 44.2, y1 = 3.9, x2 = 53.8, y2 = 12.5, cx = 48.2, cy = 8.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\sand_crawler_westfall_1", poly = { {45.0,4.7}, {53.0,6.4}, {53.0,10.4}, {45.4,11.7} } },
     },
     ["Sand Skitterer"] = {
         { x1 = 29.7, y1 = 46.7, x2 = 34.4, y2 = 55.6, cx = 32.1, cy = 49.7, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\sand_skitterer_1", poly = { {30.5,47.5}, {33.6,48.8}, {33.0,54.8}, {31.2,54.8} } },
@@ -1568,6 +1574,10 @@ ns.TAME_TEACHER_AREAS = {
     },
     ["Shore Crawler"] = {
         { x1 = 76.5, y1 = 13.6, x2 = 93.0, y2 = 54.0, cx = 87.4, cy = 28.0, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\shore_crawler_forever_1", poly = { {77.5,14.4}, {83.5,16.1}, {85.1,19.7}, {88.0,24.1}, {92.0,24.1}, {91.1,28.8}, {91.1,34.1}, {91.8,35.1}, {92.2,41.8}, {89.3,41.8}, {81.7,53.2}, {78.0,53.2}, {77.3,47.8}, {79.1,47.2}, {82.0,42.8}, {82.2,41.1}, {82.9,41.1}, {85.5,37.1}, {85.5,32.4}, {83.1,27.8}, {83.1,25.1}, {80.4,21.1}, {77.3,19.1} } },
+    },
+    ["Shore Crawler@Westfall"] = {
+        { x1 = 22.8, y1 = 60.7, x2 = 27.3, y2 = 71.4, cx = 25.1, cy = 63.3, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\shore_crawler_westfall_1", poly = { {23.6,61.5}, {26.5,61.9}, {26.5,70.6}, {23.8,69.9} } },
+        { x1 = 26.4, y1 = 74.8, x2 = 38.4, y2 = 92.1, cx = 30.1, cy = 81.5, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\shore_crawler_westfall_2", poly = { {27.2,75.6}, {29.6,75.6}, {36.7,87.0}, {37.6,87.0}, {37.6,91.0}, {34.3,91.3}, {34.3,89.6}, {31.2,84.9}, {27.4,84.6} } },
     },
     ["Shriekling Fledgling"] = {
         { x1 = 47.1, y1 = 62.1, x2 = 54.9, y2 = 72.0, cx = 50.8, cy = 66.4, tex = "Interface\\AddOns\\PetSmart\\Media\\Tame-Elements\\Areas\\shriekling_fledgling_1", poly = { {51.2,62.9}, {54.1,63.2}, {52.6,71.2}, {47.9,68.9}, {48.6,63.5} } },

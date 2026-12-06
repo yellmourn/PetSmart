@@ -292,7 +292,7 @@ ns.TAMEABLE_CREATURES = {
         { name = "Zulian Prowler", level = "60", zone = "Zul'Gurub (Raid)", npc = 15101, speed = "1.6" },
         { name = "Zulian Tiger", level = "60", zone = "Zul'Gurub (Raid)", npc = 11361, tag = "Elite" },
         { name = "Zulian Tiger", level = "60", zone = "Zul'Gurub (Raid)", npc = 166359, tag = "Elite" },
-        { name = "Prowler", level = "?", zone = "Shen'dralas", npc = 255207 },
+        { name = "Prowler", level = "41-43", zone = "Shen'dralas", npc = 255207 },
     },
     ["Crab"] = { -- 30 creatures
         { name = "Pygmy Surf Crawler", level = "5-6", zone = "Durotar", npc = 3106, knows = "Claw 1" },
@@ -328,7 +328,7 @@ ns.TAMEABLE_CREATURES = {
     },
     ["Crocolisk"] = { -- 34 creatures
         { name = "Dreadmaw Crocolisk", level = "9-11", zone = "Durotar", npc = 3110, knows = "Bite 1" },
-        { name = "Corrupted Dreadmaw Crocolisk", level = "11-12", zone = "The Barrens", npc = 3231 },
+        { name = "Corrupted Dreadmaw Crocolisk", level = "11-12", zone = "Southfury River, Durotar", npc = 3231 },
         { name = "Loch Crocolisk", level = "14-15", zone = "Loch Modan", npc = 1693, knows = "Bite 2, Dismember 1" },
         { name = "Daggerfang", level = "15", zone = "The Loch, Loch Modan", npc = 270693, knows = "Bite 2, Dismember 1" },
         { name = "Kackle", level = "15-16", zone = "The Loch, Loch Modan", npc = 210107, tag = "Rare" },

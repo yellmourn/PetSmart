@@ -1907,6 +1907,15 @@ local raw = {
     { name = "Thistle Cub", zone = "Darkshore", fromAreas = true,
       description = "Found in several wide hunting grounds across Darkshore - see the highlighted zones on the map." },
 
+    { name = "Sand Crawler", zone = "Westfall", fromAreas = true, areaKey = "Sand Crawler@Westfall",
+      description = "Found in several wide hunting grounds across Westfall - see the highlighted zones on the map." },
+
+    { name = "Shore Crawler", zone = "Westfall", fromAreas = true, areaKey = "Shore Crawler@Westfall",
+      description = "Found in several wide hunting grounds across Westfall - see the highlighted zones on the map." },
+
+    { name = "Prowler", zone = "Shen'dralas", fromAreas = true, areaKey = "Prowler@Shen'dralas",
+      description = "Found in several wide hunting grounds across Shen'dralas - see the highlighted zones on the map." },
+
     -- No exact point found - zone and flavor text only, no Track button.
     { name = "Ukorsbane", zone = "Durotar", fromAreas = true,
       description = "An elite spider found in Durotar. It drops Ukor's Lost Pack, an item that starts a quest." },
@@ -1938,7 +1947,9 @@ for _, r in ipairs(raw) do
     end
     local areas
     if r.fromAreas then
-        areas = ns.TAME_TEACHER_AREAS and ns.TAME_TEACHER_AREAS[r.name]
+        -- areaKey: a same-named creature in another zone keeps its own
+        -- zones under "Name@Zone" (written by the area tool).
+        areas = ns.TAME_TEACHER_AREAS and ns.TAME_TEACHER_AREAS[r.areaKey or r.name]
         points = nil
         if areas then
             points = {}
