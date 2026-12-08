@@ -575,6 +575,7 @@ ns.PETOPIA_TAME_MOBS = {
             {"Bloodfen Screecher","Raptor","36-37","Dustwallow Marsh"},
             {"Young Jungle Stalker","Raptor","36-37","Stranglethorn Vale"},
             {"Bloodfen Scytheclaw","Raptor","37-38","Dustwallow Marsh"},
+            {"Bloodfen Razormaw","Raptor","39-40","Dustwallow Marsh"},
             {"Jungle Stalker","Raptor","40-41","Stranglethorn Vale"},
             {"Bloodfen Lashtail","Raptor","40-41","Dustwallow Marsh"},
         },

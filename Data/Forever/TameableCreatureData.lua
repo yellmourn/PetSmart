@@ -460,7 +460,7 @@ ns.TAMEABLE_CREATURES = {
         { name = "Young Jungle Stalker", level = "36-37", zone = "Stranglethorn Vale", npc = 854, knows = "Savage Rend 3" },
         { name = "Bloodfen Scytheclaw", level = "37-38", zone = "Dustwallow Marsh", npc = 4355, knows = "Savage Rend 3" },
         { name = "Dart", level = "38", zone = "Dustwallow Marsh", npc = 14232, tag = "Rare" },
-        { name = "Bloodfen Razormaw", level = "39-40", zone = "Dustwallow Marsh", npc = 4356 },
+        { name = "Bloodfen Razormaw", level = "39-40", zone = "Dustwallow Marsh", npc = 4356, knows = "Savage Rend 3" },
         { name = "Bloodfen Lashtail", level = "40-41", zone = "Dustwallow Marsh", npc = 4357, knows = "Savage Rend 3" },
         { name = "Jungle Stalker", level = "40-41", zone = "Stranglethorn Vale", npc = 687, knows = "Savage Rend 3" },
         { name = "Tethis", level = "43", zone = "Stranglethorn Vale", npc = 730, tag = "Elite" },
