@@ -273,8 +273,9 @@ local function Enabled()
     return ns.IsHunter and ns.IsHunter() and not (ns.profile and ns.profile.tameTooltipEnabled == false)
 end
 
--- Adds " (Tameable)" after the family on its own tooltip line, or a new line
--- with "Family (Tameable)" if the tooltip doesn't show the family.
+-- Adds " (Tameable)" after the family on the tooltip line that shows it
+-- ("8 Boar (Tameable)", "Level 8 Boar (Tameable)"). Returns true if it found
+-- that line (or the tag is already there).
 local function MarkFamily(tooltip, unit, familyName)
     local shown = UnitCreatureFamily and UnitCreatureFamily(unit)
     if ns.AnySecret(shown) or type(shown) ~= "string" or shown == "" then shown = nil end
@@ -284,22 +285,59 @@ local function MarkFamily(tooltip, unit, familyName)
         if i > 1 then
             local text = SafeText(fs)
             if text then
-                if text:find(tag, 1, true) then return end
+                if text:find(tag, 1, true) then return true end
+                -- colour codes stripped, so "|cff..8|r Boar" still matches
+                local plain = text:gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", "")
                 for _, fam in ipairs(wanted) do
-                    if fam and (text == fam or text:find("%f[%a]" .. fam:gsub("(%W)", "%%%1") .. "%f[%A]")) then
+                    if fam and (plain == fam or plain:find("%f[%a]" .. fam:gsub("(%W)", "%%%1") .. "%f[%A]")) then
                         fs:SetText(text .. " " .. tag)
-                        return
+                        return true
                     end
                 end
             end
         end
     end
-    tooltip:AddLine((shown or ns.LocFamily(familyName)) .. " " .. tag, 1, 1, 1)
+    return false
+end
+
+-- Bumped each time a unit tooltip is built, so a delayed check from an
+-- older tooltip never touches a newer one.
+local tooltipToken = 0
+
+-- The tame lines for one tooltip. Tooltip addons (TipTac and others) often
+-- rewrite the level/family line just after the game builds the tooltip, so
+-- the tag is checked again one frame later (and put back if it was
+-- overwritten); only if the family line can't be found at all does
+-- "(Tameable)" get a line of its own.
+local function AddTameLines(tooltip, unit, hit, token)
+    local abilities = TT.AbilityText(hit.creature.knows)
+    local found = MarkFamily(tooltip, unit, hit.family)
+    if found and abilities then tooltip:AddLine(abilities, 1, 0.82, 0, true) end
+    if found then tooltip:Show() end
+    local function again()
+        if tooltipToken ~= token or not tooltip:IsShown() then return end
+        if MarkFamily(tooltip, unit, hit.family) then
+            if not found and abilities then tooltip:AddLine(abilities, 1, 0.82, 0, true) end
+        elseif not found then
+            tooltip:AddLine(L["(Tameable)"], 1, 1, 1)
+            if abilities then tooltip:AddLine(abilities, 1, 0.82, 0, true) end
+        end
+        tooltip:Show()
+    end
+    if C_Timer and C_Timer.After then
+        C_Timer.After(0, function() pcall(again) end)
+    elseif not found then
+        tooltip:AddLine(L["(Tameable)"], 1, 1, 1)
+        if abilities then tooltip:AddLine(abilities, 1, 0.82, 0, true) end
+        tooltip:Show()
+    end
 end
 
 local function OnUnitTooltip(tooltip)
     if tooltip ~= GameTooltip then return end
     if not ns.IsHunter or not ns.IsHunter() then return end
+    tooltipToken = tooltipToken + 1
+    local token = tooltipToken
     local ok, _, unit = pcall(tooltip.GetUnit, tooltip)
     if not ok or not unit or ns.AnySecret(unit) then unit = "mouseover" end
     if not UnitExists(unit) then return end
@@ -309,10 +347,7 @@ local function OnUnitTooltip(tooltip)
     -- Beast Lore notes come first, from the game's own lines only.
     pcall(BL.Capture, tooltip, unit, npc, hit and hit.family)
     if not hit or not Enabled() then return end
-    MarkFamily(tooltip, unit, hit.family)
-    local abilities = TT.AbilityText(hit.creature.knows)
-    if abilities then tooltip:AddLine(abilities, 1, 0.82, 0, true) end
-    tooltip:Show()
+    AddTameLines(tooltip, unit, hit, token)
 end
 TT.OnUnitTooltip = OnUnitTooltip
 
