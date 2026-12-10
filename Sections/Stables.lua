@@ -103,6 +103,25 @@ function Stables.ReadStable()
     Stables.Refresh()
 end
 
+-- The pet you have out can't also be in the stable: if the saved list still
+-- shows it there (it was taken out since the last read), clear that slot.
+function Stables.DropActiveFromSlots()
+    if not UnitExists("pet") then return end
+    local s = Stables.Store()
+    if not (s and s.slots) then return end
+    local name = Plain(UnitName("pet"))
+    local family = Plain(UnitCreatureFamily and UnitCreatureFamily("pet"))
+    if not name then return end
+    for i = 1, (s.total or 0) do
+        local slot = s.slots[i]
+        if slot and slot.name == name and (not family or slot.family == family) then
+            s.slots[i] = false
+            Stables.Refresh()
+            return
+        end
+    end
+end
+
 -- Does the active pet know this ability rank (its own spellbook only)?
 local function PetKnowsSpell(spellId)
     if IsSpellKnown then
@@ -234,13 +253,32 @@ end
 
 do
     local f = ns.HunterOnly(CreateFrame("Frame"))
-    for _, e in ipairs({ "PET_STABLE_SHOW", "PET_STABLE_UPDATE", "UNIT_PET", "PET_UI_UPDATE", "UNIT_PET_EXPERIENCE",
-        "UNIT_LEVEL", "PLAYER_ENTERING_WORLD", "SPELLS_CHANGED", "PET_BAR_UPDATE", "PLAYER_LOGOUT" }) do
+    for _, e in ipairs({ "PET_STABLE_SHOW", "PET_STABLE_UPDATE", "PET_STABLE_CLOSED", "UNIT_PET", "PET_UI_UPDATE",
+        "UNIT_PET_EXPERIENCE", "UNIT_LEVEL", "PLAYER_ENTERING_WORLD", "SPELLS_CHANGED", "PET_BAR_UPDATE", "PLAYER_LOGOUT" }) do
         pcall(f.RegisterEvent, f, e) -- not every event exists on every client
+    end
+    -- While the Stable Master window is open, swapping pets updates the
+    -- game's stable list a moment after the event, so read it again shortly
+    -- after (and once more when the window closes).
+    local stableOpen = false
+    local function ReadSoon()
+        pcall(Stables.ReadStable)
+        if C_Timer and C_Timer.After then
+            C_Timer.After(0.3, function() if stableOpen then pcall(Stables.ReadStable) end end)
+            C_Timer.After(1.0, function() if stableOpen then pcall(Stables.ReadStable) end end)
+        end
     end
     f:SetScript("OnEvent", function(_, event, unit)
         if event == "PET_STABLE_SHOW" or event == "PET_STABLE_UPDATE" then
-            pcall(Stables.ReadStable)
+            stableOpen = true
+            ReadSoon()
+            QueueSnapshot()
+        elseif event == "PET_STABLE_CLOSED" then
+            if stableOpen then pcall(Stables.ReadStable) end
+            stableOpen = false
+        elseif event == "UNIT_PET" and unit == "player" then
+            if stableOpen then ReadSoon() end
+            pcall(Stables.DropActiveFromSlots)
             QueueSnapshot()
         elseif event == "PLAYER_LOGOUT" then
             pcall(Stables.SnapshotActivePet)
