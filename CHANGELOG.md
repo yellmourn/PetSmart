@@ -1,5 +1,16 @@
 # PetSmart Changelog
 
+## v1.60.1s
+
+### WoW: Forever pet updates
+- **8 new tameable creatures:** Broodmother Valraxx (Mulgore), plus dungeon/raid beasts in Blackfathom Deeps, Karazhan Crypts and Scarlet Enclave.
+- **Abilities:** Kuroma knows Claw 8, Azzere the Skyblade knows Lightning Breath 3, Bloodfen Razormaw knows Savage Rend 3, and Winterspring Owl no longer lists Claw 7.
+- **Elite tags** fixed for several creatures to match Wowhead.
+- **Mother Fang** is now listed as Elite and removed from the rare list.
+
+### All versions
+- Updated addon description and category.
+
 ## v1.60.1r
 
 ### WoW: Forever pet updates
