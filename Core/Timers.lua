@@ -36,12 +36,16 @@ end
 function T.Scale() return math.max(T.MIN_SCALE, math.min(T.MAX_SCALE, Profile("timerTextScale", 100))) / 100 end
 function T.RedBelow() return math.max(T.MIN_RED, math.min(T.MAX_RED, Profile("timerRedBelow", 5))) end
 
--- "1h", "3m", "45", "7"
+-- "1h", "3m", "45", "10", then tenths under ten seconds ("9.9", "9.8"...
+-- "0.1"), like tullaCTC's tenths-of-seconds display.
 function T.Format(left)
     if not left or left <= 0 then return "" end
     if left >= 3600 then return ("%dh"):format(math.floor(left / 3600 + 0.5)) end
     if left >= 60 then return ("%dm"):format(math.floor(left / 60 + 0.5)) end
-    return ("%d"):format(math.ceil(left - 0.05))
+    if left >= 10 then return ("%d"):format(math.ceil(left)) end
+    local tenths = math.floor(left * 10) / 10
+    if tenths <= 0 then return "" end
+    return ("%.1f"):format(tenths)
 end
 
 -- Writes `left` seconds into a font string: the chosen size (baseSize x the
