@@ -76,10 +76,29 @@ function Stables.ReadStable()
         if ok and type(Plain(n)) == "number" then purchased = n end
     end
     if purchased > total then total = purchased end
-    local slots = {}
-    for i = 0, total do
-        slots[i] = ReadSlot(i) or false
+    -- Clients number the stable differently (some list the current pet at
+    -- 0, some also at 1), so read a little past the end and drop the entry
+    -- that is the pet you have out; what's left are the stabled pets.
+    local current = ReadSlot(0)
+    if not current and UnitExists("pet") then
+        local name = Plain(UnitName("pet"))
+        local family = Plain(UnitCreatureFamily and UnitCreatureFamily("pet"))
+        if name then current = { name = name, family = family } end
     end
+    local stabled, skipped = {}, false
+    for i = 1, total + 1 do
+        local pet = ReadSlot(i)
+        if pet then
+            if not skipped and current and pet.name == current.name
+                and (not current.family or pet.family == current.family) then
+                skipped = true
+            else
+                stabled[#stabled + 1] = pet
+            end
+        end
+    end
+    local slots = {}
+    for i = 1, total do slots[i] = stabled[i] or false end
     s.slots, s.purchased, s.total, s.visited = slots, purchased, total, time()
     Stables.Refresh()
 end
@@ -112,6 +131,11 @@ function Stables.SnapshotActivePet()
     if GetPetExperience then
         local cur, nextXP = GetPetExperience()
         snap.xp, snap.xpMax = Plain(cur), Plain(nextXP)
+        -- Right after a pet is summoned the game can report 0 / 0; keep the
+        -- last good reading instead of calling it max level.
+        if snap.xpMax == 0 and not (snap.level and snap.level >= (Plain(UnitLevel("player")) or 60)) then
+            snap.xp, snap.xpMax = nil, nil
+        end
     end
     if UnitAttackSpeed then snap.speed = Plain((UnitAttackSpeed("pet"))) end
     snap.health = Plain(UnitHealthMax("pet"))
@@ -142,10 +166,45 @@ function Stables.SnapshotActivePet()
             if PetKnowsSpell(r.spellId) then snap.spells[r.spellId] = true end
         end
     end
+    -- Also read the pet's spellbook directly (spell IDs, or names + ranks).
+    pcall(function()
+        local count = HasPetSpells and HasPetSpells()
+        if ns.AnySecret(count) or type(count) ~= "number" then return end
+        local book = BOOKTYPE_PET or "pet"
+        local byId = {}
+        for _, entry in pairs(ns.PET_ABILITIES or {}) do
+            for _, r in ipairs(entry.ranks or {}) do byId[r.spellId] = true end
+        end
+        for i = 1, count do
+            local id
+            if GetSpellBookItemInfo then
+                local _, sid = GetSpellBookItemInfo(i, book)
+                id = Plain(sid)
+            end
+            if id and byId[id] then
+                snap.spells[id] = true
+            elseif GetSpellBookItemName and ns.TameTooltip then
+                local name, sub = GetSpellBookItemName(i, book)
+                name, sub = Plain(name), Plain(sub)
+                local rank = sub and tonumber(sub:match("(%d+)"))
+                if name and rank then
+                    for _, a in ipairs(ns.TameTooltip.ParseKnows(name .. " " .. rank)) do
+                        if a.spellId then snap.spells[a.spellId] = true end
+                    end
+                end
+            end
+        end
+    end)
     -- The icon the stable shows for it, kept from the last visit.
     local old = s.pets[PetKey(name, family)]
     snap.icon = old and old.icon
-    for i = 0, (s.total or 0) do
+    -- Anything the game didn't hand over this time keeps its last value.
+    if old then
+        for _, k in ipairs({ "xp", "xpMax", "speed", "health", "armor", "minDamage", "maxDamage", "ap", "loyalty", "tpTotal", "tpSpent" }) do
+            if snap[k] == nil then snap[k] = old[k] end
+        end
+    end
+    for i = 1, (s.total or 0) do
         local slot = s.slots[i]
         if slot and slot.name == name and slot.family == family and slot.icon then snap.icon = slot.icon end
     end
@@ -281,25 +340,14 @@ function Stables.HideWidgets()
     for _, b in pairs(slotButtons) do b:Hide() end
 end
 
--- The pets to show, in stable order: the active pet first, then each slot.
+-- The stable slots to show, in order (only stabled pets; the pet you have
+-- out is on the Pet page).
 -- Each item: { title, slot = <slot info or nil>, snap = <snapshot or nil>, state = "pet"|"empty"|"locked" }
 local function Items(s)
     local items = {}
     local function snapFor(slot)
         return slot and s.pets[PetKey(slot.name, slot.family)] or nil
     end
-    -- Active pet: live if one is out, otherwise what the stable last showed.
-    local active
-    if UnitExists("pet") then
-        local name = Plain(UnitName("pet"))
-        local family = Plain(UnitCreatureFamily and UnitCreatureFamily("pet"))
-        if name and family then
-            local snap = s.pets[PetKey(name, family)]
-            active = { name = name, family = family, level = Plain(UnitLevel("pet")), icon = snap and snap.icon }
-        end
-    end
-    if not active and s.visited and s.slots[0] then active = s.slots[0] end
-    items[#items + 1] = { title = L["Active"], slot = active or nil, snap = snapFor(active), state = active and "pet" or "empty" }
     local total = s.total or ((type(NUM_PET_STABLE_SLOTS) == "number" and NUM_PET_STABLE_SLOTS) or 2)
     for i = 1, total do
         local slot = s.slots[i]
@@ -337,7 +385,7 @@ local function DrawDetails(ctx, item)
     end
     if snap.xp and snap.xpMax and snap.xpMax > 0 then
         ctx.AddLine(L["Experience: %s / %s  (%d%%)"]:format(Num(snap.xp), Num(snap.xpMax), math.floor(snap.xp / snap.xpMax * 100)), 0.6, 0.8, 1)
-    elseif snap.xpMax == 0 then
+    elseif snap.xpMax == 0 and snap.level and snap.level >= (Plain(UnitLevel("player")) or 60) then
         ctx.AddLine(L["Experience: Max Level"], 0.6, 0.8, 1)
     end
     if snap.speed and snap.speed > 0 then
