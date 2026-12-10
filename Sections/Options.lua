@@ -40,6 +40,7 @@ local function SwitchToProfile(name)
     ApplyIconSize()
     UpdateAbilitiesPanelLockState()
     XP.Apply()
+    if ns.PetAuraBar then ns.PetAuraBar.Apply() end
 
     abilitiesPanel:ClearAllPoints()
     if ns.profile.abilitiesPanelPos then
@@ -312,6 +313,14 @@ ns.Pages.options = function(ctx)
         end
     end
     ctx.AddLine(L["The bar can also be moved by dragging it and resized by dragging its corner."], 0.7, 0.7, 0.7)
+
+    ctx.AddLine(" ", 1, 1, 1)
+    ctx.AddLine(L["Pet Buff Bar"], 1, 0.82, 0)
+    local AB = ns.PetAuraBar
+    AddToggle("Show Pet Buff Bar", "petAuraBarEnabled", function() AB.Update() end)
+    AddToggle("Show Debuffs", "petAuraShowDebuffs", function() AB.Update() end)
+    AddToggle("Lock Bar (Move)", "petAuraBarLocked", function() AB.Update() end)
+    ctx.AddLine(L["Shows your pet's buffs and debuffs (debuffs have a red border). Drag the bar to move it."], 0.7, 0.7, 0.7)
 
     ctx.AddLine(" ", 1, 1, 1)
     ctx.AddLine(L["Minimap"], 1, 0.82, 0)

@@ -88,6 +88,7 @@
 
 <!-- Pet experience bar (its Options sliders live in the Compendium's scroll area) -->
 <Script file="ExperienceBar\ExperienceBar.lua"/>
+<Script file="AuraBar\PetAuraBar.lua"/>
 
 <!-- Map tracking -->
 <Script file="Tracking\MapPins.lua"/>

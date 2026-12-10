@@ -127,6 +127,7 @@ ev:SetScript("OnEvent", function(self, event, arg1)
         ApplyIconSize()
         UpdateAbilitiesPanelLockState()
         XP.Apply()
+        if ns.PetAuraBar then ns.PetAuraBar.Apply() end
 
         -- Restore the Compendium panel's own remembered position/size (it's
         -- a free-floating, resizable window now) before it's ever shown,

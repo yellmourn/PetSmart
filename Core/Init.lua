@@ -41,6 +41,11 @@ local PROFILE_DEFAULTS = {
     xpBarWidth = 280,
     xpBarHeight = 22,
     xpBarPos = nil,
+    -- Pet buff bar (AuraBar\PetAuraBar.lua): shown, debuffs too, locked, position.
+    petAuraBarEnabled = true,
+    petAuraShowDebuffs = true,
+    petAuraBarLocked = false,
+    petAuraBarPos = nil,
     xpBarColor = nil, -- {r, g, b} chosen in Options; nil = the default blue
     showMinimapIcon = true,
     showMinimapRarePin = true,
