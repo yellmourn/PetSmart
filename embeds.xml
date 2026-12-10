@@ -72,6 +72,7 @@
 
 <!-- Shared setup -->
 <Script file="Core\Init.lua"/>
+<Script file="Core\Timers.lua"/>
 
 <!-- Pet feeding -->
 <Script file="Feeding\FoodItems.lua"/>

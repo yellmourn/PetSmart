@@ -52,6 +52,13 @@ local PROFILE_DEFAULTS = {
     petAuraBarGrow = "DOWN",   -- bars: "DOWN" or "UP"
     petAuraIconSize = 24,
     petAuraBarWidth = 170,
+    -- Timers (Core\Timers.lua): "petsmart" = PetSmart's own text, "game" =
+    -- the game's cooldown timer (styled by tullaCTC/OmniCC if installed).
+    eatTimerStyle = "petsmart",
+    petAuraTimerStyle = "petsmart",
+    timerTextScale = 100,  -- percent
+    timerRedBelow = 5,     -- seconds; 0 = never turn red
+    timerEnlargeRed = true,
     xpBarColor = nil, -- {r, g, b} chosen in Options; nil = the default blue
     showMinimapIcon = true,
     showMinimapRarePin = true,

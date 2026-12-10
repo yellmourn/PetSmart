@@ -329,11 +329,64 @@ tinsert(UISpecialFrames, "PetSmartPanel") -- ESC closes it
 local FEED_EFFECT_ID = 1539          -- Feed Pet Effect
 local FEED_EFFECT_FALLBACK = 20      -- seconds, if the game gives no duration
 
+-- Two ways to show it (Options > Timers): the game's own cooldown sweep,
+-- which cooldown-count addons (tullaCTC, OmniCC...) put their numbers on,
+-- or PetSmart's own: a dark veil over the part of the icon that's done
+-- and PetSmart's timer text, which those addons can't touch.
 local eatTimer = CreateFrame("Cooldown", "PetSmartEatTimer", toggle, "CooldownFrameTemplate")
 eatTimer:SetAllPoints(toggle.icon)
 eatTimer:SetDrawEdge(false)
 if eatTimer.SetHideCountdownNumbers then eatTimer:SetHideCountdownNumbers(false) end
 eatTimer:Hide()
+
+local ownTimer = CreateFrame("Frame", nil, toggle)
+ownTimer:SetAllPoints(toggle.icon)
+ownTimer:SetFrameLevel(toggle:GetFrameLevel() + 3)
+ownTimer.veil = ownTimer:CreateTexture(nil, "OVERLAY")
+ownTimer.veil:SetColorTexture(0, 0, 0, 0.6)
+ownTimer.veil:SetPoint("TOPLEFT")
+ownTimer.veil:SetPoint("TOPRIGHT")
+ownTimer.text = ownTimer:CreateFontString(nil, "OVERLAY", "GameFontHighlightLarge")
+ownTimer.text:SetPoint("CENTER", 0, 0)
+ownTimer:Hide()
+local OWN_TEXT_SIZE = 16 -- at 100% Timer Text Size
+local ownStart, ownDuration, ownSince = nil, nil, 0
+
+local function TickOwnTimer()
+    local start, duration = ownStart, ownDuration
+    if not (start and duration and duration > 0) then return end
+    local left = math.max(0, start + duration - GetTime())
+    local h = toggle.icon:GetHeight() or 0
+    ownTimer.veil:SetHeight(math.max(0.01, h * (1 - left / duration)))
+    ns.Timer.Apply(ownTimer.text, left, OWN_TEXT_SIZE)
+end
+ownTimer:SetScript("OnUpdate", function(_, elapsed)
+    ownSince = ownSince + elapsed
+    if ownSince < 0.1 then return end
+    ownSince = 0
+    TickOwnTimer()
+end)
+
+-- Shows the timer for start/duration (nil = hide it) in the chosen style.
+local function ShowEatTimer(start, duration)
+    local useGame = ns.Timer and ns.Timer.UseGame("eatTimerStyle")
+    if start and useGame then
+        ownTimer:Hide()
+        eatTimer:Show()
+        eatTimer:SetCooldown(start, duration)
+    elseif start then
+        eatTimer:SetCooldown(0, 0)
+        eatTimer:Hide()
+        ownStart, ownDuration = start, duration
+        ownTimer:Show()
+        TickOwnTimer()
+    else
+        eatTimer:SetCooldown(0, 0)
+        eatTimer:Hide()
+        ownStart, ownDuration = nil, nil
+        ownTimer:Hide()
+    end
+end
 
 local seenStart -- when the buff was first seen, for clients with no aura durations
 
@@ -393,20 +446,20 @@ local function InCombat()
         or (UnitAffectingCombat and (UnitAffectingCombat("player") or UnitAffectingCombat("pet")))
 end
 
-local shownStart
-local function UpdateEatTimer()
+local shownStart, shownDuration
+-- `restyle` = the timer style changed in Options: redraw a running timer.
+local function UpdateEatTimer(restyle)
+    if restyle == true and shownStart then ShowEatTimer(shownStart, shownDuration) end
     if InCombat() then return end
     local start, duration = FindFeedEffect()
     if start then
         if shownStart ~= start then
-            shownStart = start
-            eatTimer:Show()
-            eatTimer:SetCooldown(start, duration)
+            shownStart, shownDuration = start, duration
+            ShowEatTimer(start, duration)
         end
     elseif shownStart then
-        shownStart, seenStart = nil, nil
-        eatTimer:SetCooldown(0, 0)
-        eatTimer:Hide()
+        shownStart, shownDuration, seenStart = nil, nil, nil
+        ShowEatTimer(nil)
     end
 end
 
@@ -438,7 +491,7 @@ eatEvents:SetScript("OnEvent", function(_, event, unit)
     if (event == "UNIT_PET" or event == "UNIT_SPELLCAST_SUCCEEDED") and unit ~= "player" then return end
     UpdateEatTimer()
     -- The buff can land a moment after the Feed Pet cast; look again shortly.
-    if event == "UNIT_SPELLCAST_SUCCEEDED" and C_Timer then C_Timer.After(0.3, UpdateEatTimer) end
+    if event == "UNIT_SPELLCAST_SUCCEEDED" and C_Timer then C_Timer.After(0.3, function() UpdateEatTimer() end) end
 end)
 -- Safety net for clients that don't send UNIT_AURA for the pet: a cheap
 -- once-a-second look while a pet is out.
@@ -450,6 +503,7 @@ end
 
 -- Exported for the other PetSmart files.
 ns.ApplyIconSize = ApplyIconSize
+ns.UpdateEatTimer = UpdateEatTimer
 ns.GetLoyaltyLabel = GetLoyaltyLabel
 ns.RefreshPanel = RefreshPanel
 

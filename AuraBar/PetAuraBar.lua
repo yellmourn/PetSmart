@@ -8,8 +8,10 @@
 --           right, left or out from its centre as auras come and go.
 --   Bars  - one timer bar per aura (icon, name, time left), stacking
 --           downward or upward.
--- Timers are drawn by PetSmart itself (no Cooldown frames), so cooldown-
--- count addons (tullaCTC, OmniCC...) don't put their own numbers on it.
+-- Timers (Options > Timers): PetSmart's own text by default, which
+-- cooldown-count addons (tullaCTC, OmniCC...) can't change, or the game's
+-- cooldown timer, which those addons style. The game's Cooldown frames are
+-- only created once that option is picked.
 --
 -- Per-profile settings: petAuraBarEnabled, petAuraShowDebuffs,
 -- petAuraBarLocked, petAuraBarPos, petAuraStyle ("icons"/"bars"),
@@ -238,33 +240,61 @@ local function TimeLeft(a)
     return left, math.max(0, math.min(1, left / dur))
 end
 
-local function TimeText(left)
-    if not left or left <= 0 then return "" end
-    if left >= 3600 then return ("%dh"):format(math.floor(left / 3600 + 0.5)) end
-    if left >= 60 then return ("%dm"):format(math.floor(left / 60 + 0.5)) end
-    if left < 10 then return ("%.1f"):format(left) end
-    return ("%d"):format(math.floor(left + 0.5))
+AB.TIME_TEXT_SIZE = 10 -- PetSmart's own timer text at 100% Timer Text Size
+
+local function UseGameTimer()
+    return ns.Timer and ns.Timer.UseGame("petAuraTimerStyle")
 end
-AB.TimeText = TimeText
 
-----------------------------------------------------------------------
--- Drawing
-----------------------------------------------------------------------
-AB.current = {}
+-- The game's cooldown timer on an aura's icon (created the first time it's
+-- needed), and the start time it was last given, by widget.
+local cooldowns, cdStarts = {}, {}
+local function GameCooldown(b)
+    local cd = cooldowns[b]
+    if not cd then
+        cd = CreateFrame("Cooldown", nil, b, "CooldownFrameTemplate")
+        if cd.SetHideCountdownNumbers then cd:SetHideCountdownNumbers(false) end
+        if cd.SetReverse then cd:SetReverse(true) end
+        if cd.SetDrawEdge then cd:SetDrawEdge(false) end
+        cooldowns[b] = cd
+    end
+    cd:ClearAllPoints()
+    cd:SetAllPoints(b.tex)
+    return cd
+end
 
--- Refreshes the timer parts (time text, veil, bar fill) of every shown aura.
+-- Starts (or clears) the game timer on a widget for this aura.
+local function SetGameTimer(b, a)
+    local dur, exp = Plain(a.duration), Plain(a.expires)
+    if UseGameTimer() and dur and exp and dur > 0 then
+        local cd = GameCooldown(b)
+        if cdStarts[b] ~= exp - dur then
+            cdStarts[b] = exp - dur
+            pcall(cd.SetCooldown, cd, exp - dur, dur)
+        end
+        cd:Show()
+    elseif cooldowns[b] then
+        cdStarts[b] = nil
+        cooldowns[b]:Hide()
+    end
+end
+
 local function Tick()
     local size = AB.Size()
     local bars = AB.Style() == "bars"
+    local game = UseGameTimer()
     for i, a in ipairs(AB.current) do
         local b = widgets[i]
         if b and b:IsShown() then
             local left, frac = TimeLeft(a)
             if bars then
                 b.bar:SetValue(frac or 1)
-                b.bar.time:SetText(TimeText(left))
+                if game then b.bar.time:SetText("") else ns.Timer.Apply(b.bar.time, left, AB.TIME_TEXT_SIZE) end
+            elseif game then
+                b.time:SetText("")
+                b.veil:Hide()
             else
-                b.time:SetText(TimeText(left))
+                ns.Timer.Apply(b.time, left, AB.TIME_TEXT_SIZE)
                 if frac and frac < 1 then
                     b.veil:SetHeight(math.max(0.01, size * (1 - frac)))
                     b.veil:Show()
@@ -363,6 +393,7 @@ function AB.Update()
         local count = Plain(a.count)
         b.count:SetText((count and count > 1) and tostring(count) or "")
         if bars then LayoutBar(b, a, i, size, top, width) else LayoutIcon(b, a, i, size, top) end
+        SetGameTimer(b, a)
         b:Show()
     end
     for i = n + 1, #widgets do widgets[i]:Hide() end
@@ -431,7 +462,7 @@ end
 -- Options-page widgets: Size and Bar Width sliders (positioned by hand,
 -- like the experience bar's sliders).
 ----------------------------------------------------------------------
-local function MakeSlider(name, lo, hi, labelFmt, key)
+local function MakeSlider(name, lo, hi, labelFmt, key, onChange)
     local sl = CreateFrame("Slider", name, scrollChild)
     sl:SetOrientation("HORIZONTAL")
     sl:SetHeight(16)
@@ -460,15 +491,22 @@ local function MakeSlider(name, lo, hi, labelFmt, key)
         self.label:SetText(self.labelFmt:format(value))
         if not ns.profile or ns.profile[self.key] == value then return end
         ns.profile[self.key] = value
-        AB.Relayout()
+        if onChange then onChange(value) else AB.Relayout() end
     end)
     sl:Hide()
     return sl
 end
 AB.sizeSlider = MakeSlider("PetSmartAuraSizeSlider", AB.MIN_SIZE, AB.MAX_SIZE, L["Icon Size: %dpx"], "petAuraIconSize")
 AB.widthSlider = MakeSlider("PetSmartAuraWidthSlider", AB.MIN_WIDTH, AB.MAX_WIDTH, L["Bar Width: %dpx"], "petAuraBarWidth")
+-- Timers section (shared by the feed icon and this bar; see Core\Timers.lua).
+AB.timerSizeSlider = MakeSlider("PetSmartTimerSizeSlider", ns.Timer.MIN_SCALE, ns.Timer.MAX_SCALE,
+    L["Timer Text Size: %d%%"], "timerTextScale", function() ns.Timer.Refresh() end)
+AB.timerRedSlider = MakeSlider("PetSmartTimerRedSlider", ns.Timer.MIN_RED, ns.Timer.MAX_RED,
+    L["Turn Red At: %d seconds"], "timerRedBelow", function() ns.Timer.Refresh() end)
 
 function AB.HideOptionWidgets()
     AB.sizeSlider:Hide()
     AB.widthSlider:Hide()
+    AB.timerSizeSlider:Hide()
+    AB.timerRedSlider:Hide()
 end

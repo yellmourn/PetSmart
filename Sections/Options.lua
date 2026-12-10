@@ -362,6 +362,37 @@ ns.Pages.options = function(ctx)
     ctx.AddLine(L["Debuff borders:"] .. " |cff3399ff" .. L["Magic"] .. "|r, |cff9900ff" .. L["Curse"] .. "|r, |cffb89928" .. L["Disease"] .. "|r, |cff009900" .. L["Poison"] .. "|r, |cffcc0000" .. L["Bleed / Physical"] .. "|r", 0.7, 0.7, 0.7)
 
     ctx.AddLine(" ", 1, 1, 1)
+    ctx.AddLine(L["Timers"], 1, 0.82, 0)
+    do
+        local T = ns.Timer
+        local function AddStyle(label, key)
+            local game = T.UseGame(key)
+            local text = L["%s: %s"]:format(L[label], game and L["Game Timer"] or L["PetSmart Timer"])
+            ctx.AddLine(text .. "  |cff999999(" .. L["click to change"] .. ")|r", 0.6, 0.8, 1, function()
+                ns.profile[key] = game and "petsmart" or "game"
+                T.Refresh()
+                ns.RefreshAbilitiesPanel()
+            end)
+        end
+        AddStyle("Feed Icon Timer", "eatTimerStyle")
+        AddStyle("Pet Buff Bar Timer", "petAuraTimerStyle")
+        ctx.AddLine(L["Game Timer lets cooldown text addons (tullaCTC, OmniCC) style it. PetSmart Timer can't be changed by them and uses the settings below."], 0.7, 0.7, 0.7)
+        local sliderHeight = 44
+        for _, sl in ipairs({ ns.PetAuraBar.timerSizeSlider, ns.PetAuraBar.timerRedSlider }) do
+            local val = (sl.key == "timerTextScale") and math.floor(T.Scale() * 100 + 0.5) or T.RedBelow()
+            sl:ClearAllPoints()
+            sl:SetPoint("TOPLEFT", scrollChild, "TOPLEFT", 6, -(ctx.y + 14))
+            sl:SetWidth(math.max(120, ctx.rowWidth - 70))
+            sl:SetValue(val)
+            sl.label:SetText(sl.labelFmt:format(val))
+            sl:Show()
+            ctx.y = ctx.y + sliderHeight + ROW_PADDING
+        end
+        AddToggle("Enlarge When Red", "timerEnlargeRed", function() T.Refresh() end)
+        ctx.AddLine(L["Set Turn Red At to 0 to keep the text white."], 0.7, 0.7, 0.7)
+    end
+
+    ctx.AddLine(" ", 1, 1, 1)
     ctx.AddLine(L["Minimap"], 1, 0.82, 0)
     AddToggle("Show Minimap Icon", "showMinimapIcon", function() ns.UpdateMinimapIconShown() end)
 
