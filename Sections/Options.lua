@@ -319,8 +319,46 @@ ns.Pages.options = function(ctx)
     local AB = ns.PetAuraBar
     AddToggle("Show Pet Buff Bar", "petAuraBarEnabled", function() AB.Update() end)
     AddToggle("Show Debuffs", "petAuraShowDebuffs", function() AB.Update() end)
+    AddToggle("Show \"Pet Buffs\" Header", "petAuraShowHeader", function() AB.Relayout() end)
     AddToggle("Lock Bar (Move)", "petAuraBarLocked", function() AB.Update() end)
-    ctx.AddLine(L["Shows your pet's buffs and debuffs. Drag the bar to move it."], 0.7, 0.7, 0.7)
+    -- Style and growth direction: click to cycle through the choices.
+    local function AddChoice(label, current, choices, onPick)
+        local idx, text = 1, current
+        for i, c in ipairs(choices) do
+            if c[1] == current then idx, text = i, c[2] end
+        end
+        local nextChoice = choices[idx % #choices + 1]
+        ctx.AddLine(L["%s: %s"]:format(L[label], L[text]) .. "  |cff999999(" .. L["click to change"] .. ")|r", 0.6, 0.8, 1, function()
+            onPick(nextChoice[1])
+            AB.Relayout()
+            ns.RefreshAbilitiesPanel()
+        end)
+    end
+    AddChoice("Style", AB.Style(), { { "icons", "Icons" }, { "bars", "Bars" } },
+        function(v) ns.profile.petAuraStyle = v end)
+    if AB.Style() == "bars" then
+        AddChoice("Grow", AB.BarGrow(), { { "DOWN", "Down" }, { "UP", "Up" } },
+            function(v) ns.profile.petAuraBarGrow = v end)
+    else
+        AddChoice("Grow", AB.Grow(), { { "RIGHT", "Right" }, { "LEFT", "Left" }, { "CENTER", "Out from Center" } },
+            function(v) ns.profile.petAuraGrow = v end)
+    end
+    do
+        local sliderHeight = 44
+        local sliders = { AB.sizeSlider }
+        if AB.Style() == "bars" then sliders[2] = AB.widthSlider end
+        for _, sl in ipairs(sliders) do
+            local val = (sl == AB.sizeSlider) and AB.Size() or AB.Width()
+            sl:ClearAllPoints()
+            sl:SetPoint("TOPLEFT", scrollChild, "TOPLEFT", 6, -(ctx.y + 14))
+            sl:SetWidth(math.max(120, ctx.rowWidth - 70))
+            sl:SetValue(val)
+            sl.label:SetText(sl.labelFmt:format(val))
+            sl:Show()
+            ctx.y = ctx.y + sliderHeight + ROW_PADDING
+        end
+    end
+    ctx.AddLine(L["Shows your pet's buffs and debuffs. Drag it to move it while it's unlocked."], 0.7, 0.7, 0.7)
     ctx.AddLine(L["Debuff borders:"] .. " |cff3399ff" .. L["Magic"] .. "|r, |cff9900ff" .. L["Curse"] .. "|r, |cffb89928" .. L["Disease"] .. "|r, |cff009900" .. L["Poison"] .. "|r, |cffcc0000" .. L["Bleed / Physical"] .. "|r", 0.7, 0.7, 0.7)
 
     ctx.AddLine(" ", 1, 1, 1)

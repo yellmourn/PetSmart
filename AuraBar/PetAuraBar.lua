@@ -1,35 +1,61 @@
 --------------------------------------------------------------------------
 -- PetSmart: AuraBar/PetAuraBar.lua
--- A small free-floating bar showing the pet's buffs and debuffs, framed like
+-- A small free-floating display of the pet's buffs and debuffs, framed like
 -- the pet experience bar. Drag it to move (unless locked in Options).
--- Per-profile: petAuraBarEnabled / petAuraShowDebuffs / petAuraBarLocked /
--- petAuraBarPos in PROFILE_DEFAULTS.
+--
+-- Two styles:
+--   Icons - a row of icons with the time left under each; the row grows
+--           right, left or out from its centre as auras come and go.
+--   Bars  - one timer bar per aura (icon, name, time left), stacking
+--           downward or upward.
+-- Timers are drawn by PetSmart itself (no Cooldown frames), so cooldown-
+-- count addons (tullaCTC, OmniCC...) don't put their own numbers on it.
+--
+-- Per-profile settings: petAuraBarEnabled, petAuraShowDebuffs,
+-- petAuraBarLocked, petAuraBarPos, petAuraStyle ("icons"/"bars"),
+-- petAuraGrow ("RIGHT"/"LEFT"/"CENTER"), petAuraBarGrow ("DOWN"/"UP"),
+-- petAuraIconSize, petAuraBarWidth, petAuraShowHeader.
 --------------------------------------------------------------------------
 local addonName, ns = ...
 local L = ns.L
 
 local panelTemplate = ns.panelTemplate
+local scrollChild = ns.scrollChild
 
 local AB = {}
 ns.PetAuraBar = AB
 
-AB.ICON = 24      -- icon size
-AB.GAP = 3        -- space between icons
-AB.PAD = 6        -- space inside the border
-AB.MAX = 32       -- most icons shown (buffs + debuffs)
-AB.EMPTY_W = 120  -- width while there's nothing to show
+AB.GAP = 3          -- space between icons / bars
+AB.PAD = 6          -- space inside the border
+AB.MAX = 32         -- most auras shown (buffs + debuffs)
+AB.EMPTY_W = 120    -- width while there's nothing to show
+AB.HEADER_H = 14    -- room for the "Pet Buffs" header
+AB.MIN_SIZE, AB.MAX_SIZE, AB.DEFAULT_SIZE = 16, 48, 24
+AB.MIN_WIDTH, AB.MAX_WIDTH, AB.DEFAULT_WIDTH = 100, 400, 170
 
 local function Plain(v)
     if v == nil or ns.AnySecret(v) then return nil end
     return v
 end
 
+local function P(key, default)
+    local v = ns.profile and ns.profile[key]
+    if v == nil then return default end
+    return v
+end
+
+function AB.Style() return P("petAuraStyle", "icons") end
+function AB.Grow() return P("petAuraGrow", "RIGHT") end
+function AB.BarGrow() return P("petAuraBarGrow", "DOWN") end
+function AB.Size() return math.max(AB.MIN_SIZE, math.min(AB.MAX_SIZE, P("petAuraIconSize", AB.DEFAULT_SIZE))) end
+function AB.Width() return math.max(AB.MIN_WIDTH, math.min(AB.MAX_WIDTH, P("petAuraBarWidth", AB.DEFAULT_WIDTH))) end
+
 ----------------------------------------------------------------------
 -- Frame
 ----------------------------------------------------------------------
 local f = CreateFrame("Frame", "PetSmartPetAuraBar", UIParent, panelTemplate)
 AB.frame = f
-f:SetSize(AB.EMPTY_W, AB.ICON + AB.PAD * 2)
+f:SetSize(AB.EMPTY_W, AB.DEFAULT_SIZE + AB.PAD * 2)
 f:SetPoint("CENTER", UIParent, "CENTER", 0, -135)
 f:SetFrameStrata("MEDIUM")
 f:SetClampedToScreen(true)
@@ -44,13 +70,35 @@ if f.SetBackdrop then
     f:SetBackdropBorderColor(0.55, 0.45, 0.3, 1)
 end
 f.empty = f:CreateFontString(nil, "OVERLAY", "GameFontDisableSmall")
-f.empty:SetPoint("CENTER")
 f.empty:SetText(L["No pet buffs"])
+f.header = f:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")
+f.header:SetPoint("TOP", f, "TOP", 0, -4)
+f.header:SetText(L["Pet Buffs"])
 
+-- Which point of the frame stays put as it grows: the left edge when
+-- growing right, the right edge when growing left, the middle for centre;
+-- for bars, the top when stacking down and the bottom when stacking up.
+function AB.AnchorPoint()
+    if AB.Style() == "bars" then
+        return AB.BarGrow() == "UP" and "BOTTOM" or "TOP"
+    end
+    local g = AB.Grow()
+    if g == "LEFT" then return "TOPRIGHT" elseif g == "CENTER" then return "TOP" end
+    return "TOPLEFT"
+end
+
+-- Re-anchors the frame on its fixed point (see AnchorPoint) without moving
+-- it, and saves that position.
 function AB.Save()
     if not ns.profile then return end
-    local point, _, relPoint, x, y = f:GetPoint()
-    if point then ns.profile.petAuraBarPos = { point, relPoint, x, y } end
+    local left, right, top, bottom = f:GetLeft(), f:GetRight(), f:GetTop(), f:GetBottom()
+    if not (left and right and top and bottom) then return end
+    local point = AB.AnchorPoint()
+    local x = (point:find("LEFT") and left) or (point:find("RIGHT") and right) or (left + right) / 2
+    local y = (point:find("BOTTOM") and bottom) or top
+    f:ClearAllPoints()
+    f:SetPoint(point, UIParent, "BOTTOMLEFT", x, y)
+    ns.profile.petAuraBarPos = { point, "BOTTOMLEFT", x, y }
 end
 
 f:SetScript("OnDragStart", function(self)
@@ -61,42 +109,49 @@ f:SetScript("OnDragStop", function(self)
     AB.Save()
 end)
 
-local function BarTooltip(owner)
-    GameTooltip:SetOwner(owner, "ANCHOR_TOP")
+-- The display's own tooltip is only a moving hint, so it only shows while
+-- the display can be moved.
+f:SetScript("OnEnter", function(self)
+    if not ns.profile or ns.profile.petAuraBarLocked then return end
+    GameTooltip:SetOwner(self, "ANCHOR_TOP")
     GameTooltip:SetText(L["Pet Buffs"], 1, 0.82, 0)
-    if ns.profile and not ns.profile.petAuraBarLocked then
-        GameTooltip:AddLine(L["Drag to move."], 0.6, 0.8, 1)
-    end
+    GameTooltip:AddLine(L["Drag to move."], 0.6, 0.8, 1)
     GameTooltip:Show()
-end
-f:SetScript("OnEnter", BarTooltip)
+end)
 f:SetScript("OnLeave", function() GameTooltip:Hide() end)
 
--- Icon buttons, created as needed.
-local icons = {}
-local function Icon(i)
-    if icons[i] then return icons[i] end
+----------------------------------------------------------------------
+-- Aura widgets (one per aura; each has both an icon look and a bar look)
+----------------------------------------------------------------------
+local widgets = {}
+local function Widget(i)
+    if widgets[i] then return widgets[i] end
     local b = CreateFrame("Button", nil, f)
-    b:SetSize(AB.ICON, AB.ICON)
+    b.border = b:CreateTexture(nil, "BACKGROUND")
     b.tex = b:CreateTexture(nil, "ARTWORK")
-    b.tex:SetAllPoints()
     b.tex:SetTexCoord(0.07, 0.93, 0.07, 0.93)
-    b.border = b:CreateTexture(nil, "OVERLAY")
-    b.border:SetPoint("TOPLEFT", -1, 1)
-    b.border:SetPoint("BOTTOMRIGHT", 1, -1)
-    b.border:SetColorTexture(0.8, 0.1, 0.1, 1)
-    b.border:SetDrawLayer("BACKGROUND")
-    b.cd = CreateFrame("Cooldown", nil, b, "CooldownFrameTemplate")
-    b.cd:SetAllPoints()
-    if b.cd.SetHideCountdownNumbers then b.cd:SetHideCountdownNumbers(true) end
-    if b.cd.SetReverse then b.cd:SetReverse(true) end
+    -- Icon look: a dark veil over the part of the icon whose time has run out.
+    b.veil = b:CreateTexture(nil, "OVERLAY")
+    b.veil:SetColorTexture(0, 0, 0, 0.55)
     b.count = b:CreateFontString(nil, "OVERLAY", "NumberFontNormalSmall")
-    b.count:SetPoint("BOTTOMRIGHT", 2, -1)
     b.time = b:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
-    b.time:SetPoint("TOP", b, "BOTTOM", 0, -1)
+    -- Bar look: a status bar beside the icon with the name and time on it.
+    b.bar = CreateFrame("StatusBar", nil, b)
+    b.bar:SetStatusBarTexture("Interface\\TargetingFrame\\UI-StatusBar")
+    b.bar:SetMinMaxValues(0, 1)
+    b.bar.bg = b.bar:CreateTexture(nil, "BACKGROUND")
+    b.bar.bg:SetAllPoints()
+    b.bar.bg:SetColorTexture(0, 0, 0, 0.5)
+    b.bar.time = b.bar:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
+    b.bar.time:SetPoint("RIGHT", -4, 0)
+    b.bar.name = b.bar:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
+    b.bar.name:SetPoint("LEFT", 4, 0)
+    b.bar.name:SetPoint("RIGHT", b.bar.time, "LEFT", -4, 0)
+    b.bar.name:SetJustifyH("LEFT")
+    b.bar.name:SetWordWrap(false)
     b:EnableMouse(true)
     b:RegisterForDrag("LeftButton")
-    -- Dragging an icon moves the whole bar.
+    -- Dragging an aura moves the whole display.
     b:SetScript("OnDragStart", function() f:GetScript("OnDragStart")(f) end)
     b:SetScript("OnDragStop", function() f:GetScript("OnDragStop")(f) end)
     b:SetScript("OnEnter", function(self)
@@ -111,26 +166,26 @@ local function Icon(i)
         GameTooltip:Show()
     end)
     b:SetScript("OnLeave", function() GameTooltip:Hide() end)
-    icons[i] = b
+    widgets[i] = b
     return b
 end
 
 ----------------------------------------------------------------------
 -- Reading the pet's auras
 ----------------------------------------------------------------------
--- One aura: { name, icon, count, duration, expires, index, filter }, or nil.
+-- One aura: { name, icon, count, duration, expires, index, filter, kind }, or nil.
 local function ReadAura(index, filter)
     if C_UnitAuras and C_UnitAuras.GetAuraDataByIndex then
         local ok, a = pcall(C_UnitAuras.GetAuraDataByIndex, "pet", index, filter)
-        if not ok then return nil end
-        if type(a) ~= "table" then return nil end
+        if not ok or type(a) ~= "table" then return nil end
         return { name = a.name, icon = a.icon, count = a.applications, duration = a.duration,
             expires = a.expirationTime, index = index, filter = filter, kind = a.dispelName }
     end
     if UnitAura then
         local ok, name, icon, count, kind, duration, expires = pcall(UnitAura, "pet", index, filter)
         if not ok or not name then return nil end
-        return { name = name, icon = icon, count = count, duration = duration, expires = expires, index = index, filter = filter, kind = kind }
+        return { name = name, icon = icon, count = count, duration = duration, expires = expires,
+            index = index, filter = filter, kind = kind }
     end
     return nil
 end
@@ -150,8 +205,8 @@ function AB.Read()
     return list
 end
 
--- Debuff border colours by type, the same colours the game's own debuff
--- frames use: Magic blue, Curse purple, Disease mustard brown, Poison green, and
+-- Debuff colours by type, the same colours the game's own debuff frames
+-- use: Magic blue, Curse purple, Disease mustard brown, Poison green, and
 -- red for everything else (bleeds and physical effects).
 AB.DEBUFF_COLORS = {
     Magic   = { 0.20, 0.60, 1.00 },
@@ -161,6 +216,8 @@ AB.DEBUFF_COLORS = {
     Bleed   = { 0.80, 0.00, 0.00 },
     none    = { 0.80, 0.00, 0.00 },
 }
+AB.BUFF_COLOR = { 0.25, 0.65, 0.35 }
+
 function AB.DebuffColor(kind)
     kind = Plain(kind)
     if type(kind) ~= "string" or kind == "" then kind = "none" end
@@ -172,20 +229,109 @@ function AB.DebuffColor(kind)
     return c or AB.DEBUFF_COLORS.none
 end
 
-local function TimeText(a)
+-- Seconds left and the fraction of the duration left, or nil for an aura
+-- with no timer (or one the game keeps hidden).
+local function TimeLeft(a)
     local dur, exp = Plain(a.duration), Plain(a.expires)
-    if not (dur and exp) or dur <= 0 then return "" end
-    local left = exp - GetTime()
-    if left <= 0 then return "" end
+    if not (dur and exp) or dur <= 0 then return nil end
+    local left = math.max(0, exp - GetTime())
+    return left, math.max(0, math.min(1, left / dur))
+end
+
+local function TimeText(left)
+    if not left or left <= 0 then return "" end
     if left >= 3600 then return ("%dh"):format(math.floor(left / 3600 + 0.5)) end
     if left >= 60 then return ("%dm"):format(math.floor(left / 60 + 0.5)) end
+    if left < 10 then return ("%.1f"):format(left) end
     return ("%d"):format(math.floor(left + 0.5))
 end
+AB.TimeText = TimeText
 
 ----------------------------------------------------------------------
 -- Drawing
 ----------------------------------------------------------------------
 AB.current = {}
+
+-- Refreshes the timer parts (time text, veil, bar fill) of every shown aura.
+local function Tick()
+    local size = AB.Size()
+    local bars = AB.Style() == "bars"
+    for i, a in ipairs(AB.current) do
+        local b = widgets[i]
+        if b and b:IsShown() then
+            local left, frac = TimeLeft(a)
+            if bars then
+                b.bar:SetValue(frac or 1)
+                b.bar.time:SetText(TimeText(left))
+            else
+                b.time:SetText(TimeText(left))
+                if frac and frac < 1 then
+                    b.veil:SetHeight(math.max(0.01, size * (1 - frac)))
+                    b.veil:Show()
+                else
+                    b.veil:Hide()
+                end
+            end
+        end
+    end
+end
+
+local function LayoutIcon(b, a, i, size, top)
+    b:SetSize(size, size)
+    b.bar:Hide()
+    b.tex:ClearAllPoints()
+    b.tex:SetAllPoints()
+    b.border:ClearAllPoints()
+    b.border:SetPoint("TOPLEFT", -1, 1)
+    b.border:SetPoint("BOTTOMRIGHT", 1, -1)
+    b.veil:ClearAllPoints()
+    b.veil:SetPoint("TOPLEFT")
+    b.veil:SetPoint("TOPRIGHT")
+    b.count:ClearAllPoints()
+    b.count:SetPoint("BOTTOMRIGHT", 2, -1)
+    b.time:ClearAllPoints()
+    b.time:SetPoint("TOP", b, "BOTTOM", 0, -1)
+    b.time:Show()
+    -- Icons fill from the fixed side: right-growing rows start at the left,
+    -- left-growing rows at the right; centred rows are laid out left to right
+    -- and the whole display stays centred on its saved spot.
+    local step = size + AB.GAP
+    b:ClearAllPoints()
+    if AB.Grow() == "LEFT" then
+        b:SetPoint("TOPRIGHT", f, "TOPRIGHT", -(AB.PAD + (i - 1) * step), -top)
+    else
+        b:SetPoint("TOPLEFT", f, "TOPLEFT", AB.PAD + (i - 1) * step, -top)
+    end
+end
+
+local function LayoutBar(b, a, i, size, top, width)
+    b:SetSize(width, size)
+    b.time:Hide()
+    b.veil:Hide()
+    b.tex:ClearAllPoints()
+    b.tex:SetPoint("TOPLEFT")
+    b.tex:SetSize(size, size)
+    b.border:ClearAllPoints()
+    b.border:SetPoint("TOPLEFT", b.tex, "TOPLEFT", -1, 1)
+    b.border:SetPoint("BOTTOMRIGHT", b.tex, "BOTTOMRIGHT", 1, -1)
+    b.count:ClearAllPoints()
+    b.count:SetPoint("BOTTOMRIGHT", b.tex, "BOTTOMRIGHT", 2, -1)
+    b.bar:ClearAllPoints()
+    b.bar:SetPoint("TOPLEFT", b.tex, "TOPRIGHT", 2, 0)
+    b.bar:SetPoint("BOTTOMRIGHT", b, "BOTTOMRIGHT", 0, 0)
+    local c = (a.filter == "HARMFUL") and AB.DebuffColor(a.kind) or AB.BUFF_COLOR
+    b.bar:SetStatusBarColor(c[1], c[2], c[3])
+    b.bar.name:SetText(Plain(a.name) or "")
+    b.bar:Show()
+    -- Stacking down: first aura at the top; stacking up: first at the bottom.
+    local step = size + AB.GAP
+    b:ClearAllPoints()
+    if AB.BarGrow() == "UP" then
+        b:SetPoint("BOTTOMLEFT", f, "BOTTOMLEFT", AB.PAD, AB.PAD + (i - 1) * step)
+    else
+        b:SetPoint("TOPLEFT", f, "TOPLEFT", AB.PAD, -(top + (i - 1) * step))
+    end
+end
 
 function AB.Update()
     if not ns.profile then return end
@@ -197,9 +343,15 @@ function AB.Update()
     local list = AB.Read()
     AB.current = list
     local n = #list
+    local size, width = AB.Size(), AB.Width()
+    local bars = AB.Style() == "bars"
+    local showHeader = ns.profile.petAuraShowHeader == true
+    f.header:SetShown(showHeader)
+    local top = AB.PAD + (showHeader and AB.HEADER_H or 0)
+
     for i, a in ipairs(list) do
-        local b = Icon(i)
-        b.index, b.filter, b.name, b.aura = a.index, a.filter, Plain(a.name), a
+        local b = Widget(i)
+        b.index, b.filter, b.name = a.index, a.filter, Plain(a.name)
         pcall(b.tex.SetTexture, b.tex, a.icon)
         if a.filter == "HARMFUL" then
             local c = AB.DebuffColor(a.kind)
@@ -210,23 +362,30 @@ function AB.Update()
         end
         local count = Plain(a.count)
         b.count:SetText((count and count > 1) and tostring(count) or "")
-        local dur, exp = Plain(a.duration), Plain(a.expires)
-        if dur and exp and dur > 0 then
-            pcall(b.cd.SetCooldown, b.cd, exp - dur, dur)
-            b.cd:Show()
-        else
-            b.cd:Hide()
-        end
-        b.time:SetText(TimeText(a))
-        b:ClearAllPoints()
-        b:SetPoint("TOPLEFT", f, "TOPLEFT", AB.PAD + (i - 1) * (AB.ICON + AB.GAP), -AB.PAD)
+        if bars then LayoutBar(b, a, i, size, top, width) else LayoutIcon(b, a, i, size, top) end
         b:Show()
     end
-    for i = n + 1, #icons do icons[i]:Hide() end
+    for i = n + 1, #widgets do widgets[i]:Hide() end
+
+    -- Size of the whole display.
+    local w, h
+    if n == 0 then
+        w, h = bars and (width + AB.PAD * 2) or AB.EMPTY_W, size + AB.PAD * 2
+    elseif bars then
+        w, h = width + AB.PAD * 2, n * size + (n - 1) * AB.GAP + AB.PAD * 2
+    else
+        w = AB.PAD * 2 + n * size + (n - 1) * AB.GAP
+        h = size + AB.PAD * 2 + 12 -- room under the icons for their time left
+    end
+    if showHeader then
+        h = h + AB.HEADER_H
+        w = math.max(w, (f.header:GetStringWidth() or 50) + AB.PAD * 2)
+    end
+    f.empty:ClearAllPoints()
+    f.empty:SetPoint("CENTER", f, "CENTER", 0, showHeader and -AB.HEADER_H / 2 or 0)
     f.empty:SetShown(n == 0)
-    local w = (n == 0) and AB.EMPTY_W or (AB.PAD * 2 + n * AB.ICON + (n - 1) * AB.GAP)
-    -- Room under the icons for their time left.
-    f:SetSize(w, AB.ICON + AB.PAD * 2 + ((n > 0) and 10 or 0))
+    f:SetSize(w, h)
+    Tick()
     f:Show()
 end
 
@@ -242,6 +401,13 @@ function AB.Apply()
     AB.Update()
 end
 
+-- A layout setting changed: keep the display where it is, re-anchored on
+-- the side that now stays put, then redraw.
+function AB.Relayout()
+    AB.Save()
+    AB.Update()
+end
+
 do
     local evf = ns.HunterOnly(CreateFrame("Frame"))
     for _, e in ipairs({ "UNIT_AURA", "UNIT_PET", "PET_UI_UPDATE", "PET_BAR_UPDATE", "PLAYER_ENTERING_WORLD" }) do
@@ -251,15 +417,58 @@ do
         if event == "UNIT_AURA" and unit ~= "pet" then return end
         AB.Update()
     end)
-    -- Time-left text ticks down twice a second while the bar is shown.
+    -- Timers tick ten times a second while the display is shown.
     local since = 0
     f:SetScript("OnUpdate", function(_, elapsed)
         since = since + elapsed
-        if since < 0.5 then return end
+        if since < 0.1 then return end
         since = 0
-        for i, a in ipairs(AB.current) do
-            local b = icons[i]
-            if b and b:IsShown() then b.time:SetText(TimeText(a)) end
-        end
+        Tick()
     end)
+end
+
+----------------------------------------------------------------------
+-- Options-page widgets: Size and Bar Width sliders (positioned by hand,
+-- like the experience bar's sliders).
+----------------------------------------------------------------------
+local function MakeSlider(name, lo, hi, labelFmt, key)
+    local sl = CreateFrame("Slider", name, scrollChild)
+    sl:SetOrientation("HORIZONTAL")
+    sl:SetHeight(16)
+    sl:SetHitRectInsets(0, 0, -8, -8)
+    sl:SetMinMaxValues(lo, hi)
+    sl:SetValueStep(1)
+    if sl.SetObeyStepOnDrag then sl:SetObeyStepOnDrag(true) end
+    sl:SetThumbTexture("Interface\\Buttons\\UI-SliderBar-Button-Horizontal")
+    sl:GetThumbTexture():SetSize(24, 24)
+    local track = sl:CreateTexture(nil, "BACKGROUND")
+    track:SetColorTexture(0, 0, 0, 0.6)
+    track:SetPoint("TOPLEFT", 0, -5)
+    track:SetPoint("BOTTOMRIGHT", 0, 5)
+    sl.label = sl:CreateFontString(nil, "OVERLAY", "GameFontHighlight")
+    sl.label:SetPoint("BOTTOMLEFT", sl, "TOPLEFT", 0, 2)
+    sl.label:SetJustifyH("LEFT")
+    sl.low = sl:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
+    sl.low:SetPoint("TOPLEFT", sl, "BOTTOMLEFT", 0, -1)
+    sl.low:SetText(tostring(lo))
+    sl.high = sl:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
+    sl.high:SetPoint("TOPRIGHT", sl, "BOTTOMRIGHT", 0, -1)
+    sl.high:SetText(tostring(hi))
+    sl.labelFmt, sl.key = labelFmt, key
+    sl:SetScript("OnValueChanged", function(self, value)
+        value = math.floor(value + 0.5)
+        self.label:SetText(self.labelFmt:format(value))
+        if not ns.profile or ns.profile[self.key] == value then return end
+        ns.profile[self.key] = value
+        AB.Relayout()
+    end)
+    sl:Hide()
+    return sl
+end
+AB.sizeSlider = MakeSlider("PetSmartAuraSizeSlider", AB.MIN_SIZE, AB.MAX_SIZE, L["Icon Size: %dpx"], "petAuraIconSize")
+AB.widthSlider = MakeSlider("PetSmartAuraWidthSlider", AB.MIN_WIDTH, AB.MAX_WIDTH, L["Bar Width: %dpx"], "petAuraBarWidth")
+
+function AB.HideOptionWidgets()
+    AB.sizeSlider:Hide()
+    AB.widthSlider:Hide()
 end

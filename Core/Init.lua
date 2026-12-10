@@ -46,6 +46,12 @@ local PROFILE_DEFAULTS = {
     petAuraShowDebuffs = true,
     petAuraBarLocked = false,
     petAuraBarPos = nil,
+    petAuraShowHeader = false,
+    petAuraStyle = "icons",    -- "icons" or "bars"
+    petAuraGrow = "RIGHT",     -- icons: "RIGHT", "LEFT" or "CENTER"
+    petAuraBarGrow = "DOWN",   -- bars: "DOWN" or "UP"
+    petAuraIconSize = 24,
+    petAuraBarWidth = 170,
     xpBarColor = nil, -- {r, g, b} chosen in Options; nil = the default blue
     showMinimapIcon = true,
     showMinimapRarePin = true,
