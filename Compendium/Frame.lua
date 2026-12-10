@@ -46,6 +46,8 @@ local LAYOUT = {
     BANNER_ALPHA = 0.70, -- faded backdrop, but stronger than the section watermarks
     BACK_TEXTURE = "Interface\\AddOns\\PetSmart\\Media\\UI-Elements\\BackButton",
     BACK_SIZE = 26,
+    CLOSE_TEXTURE = "Interface\\AddOns\\PetSmart\\Media\\UI-Elements\\CloseButton",
+    CLOSE_SIZE = 20, -- about the size of Blizzard's own window close buttons
     BACK_ROW_GAP = 0, -- pet Learned/Unlearned lists: gap between the "Unlearned" link and the back icon below it
     -- Track/Untrack toggle: a trail of paw prints. Gold with a faint glow
     -- while tracked, plain grey while not.
@@ -148,6 +150,35 @@ do
     logoTexture:SetTexCoord(0, 1, 0, LAYOUT.LOGO_TEX_BOTTOM)
     logoTexture:SetPoint("CENTER", 0, 0)
     logoTexture:SetSize(math.floor(LAYOUT.LOGO_DISPLAY_HEIGHT * LAYOUT.LOGO_ASPECT), LAYOUT.LOGO_DISPLAY_HEIGHT)
+
+    -- Close button (the crossed-bones X), in the banner's top-right corner,
+    -- just inside its border. Hovering brightens it and shows a "Close" tooltip.
+    local closeBtn = CreateFrame("Button", "PetSmartCloseButton", logoBar)
+    closeBtn:SetSize(LAYOUT.CLOSE_SIZE, LAYOUT.CLOSE_SIZE)
+    closeBtn:SetPoint("TOPRIGHT", logoBar, "TOPRIGHT", -5, -5)
+    closeBtn:SetFrameLevel(frameBorder:GetFrameLevel() + 5)
+    closeBtn:SetNormalTexture(LAYOUT.CLOSE_TEXTURE)
+    closeBtn:SetPushedTexture(LAYOUT.CLOSE_TEXTURE)
+    local pushed = closeBtn:GetPushedTexture()
+    if pushed then
+        -- Nudge it down-right a pixel while held, like a pressed button.
+        pushed:ClearAllPoints()
+        pushed:SetPoint("TOPLEFT", 1, -1)
+        pushed:SetPoint("BOTTOMRIGHT", 1, -1)
+    end
+    local glow = closeBtn:CreateTexture(nil, "HIGHLIGHT")
+    glow:SetAllPoints()
+    glow:SetTexture(LAYOUT.CLOSE_TEXTURE)
+    glow:SetBlendMode("ADD")
+    glow:SetAlpha(0.35)
+    closeBtn:RegisterForClicks("LeftButtonUp")
+    closeBtn:SetScript("OnClick", function() abilitiesPanel:Hide() end)
+    closeBtn:SetScript("OnEnter", function(self)
+        GameTooltip:SetOwner(self, "ANCHOR_LEFT")
+        GameTooltip:SetText(CLOSE or L["Close"], 1, 1, 1)
+        GameTooltip:Show()
+    end)
+    closeBtn:SetScript("OnLeave", function() GameTooltip:Hide() end)
 
 end
 

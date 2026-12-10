@@ -236,7 +236,6 @@ abilitiesPanel:SetScript("OnShow", function()
     if not VALID_LAST_SECTION[mode] or (mode == "pet" and not UnitExists("pet")) then mode = "index" end
     SetAbilitiesMode(mode)
 end)
--- Deliberately NOT added to UISpecialFrames - Esc no longer closes this
--- panel (unlike the food panel below, which keeps that behavior). It's a
--- free-floating window now, and the icon's right-click is the one and
--- only way to close it.
+-- Esc closes the Compendium (like other windows), as do the X button in
+-- the banner's top-right corner and the icon's right-click.
+tinsert(UISpecialFrames, "PetSmartAbilitiesPanel")
