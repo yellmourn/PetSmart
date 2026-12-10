@@ -1932,6 +1932,9 @@ local raw = {
       description = "A gorilla found somewhere in the southeastern reaches of Un'Goro Crater, among the other gorillas there." },
     { name = "Spot", zone = "Dustwallow Marsh", fromAreas = true,
       description = "Theramore Isle's own dog, kept behind the barracks on the island's west side - not out in the marsh proper." },
+    { name = "Broodmother Valraxx", zone = "Mulgore", fromAreas = true,
+      description = "Found in several wide hunting grounds across Mulgore - see the highlighted zones on the map." },
+
     { name = "Aku'mai Fisher", zone = "Blackfathom Deeps", dungeon = true,
       description = "A turtle found inside the Blackfathom Deeps dungeon, so it can't be tracked on the world map." },
     { name = "Deviate Crocolisk", zone = "Wailing Caverns", dungeon = true,
