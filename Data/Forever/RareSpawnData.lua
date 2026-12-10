@@ -208,7 +208,7 @@ local raw = {
     { name = "Rak'Shiri", family = "Cat", level = "57", zone = "Winterspring",
       x = 35.0, y = 40.0, -- approximate (Frostsaber Rock)
       description = "A rare aqua-colored frostsaber found at Frostsaber Rock in Winterspring, famed in lore as the quarry of a rivalry between Hemet Nesingwary and Shado 'Fitz' Farstrider." },
-    { name = "Humar The Pridelord", family = "Cat", level = "23", zone = "The Barrens",
+    { name = "Humar The Pridelord", family = "Cat", level = "23 Elite", zone = "The Barrens",
       x = 62.0, y = 33.0,
       description = "A distinctive black lion resting in the shade of a large tree northwest of Ratchet." },
     { name = "The Rake", family = "Cat", level = "10", zone = "Mulgore",
@@ -253,7 +253,7 @@ local raw = {
       description = "A rare crocolisk found in the water towards the southern end of the Loch in Loch Modan, around 54, 55." },
 
     -- Foxes
-    { name = "Slydris", family = "Fox", level = "6", zone = "Zephras Isle",
+    { name = "Slydris", family = "Fox", level = "6 Elite", zone = "Zephras Isle",
       x = 51.0, y = 51.0,
       description = "A rare fox skulking the floating terraces of Zephras Isle, rarely seen for long before it slips away again." },
 
@@ -306,7 +306,7 @@ local raw = {
     { name = "Krellack", family = "Scorpid", level = "56", zone = "Silithus",
       x = 45.0, y = 45.0, -- approximate
       description = "A rare scorpid found in Silithus, with a Fatal Sting that only triggers when it is badly wounded." },
-    { name = "Vile Sting", family = "Scorpid", level = "35", zone = "Thousand Needles",
+    { name = "Vile Sting", family = "Scorpid", level = "35 Elite", zone = "Thousand Needles",
       x = 65.0, y = 25.0, -- approximate (above Highperch)
       description = "A rare scorpid roaming the heights above Highperch in Thousand Needles." },
     { name = "Clack the Reaver", family = "Scorpid", level = "53", zone = "Blasted Lands",
