@@ -509,6 +509,7 @@ ns.Pages.tamedetail = function(ctx)
         elseif pointCount > 1 then
             ctx.AddLine(L["Tracking this pet pins every known spawn area at once (one pin per area it's known to appear in, not every individual sighting), regardless of your Multi-Tracking setting."], 0.6, 0.6, 0.6)
         end
+        if ns.BeastLore then ns.BeastLore.AddToPage(ctx, creature and creature.npc, mob.name) end
         ns.DressingRoom.Show(mob.name, creature and creature.npc)
     end
 end

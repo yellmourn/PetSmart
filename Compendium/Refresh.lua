@@ -29,6 +29,7 @@ local tabIndexLink = ns.tabIndexLink
 local tabLearned = ns.tabLearned
 local tabUnlearned = ns.tabUnlearned
 local trainingBgTexture = ns.trainingBgTexture
+local stablesBgTexture = ns.stablesBgTexture
 local XP = ns.XP
 
 ns.Pages = ns.Pages or {}
@@ -87,6 +88,8 @@ ns.RefreshAbilitiesPanel = function()
     abilitiesBgTexture:SetShown(ns.SectionForMode(ns.abilitiesMode) == "abilities")
     -- Elf-and-lion watermark: General Training Info only.
     trainingBgTexture:SetShown(ns.abilitiesMode == "training")
+    -- Stable medallion: the Stables page and ability pages opened from it.
+    stablesBgTexture:SetShown(ns.SectionForMode(ns.abilitiesMode) == "stables")
     -- Seated black lion: the pet page and its Learned/Unlearned lists.
     PetPage.bg:SetShown(inPetSection)
 
@@ -155,6 +158,7 @@ ns.RefreshAbilitiesPanel = function()
     -- Pet Index search box: shown only on the Pet Index itself.
     if ns.PetSearch and ns.abilitiesMode ~= "types" then ns.PetSearch:Hide() end
     if PetPage.HideWidgets then PetPage.HideWidgets() end
+    if ns.Stables and ns.Stables.HideWidgets then ns.Stables.HideWidgets() end
     -- 3D model viewer: only the rare and tame-creature pages show it.
     if ns.DressingRoom then ns.DressingRoom.Hide() end
 

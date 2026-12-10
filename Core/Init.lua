@@ -31,6 +31,7 @@ local PROFILE_DEFAULTS = {
     tooltipShowName = true,
     tooltipShowLoyalty = true,
     tooltipShowHappiness = true,
+    tameTooltipEnabled = true, -- "(Tameable)" and known abilities on creature tooltips
     iconSize = 40,
     iconLocked = false, -- feed icon can't be shift-dragged while on
     -- Pet experience bar (separate movable/resizable element).

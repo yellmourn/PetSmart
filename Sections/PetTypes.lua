@@ -389,5 +389,6 @@ ns.Pages.creaturedetail = function(ctx)
         ctx.AddLine(" ", 1, 1, 1)
         ctx.AddLine(ns.LocText(desc), 0.9, 1, 0.9)
     end
+    if ns.BeastLore then ns.BeastLore.AddToPage(ctx, c.npc, c.name) end
     ns.DressingRoom.Show(c.name, c.npc)
 end

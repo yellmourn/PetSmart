@@ -23,6 +23,7 @@ local SECTIONS = {
     -- Current pet: only shown while a pet is out (see LayoutNavIcons);
     -- its tooltip and page title are the pet's own name.
     { key = "pet",       label = "Pet",                   root = "pet",      art = SECTION_ART.pet, needsPet = true },
+    { key = "stables",   label = "Stables",               root = "stables",  art = SECTION_ART.stables },
     { key = "abilities", label = "Abilities Index",       root = "index",    art = SECTION_ART.abilities },
     { key = "types",     label = "Pet Index",             root = "types",    art = SECTION_ART.types },
     { key = "spawns",    label = "Rare Index",            root = "spawns",   art = SECTION_ART.spawns },
@@ -31,6 +32,7 @@ local SECTIONS = {
 }
 local SECTION_BY_MODE = {
     pet = "pet", learned = "pet", unlearned = "pet",
+    stables = "stables",
     index = "abilities", detail = "abilities", tamedetail = "abilities",
     training = "training",
     types = "types", typedetail = "types", creaturedetail = "types",
@@ -45,6 +47,9 @@ local function SectionForMode(mode)
     if (mode == "detail" or mode == "tamedetail") and ns.detailReturnMode == "unlearned" then
         return "pet"
     end
+    if (mode == "detail" or mode == "tamedetail") and ns.detailReturnMode == "stables" then
+        return "stables"
+    end
     return SECTION_BY_MODE[mode] or "abilities"
 end
 
@@ -52,7 +57,7 @@ end
 -- icon column is the way out. (Learned/Unlearned are sub-pages of the
 -- pet page now, so they get a back icon to it.)
 local TOP_LEVEL_MODES = {
-    pet = true, index = true,
+    pet = true, stables = true, index = true,
     training = true, types = true, spawns = true, options = true,
 }
 local VALID_LAST_SECTION = {}

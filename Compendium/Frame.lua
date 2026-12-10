@@ -63,7 +63,7 @@ local LAYOUT = {
     COLUMN_GAP = 4,
     CONTENT_WIDTH = 455,   -- same body width the old single panel had
     CONTENT_HEIGHT = 470,
-    ABILITIES_PANEL_MIN_WIDTH = 500, ABILITIES_PANEL_MIN_HEIGHT = 490, -- fits all six section icons
+    ABILITIES_PANEL_MIN_WIDTH = 500, ABILITIES_PANEL_MIN_HEIGHT = 552, -- fits all seven section icons
     ABILITIES_PANEL_MAX_WIDTH = 1200, ABILITIES_PANEL_MAX_HEIGHT = 1100,
     SUBPANEL_BACKDROP = {
         bgFile   = "Interface\\Tooltips\\UI-Tooltip-Background",
@@ -232,6 +232,7 @@ local SECTION_ART = {
     spawns    = "Interface\\AddOns\\PetSmart\\Media\\Section-Backgrounds\\RareSpawnsBackground",
     options   = "Interface\\AddOns\\PetSmart\\Media\\Section-Backgrounds\\OptionsBackground",
     pet       = "Interface\\AddOns\\PetSmart\\Media\\Section-Backgrounds\\PetInfoBackground",
+    stables   = "Interface\\AddOns\\PetSmart\\Media\\Section-Backgrounds\\StablesBackground",
 }
 
 -- Gear: Options and Manage Profiles.
@@ -245,6 +246,8 @@ local rareSpawnsBgTexture = MakeWatermark(SECTION_ART.spawns)
 local abilitiesBgTexture = MakeWatermark(SECTION_ART.abilities)
 -- Elf and lion: General Training Info.
 local trainingBgTexture = MakeWatermark(SECTION_ART.training)
+-- Stable medallion: the Stables page.
+local stablesBgTexture = MakeWatermark(SECTION_ART.stables)
 -- Current-pet page: its own watermark (the seated black lion), slightly
 -- fainter than the others, plus the page's helpers and live-update state.
 local PetPage = { bg = MakeWatermark(SECTION_ART.pet) }
@@ -899,4 +902,5 @@ ns.tabIndexLink = tabIndexLink
 ns.tabLearned = tabLearned
 ns.tabUnlearned = tabUnlearned
 ns.trainingBgTexture = trainingBgTexture
+ns.stablesBgTexture = stablesBgTexture
 ns.trainingInfoExpanded = trainingInfoExpanded

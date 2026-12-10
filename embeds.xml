@@ -104,12 +104,16 @@
 
 <!-- Compendium sections (one file per section icon) -->
 <Script file="Sections\Pet.lua"/>
+<Script file="Sections\Stables.lua"/>
 <Script file="Sections\BeastTraining.lua"/>
 <Script file="Sections\Abilities.lua"/>
 <Script file="Sections\Training.lua"/>
 <Script file="Sections\PetTypes.lua"/>
 <Script file="Sections\RareSpawns.lua"/>
 <Script file="Sections\Options.lua"/>
+
+<!-- Tame info on creature tooltips, and Beast Lore notes -->
+<Script file="Tooltips\TameTooltip.lua"/>
 
 <!-- Launchers (icon clicks, LibDataBroker, minimap button), then events/slash commands last -->
 <Script file="Core\Launchers.lua"/>

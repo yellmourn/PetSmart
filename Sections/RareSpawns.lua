@@ -146,6 +146,7 @@ ns.Pages.raredetail = function(ctx)
             ctx.AddLine(" ", 1, 1, 1)
             ctx.AddLine(L["(Map tracking unavailable for this zone.)"], 0.6, 0.6, 0.6)
         end
+        if ns.BeastLore then ns.BeastLore.AddToPage(ctx, ns.CREATURE_IDS and ns.CREATURE_IDS[rare.name], rare.name) end
         ns.DressingRoom.Show(rare.name)
     end
 end

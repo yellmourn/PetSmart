@@ -264,6 +264,7 @@ ns.Pages.options = function(ctx)
     AddToggle("Show Pet Name", "tooltipShowName")
     AddToggle("Show Pet Loyalty", "tooltipShowLoyalty")
     AddToggle("Show Pet Happiness", "tooltipShowHappiness")
+    AddToggle("Show Tame Info", "tameTooltipEnabled", nil, "creature tooltips")
 
     ctx.AddLine(" ", 1, 1, 1)
     ctx.AddLine(L["Icon"], 1, 0.82, 0)

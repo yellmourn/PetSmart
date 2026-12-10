@@ -251,6 +251,9 @@ local function SlashHandler(msg)
     elseif DEBUG_COMMANDS and cmd == "eat" then
         -- Troubleshooting the eating timer on the feed icon.
         if ns.EatTimerDebug then ns.EatTimerDebug() end
+    elseif DEBUG_COMMANDS and cmd == "lore" then
+        -- Troubleshooting: the Beast Lore lines saved this session.
+        if ns.BeastLore then ns.BeastLore.Debug() end
     elseif cmd == "options" then
         -- Same as the launcher's right-click: straight to the Options page.
         LauncherOnClick("RightButton")
