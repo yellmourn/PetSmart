@@ -1,5 +1,11 @@
 # PetSmart Changelog
 
+## v1.60.1t
+
+### All versions
+- **Esc** now closes the Compendium window.
+- **New close button** (an X) in the top-right corner of the Compendium banner.
+
 ## v1.60.1s
 
 ### WoW: Forever pet updates
