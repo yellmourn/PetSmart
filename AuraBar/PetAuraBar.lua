@@ -125,12 +125,12 @@ local function ReadAura(index, filter)
         if not ok then return nil end
         if type(a) ~= "table" then return nil end
         return { name = a.name, icon = a.icon, count = a.applications, duration = a.duration,
-            expires = a.expirationTime, index = index, filter = filter }
+            expires = a.expirationTime, index = index, filter = filter, kind = a.dispelName }
     end
     if UnitAura then
-        local ok, name, icon, count, _, duration, expires = pcall(UnitAura, "pet", index, filter)
+        local ok, name, icon, count, kind, duration, expires = pcall(UnitAura, "pet", index, filter)
         if not ok or not name then return nil end
-        return { name = name, icon = icon, count = count, duration = duration, expires = expires, index = index, filter = filter }
+        return { name = name, icon = icon, count = count, duration = duration, expires = expires, index = index, filter = filter, kind = kind }
     end
     return nil
 end
@@ -148,6 +148,28 @@ function AB.Read()
         end
     end
     return list
+end
+
+-- Debuff border colours by type, the same colours the game's own debuff
+-- frames use: Magic blue, Curse purple, Disease brown, Poison green, and
+-- red for everything else (bleeds and physical effects).
+AB.DEBUFF_COLORS = {
+    Magic   = { 0.20, 0.60, 1.00 },
+    Curse   = { 0.60, 0.00, 1.00 },
+    Disease = { 0.60, 0.40, 0.00 },
+    Poison  = { 0.00, 0.60, 0.00 },
+    Bleed   = { 0.80, 0.00, 0.00 },
+    none    = { 0.80, 0.00, 0.00 },
+}
+function AB.DebuffColor(kind)
+    kind = Plain(kind)
+    if type(kind) ~= "string" or kind == "" then kind = "none" end
+    local c = AB.DEBUFF_COLORS[kind]
+    if not c and DebuffTypeColor and DebuffTypeColor[kind] then
+        local d = DebuffTypeColor[kind]
+        c = { d.r, d.g, d.b }
+    end
+    return c or AB.DEBUFF_COLORS.none
 end
 
 local function TimeText(a)
@@ -179,7 +201,13 @@ function AB.Update()
         local b = Icon(i)
         b.index, b.filter, b.name, b.aura = a.index, a.filter, Plain(a.name), a
         pcall(b.tex.SetTexture, b.tex, a.icon)
-        b.border:SetShown(a.filter == "HARMFUL")
+        if a.filter == "HARMFUL" then
+            local c = AB.DebuffColor(a.kind)
+            b.border:SetColorTexture(c[1], c[2], c[3], 1)
+            b.border:Show()
+        else
+            b.border:Hide()
+        end
         local count = Plain(a.count)
         b.count:SetText((count and count > 1) and tostring(count) or "")
         local dur, exp = Plain(a.duration), Plain(a.expires)
