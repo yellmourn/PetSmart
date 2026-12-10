@@ -335,9 +335,6 @@ local raw = {
     { name = "Krethis Shadowspinner", family = "Spider", level = "15", zone = "Silverpine Forest",
       x = 40.0, y = 70.0, -- approximate (the Skittering Dark)
       description = "A rare spider that lurks in and around the cave known as the Skittering Dark in Silverpine Forest." },
-    { name = "Mother Fang", family = "Spider", level = "10", zone = "Elwynn Forest",
-      x = 25.0, y = 55.0, -- approximate (Jasperlode Mine)
-      description = "A rare spider found deep within Jasperlode Mine in Elwynn Forest, combining poison with webbing crowd control." },
     { name = "Leech Widow", family = "Spider", level = "24", zone = "Wetlands",
       x = 50.0, y = 60.0, -- approximate (Thelgen Rock)
       description = "A rare spider found at Thelgen Rock in the Wetlands." },
@@ -481,7 +478,6 @@ local RARE_LOCATION_OVERRIDES = {
     ["Mazzranache"] = { mapID = 1412, x = 43.42, y = 43.84 }, -- 62 pts
     ["Mist Howler"] = { mapID = 1440, x = 22.96, y = 27.44 }, -- 16 pts
     ["Mongress"] = { mapID = 1448, x = 44.49, y = 80.63 }, -- 7 pts
-    ["Mother Fang"] = { mapID = 1429, x = 60.9, y = 47.5 }, -- 2 pts
     ["Mystmane"] = { mapID = 2521, x = 58.95, y = 36.65 }, -- 4 pts
     ["Murderous Blisterpaw"] = { mapID = 1446, x = 51.33, y = 31.96 }, -- 14 pts
     ["Naraxis"] = { mapID = 1431, x = 86.33, y = 49.0 }, -- 3 pts

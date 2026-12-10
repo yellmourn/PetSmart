@@ -528,7 +528,7 @@ ns.TAMEABLE_CREATURES = {
         { name = "Webwood Lurker", level = "5-6", zone = "Teldrassil", npc = 1998 },
         { name = "Webwood Venomfang", level = "7-8", zone = "Teldrassil", npc = 1999, knows = "Bite 1" },
         { name = "Mine Spider", level = "7-9", zone = "Elwynn Forest", npc = 43, tag = "Elite" },
-        { name = "Mother Fang", level = "7-10", zone = "Elwynn Forest", npc = 471, tag = "Rare", knows = "Bite 1" },
+        { name = "Mother Fang", level = "7-10", zone = "Elwynn Forest", npc = 471, tag = "Elite", knows = "Bite 1" },
         { name = "Ukorsbane", level = "8", zone = "Durotar", npc = 266851, tag = "Elite", knows = "Bite 1" },
         { name = "Webwood Silkspinner", level = "8-9", zone = "Teldrassil", npc = 2000, knows = "Bite 2" },
         { name = "Vicious Night Web Spider", level = "9-10", zone = "Tirisfal Glades", npc = 1555, knows = "Bite 2" },
