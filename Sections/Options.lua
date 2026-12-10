@@ -361,7 +361,7 @@ ns.Pages.options = function(ctx)
         ctx.AddLine("PetSmart v" .. ns.VERSION .. " (" .. ns.CLIENT_NAME .. ")", 0.6, 0.6, 0.6)
         ctx.AddLine(L["Author: %s"]:format("Yellmourn"), 0.6, 0.6, 0.6)
         ctx.AddLine(L["Credit: %s"]:format("wowhead.com, wow-petopia.com"), 0.6, 0.6, 0.6)
-        ctx.AddLine(L["Special thanks to Nosferatu."], 0.6, 0.6, 0.6)
+        ctx.AddLine(L["Special thanks to Nosferatu and Caffinz."], 0.6, 0.6, 0.6)
         ctx.AddLine(" ", 1, 1, 1)
         ctx.AddLine(L["Dedicated to my first WoW pets, Muddles and Puddles, and to Full Murloc of Zul'jin."], 1, 0.82, 0)
     elseif tab == "icon" then
