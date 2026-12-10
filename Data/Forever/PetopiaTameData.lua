@@ -293,6 +293,7 @@ ns.PETOPIA_TAME_MOBS = {
             {"Winterspring Screecher","Bird of Prey","57-59","Winterspring"},
             {"Elder Shardtooth","Bear","57-58","Winterspring"},
             {"Kamuro","Bear","59","Winterspring"},
+            {"Kuroma","Bear","59","Winterspring"},
         },
     },
 
@@ -503,6 +504,7 @@ ns.PETOPIA_TAME_MOBS = {
         [3] = {
             {"Washte Pawne","Wind Serpent","25","The Barrens"},
             {"Cloud Serpent","Wind Serpent","25-26","Thousand Needles"},
+            {"Azzere the Skyblade","Wind Serpent","25","The Barrens"},
             {"Venomous Cloud Serpent","Wind Serpent","26-28","Thousand Needles"},
             {"Elder Cloud Serpent","Wind Serpent","27-29","Thousand Needles"},
         },
