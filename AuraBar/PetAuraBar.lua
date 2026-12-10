@@ -151,12 +151,12 @@ function AB.Read()
 end
 
 -- Debuff border colours by type, the same colours the game's own debuff
--- frames use: Magic blue, Curse purple, Disease brown, Poison green, and
+-- frames use: Magic blue, Curse purple, Disease mustard brown, Poison green, and
 -- red for everything else (bleeds and physical effects).
 AB.DEBUFF_COLORS = {
     Magic   = { 0.20, 0.60, 1.00 },
     Curse   = { 0.60, 0.00, 1.00 },
-    Disease = { 0.60, 0.40, 0.00 },
+    Disease = { 0.72, 0.60, 0.16 }, -- dirty mustard
     Poison  = { 0.00, 0.60, 0.00 },
     Bleed   = { 0.80, 0.00, 0.00 },
     none    = { 0.80, 0.00, 0.00 },

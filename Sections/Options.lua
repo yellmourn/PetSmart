@@ -321,7 +321,7 @@ ns.Pages.options = function(ctx)
     AddToggle("Show Debuffs", "petAuraShowDebuffs", function() AB.Update() end)
     AddToggle("Lock Bar (Move)", "petAuraBarLocked", function() AB.Update() end)
     ctx.AddLine(L["Shows your pet's buffs and debuffs. Drag the bar to move it."], 0.7, 0.7, 0.7)
-    ctx.AddLine(L["Debuff borders:"] .. " |cff3399ff" .. L["Magic"] .. "|r, |cff9900ff" .. L["Curse"] .. "|r, |cff996600" .. L["Disease"] .. "|r, |cff009900" .. L["Poison"] .. "|r, |cffcc0000" .. L["Bleed / Physical"] .. "|r", 0.7, 0.7, 0.7)
+    ctx.AddLine(L["Debuff borders:"] .. " |cff3399ff" .. L["Magic"] .. "|r, |cff9900ff" .. L["Curse"] .. "|r, |cffb89928" .. L["Disease"] .. "|r, |cff009900" .. L["Poison"] .. "|r, |cffcc0000" .. L["Bleed / Physical"] .. "|r", 0.7, 0.7, 0.7)
 
     ctx.AddLine(" ", 1, 1, 1)
     ctx.AddLine(L["Minimap"], 1, 0.82, 0)
