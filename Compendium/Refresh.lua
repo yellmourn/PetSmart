@@ -155,6 +155,7 @@ ns.RefreshAbilitiesPanel = function()
     XP.heightSlider:Hide()
     XP.colorRow:Hide()
     if ns.PetAuraBar and ns.PetAuraBar.HideOptionWidgets then ns.PetAuraBar.HideOptionWidgets() end
+    if ns.HideOptionTabs then ns.HideOptionTabs() end
     if ns.Dropdown then ns.Dropdown.HideAll() end
     -- Pet Index search box: shown only on the Pet Index itself.
     if ns.PetSearch and ns.abilitiesMode ~= "types" then ns.PetSearch:Hide() end

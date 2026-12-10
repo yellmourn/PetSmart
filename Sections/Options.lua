@@ -239,6 +239,83 @@ local function PlaceDropdown(ctx, dd)
     ctx.y = ctx.y + 26 + ROW_PADDING
 end
 
+----------------------------------------------------------------------
+-- Options tabs: a row of buttons at the top of the Options page, one per
+-- group of settings (wrapping onto a second row in a narrow window). The
+-- open tab is remembered for the session in ns.optionsTab.
+----------------------------------------------------------------------
+local OPTION_TABS = {
+    { key = "general", label = "General" },
+    { key = "icon",    label = "Feed Icon" },
+    { key = "xp",      label = "XP Bar" },
+    { key = "buffs",   label = "Buff Bar" },
+    { key = "timers",  label = "Timers" },
+    { key = "rares",   label = "Rares" },
+}
+local TAB_H, TAB_GAP, TAB_PAD = 22, 4, 14
+
+local tabButtons = {}
+local function TabButton(i)
+    local b = tabButtons[i]
+    if b then return b end
+    b = CreateFrame("Button", nil, scrollChild)
+    b:SetHeight(TAB_H)
+    b.bg = b:CreateTexture(nil, "BACKGROUND")
+    b.bg:SetAllPoints()
+    b.line = b:CreateTexture(nil, "ARTWORK")
+    b.line:SetPoint("BOTTOMLEFT")
+    b.line:SetPoint("BOTTOMRIGHT")
+    b.line:SetHeight(2)
+    b.line:SetColorTexture(1, 0.82, 0, 1)
+    b.hl = b:CreateTexture(nil, "HIGHLIGHT")
+    b.hl:SetAllPoints()
+    b.hl:SetColorTexture(1, 1, 1, 0.08)
+    b.text = b:CreateFontString(nil, "OVERLAY", "GameFontNormal")
+    b.text:SetPoint("CENTER", 0, 1)
+    b:RegisterForClicks("LeftButtonUp")
+    tabButtons[i] = b
+    return b
+end
+
+function ns.HideOptionTabs()
+    for _, b in pairs(tabButtons) do b:Hide() end
+end
+
+-- Draws the tab row at the top of the page and returns the open tab's key.
+local function AddOptionTabs(ctx)
+    local current = ns.optionsTab or "general"
+    local x, y = 0, ctx.y + 2
+    for i, t in ipairs(OPTION_TABS) do
+        local b = TabButton(i)
+        b.text:SetText(L[t.label])
+        local w = math.ceil((b.text:GetStringWidth() or 50) + TAB_PAD * 2)
+        if x > 0 and x + w > ctx.rowWidth then
+            x, y = 0, y + TAB_H + TAB_GAP
+        end
+        b:SetWidth(w)
+        b:ClearAllPoints()
+        b:SetPoint("TOPLEFT", scrollChild, "TOPLEFT", x, -y)
+        local active = (t.key == current)
+        if active then
+            b.bg:SetColorTexture(0.35, 0.25, 0.05, 0.85)
+            b.text:SetTextColor(1, 0.85, 0.2)
+        else
+            b.bg:SetColorTexture(0, 0, 0, 0.45)
+            b.text:SetTextColor(0.75, 0.75, 0.75)
+        end
+        b.line:SetShown(active)
+        b:SetScript("OnClick", function()
+            ns.optionsTab = t.key
+            if ns.scrollFrame and ns.scrollFrame.SetVerticalScroll then ns.scrollFrame:SetVerticalScroll(0) end
+            ns.RefreshAbilitiesPanel()
+        end)
+        b:Show()
+        x = x + w + TAB_GAP
+    end
+    ctx.y = y + TAB_H + 6
+    return current
+end
+
 ns.Pages.options = function(ctx)
     abilitiesPanel.title:SetText(L["Options"])
 
@@ -255,236 +332,246 @@ ns.Pages.options = function(ctx)
         end)
     end
 
-    ctx.AddLine(L["Profile: %s  (manage...)"]:format(ProfileLabel(PetSmartDB.profileKeys[GetCharKey()])), 0.6, 0.8, 1, function()
-        SetAbilitiesMode("profiles")
-    end)
+    -- Tabs across the top: one group of settings at a time.
+    local tab = AddOptionTabs(ctx)
 
-    ctx.AddLine(" ", 1, 1, 1)
-    ctx.AddLine(L["Tooltip"], 1, 0.82, 0)
-    AddToggle("Show Tooltip", "tooltipEnabled", nil, "main icon")
-    AddToggle("Show Pet Name", "tooltipShowName")
-    AddToggle("Show Pet Loyalty", "tooltipShowLoyalty")
-    AddToggle("Show Pet Happiness", "tooltipShowHappiness")
-    AddToggle("Show Tame Info", "tameTooltipEnabled", nil, "creature tooltips")
-
-    ctx.AddLine(" ", 1, 1, 1)
-    ctx.AddLine(L["Icon"], 1, 0.82, 0)
-    AddToggle("Lock Icon (Move)", "iconLocked", nil, "no shift-drag")
-    do
-        -- The slider is a persistent widget, not a pooled text row, so
-        -- it's positioned by hand at the current scroll position (same
-        -- spot AddLine would place its next row) and advances yCursor
-        -- itself to push everything after it further down.
-        local sliderHeight = 44 -- label above + track + min/max labels below
-        iconSizeSlider:ClearAllPoints()
-        iconSizeSlider:SetPoint("TOPLEFT", scrollChild, "TOPLEFT", 6, -(ctx.y + 14))
-        iconSizeSlider:SetWidth(math.max(120, ctx.rowWidth - 70))
-        iconSizeSlider:SetValue(ns.profile.iconSize or 40)
-        iconSizeSlider.label:SetText(L["Icon Size: %dpx"]:format(ns.profile.iconSize or 40))
-        iconSizeSlider:Show()
-        ctx.y = ctx.y + sliderHeight + ROW_PADDING
-    end
-
-    ctx.AddLine(" ", 1, 1, 1)
-    ctx.AddLine(L["Pet Experience Bar"], 1, 0.82, 0)
-    AddToggle("Show Experience Bar", "xpBarEnabled", function() XP.Update() end)
-    AddToggle("Show Bar Text", "xpBarShowText", function() XP.Update() end)
-    AddToggle("Lock Bar (Move/Resize)", "xpBarLocked", function() XP.Update() end)
-    do
-        local row = XP.colorRow
-        row:ClearAllPoints()
-        row:SetPoint("TOPLEFT", scrollChild, "TOPLEFT", 0, -ctx.y)
-        row:SetWidth(ctx.rowWidth)
-        XP.UpdateSwatch()
-        row:Show()
-        ctx.y = ctx.y + 22 + ROW_PADDING
-    end
-    do
-        local sliderHeight = 44
-        for _, sl in ipairs({ XP.widthSlider, XP.heightSlider }) do
-            local val = ns.profile[sl.key] or (sl.key == "xpBarWidth" and XP.DEFAULT_W or XP.DEFAULT_H)
-            sl:ClearAllPoints()
-            sl:SetPoint("TOPLEFT", scrollChild, "TOPLEFT", 6, -(ctx.y + 14))
-            sl:SetWidth(math.max(120, ctx.rowWidth - 70))
-            sl:SetValue(val)
-            sl.label:SetText(sl.labelFmt:format(val))
-            sl:Show()
-            ctx.y = ctx.y + sliderHeight + ROW_PADDING
-        end
-    end
-    ctx.AddLine(L["The bar can also be moved by dragging it and resized by dragging its corner."], 0.7, 0.7, 0.7)
-
-    ctx.AddLine(" ", 1, 1, 1)
-    ctx.AddLine(L["Pet Buff Bar"], 1, 0.82, 0)
-    local AB = ns.PetAuraBar
-    AddToggle("Show Pet Buff Bar", "petAuraBarEnabled", function() AB.Update() end)
-    AddToggle("Show Debuffs", "petAuraShowDebuffs", function() AB.Update() end)
-    AddToggle("Show \"Pet Buffs\" Header", "petAuraShowHeader", function() AB.Relayout() end)
-    AddToggle("Lock Bar (Move)", "petAuraBarLocked", function() AB.Update() end)
-    -- Style and growth direction: click to cycle through the choices.
-    local function AddChoice(label, current, choices, onPick)
-        local idx, text = 1, current
-        for i, c in ipairs(choices) do
-            if c[1] == current then idx, text = i, c[2] end
-        end
-        local nextChoice = choices[idx % #choices + 1]
-        ctx.AddLine(L["%s: %s"]:format(L[label], L[text]) .. "  |cff999999(" .. L["click to change"] .. ")|r", 0.6, 0.8, 1, function()
-            onPick(nextChoice[1])
-            AB.Relayout()
-            ns.RefreshAbilitiesPanel()
+    if tab == "general" then
+        ctx.AddLine(L["Profile: %s  (manage...)"]:format(ProfileLabel(PetSmartDB.profileKeys[GetCharKey()])), 0.6, 0.8, 1, function()
+            SetAbilitiesMode("profiles")
         end)
-    end
-    AddChoice("Style", AB.Style(), { { "icons", "Icons" }, { "bars", "Bars" } },
-        function(v) ns.profile.petAuraStyle = v end)
-    if AB.Style() == "bars" then
-        AddChoice("Grow", AB.BarGrow(), { { "DOWN", "Down" }, { "UP", "Up" } },
-            function(v) ns.profile.petAuraBarGrow = v end)
-    else
-        AddChoice("Grow", AB.Grow(), { { "RIGHT", "Right" }, { "LEFT", "Left" }, { "CENTER", "Out from Center" } },
-            function(v) ns.profile.petAuraGrow = v end)
-    end
-    do
-        local sliderHeight = 44
-        local sliders = { AB.sizeSlider }
-        if AB.Style() == "bars" then sliders[2] = AB.widthSlider end
-        for _, sl in ipairs(sliders) do
-            local val = (sl == AB.sizeSlider) and AB.Size() or AB.Width()
-            sl:ClearAllPoints()
-            sl:SetPoint("TOPLEFT", scrollChild, "TOPLEFT", 6, -(ctx.y + 14))
-            sl:SetWidth(math.max(120, ctx.rowWidth - 70))
-            sl:SetValue(val)
-            sl.label:SetText(sl.labelFmt:format(val))
-            sl:Show()
+
+        ctx.AddLine(" ", 1, 1, 1)
+        ctx.AddLine(L["Tooltip"], 1, 0.82, 0)
+        AddToggle("Show Tooltip", "tooltipEnabled", nil, "main icon")
+        AddToggle("Show Pet Name", "tooltipShowName")
+        AddToggle("Show Pet Loyalty", "tooltipShowLoyalty")
+        AddToggle("Show Pet Happiness", "tooltipShowHappiness")
+        AddToggle("Show Tame Info", "tameTooltipEnabled", nil, "creature tooltips")
+
+        ctx.AddLine(" ", 1, 1, 1)
+        ctx.AddLine(L["Minimap"], 1, 0.82, 0)
+        AddToggle("Show Minimap Icon", "showMinimapIcon", function() ns.UpdateMinimapIconShown() end)
+
+        ctx.AddLine(" ", 1, 1, 1)
+        ctx.AddLine(L["Compendium Panel"], 1, 0.82, 0)
+        AddToggle("Lock Panel (Move/Resize)", "abilitiesPanelLocked", function() UpdateAbilitiesPanelLockState() end)
+
+        ctx.AddLine(" ", 1, 1, 1)
+        ctx.AddLine(" ", 1, 1, 1)
+        ctx.AddLine("PetSmart v" .. ns.VERSION .. " (" .. ns.CLIENT_NAME .. ")", 0.6, 0.6, 0.6)
+        ctx.AddLine(L["Author: %s"]:format("Yellmourn"), 0.6, 0.6, 0.6)
+        ctx.AddLine(L["Credit: %s"]:format("wowhead.com, wow-petopia.com"), 0.6, 0.6, 0.6)
+        ctx.AddLine(L["Special thanks to Nosferatu."], 0.6, 0.6, 0.6)
+        ctx.AddLine(" ", 1, 1, 1)
+        ctx.AddLine(L["Dedicated to my first WoW pets, Muddles and Puddles, and to Full Murloc of Zul'jin."], 1, 0.82, 0)
+    elseif tab == "icon" then
+        ctx.AddLine(" ", 1, 1, 1)
+        ctx.AddLine(L["Icon"], 1, 0.82, 0)
+        AddToggle("Lock Icon (Move)", "iconLocked", nil, "no shift-drag")
+        do
+            -- The slider is a persistent widget, not a pooled text row, so
+            -- it's positioned by hand at the current scroll position (same
+            -- spot AddLine would place its next row) and advances yCursor
+            -- itself to push everything after it further down.
+            local sliderHeight = 44 -- label above + track + min/max labels below
+            iconSizeSlider:ClearAllPoints()
+            iconSizeSlider:SetPoint("TOPLEFT", scrollChild, "TOPLEFT", 6, -(ctx.y + 14))
+            iconSizeSlider:SetWidth(math.max(120, ctx.rowWidth - 70))
+            iconSizeSlider:SetValue(ns.profile.iconSize or 40)
+            iconSizeSlider.label:SetText(L["Icon Size: %dpx"]:format(ns.profile.iconSize or 40))
+            iconSizeSlider:Show()
             ctx.y = ctx.y + sliderHeight + ROW_PADDING
         end
-    end
-    ctx.AddLine(L["Shows your pet's buffs and debuffs. Drag it to move it while it's unlocked."], 0.7, 0.7, 0.7)
-    ctx.AddLine(L["Debuff borders:"] .. " |cff3399ff" .. L["Magic"] .. "|r, |cff9900ff" .. L["Curse"] .. "|r, |cffb89928" .. L["Disease"] .. "|r, |cff009900" .. L["Poison"] .. "|r, |cffcc0000" .. L["Bleed / Physical"] .. "|r", 0.7, 0.7, 0.7)
 
-    ctx.AddLine(" ", 1, 1, 1)
-    ctx.AddLine(L["Timers"], 1, 0.82, 0)
-    do
-        local T = ns.Timer
-        local function AddStyle(label, key)
-            local game = T.UseGame(key)
-            local text = L["%s: %s"]:format(L[label], game and L["Game Timer"] or L["PetSmart Timer"])
-            ctx.AddLine(text .. "  |cff999999(" .. L["click to change"] .. ")|r", 0.6, 0.8, 1, function()
-                ns.profile[key] = game and "petsmart" or "game"
-                T.Refresh()
+    elseif tab == "xp" then
+        ctx.AddLine(" ", 1, 1, 1)
+        ctx.AddLine(L["Pet Experience Bar"], 1, 0.82, 0)
+        AddToggle("Show Experience Bar", "xpBarEnabled", function() XP.Update() end)
+        AddToggle("Show Bar Text", "xpBarShowText", function() XP.Update() end)
+        AddToggle("Lock Bar (Move/Resize)", "xpBarLocked", function() XP.Update() end)
+        do
+            local row = XP.colorRow
+            row:ClearAllPoints()
+            row:SetPoint("TOPLEFT", scrollChild, "TOPLEFT", 0, -ctx.y)
+            row:SetWidth(ctx.rowWidth)
+            XP.UpdateSwatch()
+            row:Show()
+            ctx.y = ctx.y + 22 + ROW_PADDING
+        end
+        do
+            local sliderHeight = 44
+            for _, sl in ipairs({ XP.widthSlider, XP.heightSlider }) do
+                local val = ns.profile[sl.key] or (sl.key == "xpBarWidth" and XP.DEFAULT_W or XP.DEFAULT_H)
+                sl:ClearAllPoints()
+                sl:SetPoint("TOPLEFT", scrollChild, "TOPLEFT", 6, -(ctx.y + 14))
+                sl:SetWidth(math.max(120, ctx.rowWidth - 70))
+                sl:SetValue(val)
+                sl.label:SetText(sl.labelFmt:format(val))
+                sl:Show()
+                ctx.y = ctx.y + sliderHeight + ROW_PADDING
+            end
+        end
+        ctx.AddLine(L["The bar can also be moved by dragging it and resized by dragging its corner."], 0.7, 0.7, 0.7)
+
+    elseif tab == "buffs" then
+        ctx.AddLine(" ", 1, 1, 1)
+        ctx.AddLine(L["Pet Buff Bar"], 1, 0.82, 0)
+        local AB = ns.PetAuraBar
+        AddToggle("Show Pet Buff Bar", "petAuraBarEnabled", function() AB.Update() end)
+        AddToggle("Show Debuffs", "petAuraShowDebuffs", function() AB.Update() end)
+        AddToggle("Show \"Pet Buffs\" Header", "petAuraShowHeader", function() AB.Relayout() end)
+        AddToggle("Lock Bar (Move)", "petAuraBarLocked", function() AB.Update() end)
+        -- Style and growth direction: click to cycle through the choices.
+        local function AddChoice(label, current, choices, onPick)
+            local idx, text = 1, current
+            for i, c in ipairs(choices) do
+                if c[1] == current then idx, text = i, c[2] end
+            end
+            local nextChoice = choices[idx % #choices + 1]
+            ctx.AddLine(L["%s: %s"]:format(L[label], L[text]) .. "  |cff999999(" .. L["click to change"] .. ")|r", 0.6, 0.8, 1, function()
+                onPick(nextChoice[1])
+                AB.Relayout()
                 ns.RefreshAbilitiesPanel()
             end)
         end
-        AddStyle("Feed Icon Timer", "eatTimerStyle")
-        AddStyle("Pet Buff Bar Timer", "petAuraTimerStyle")
-        ctx.AddLine(L["Game Timer lets cooldown text addons (tullaCTC, OmniCC) style it. PetSmart Timer can't be changed by them and uses the settings below."], 0.7, 0.7, 0.7)
-        local sliderHeight = 44
-        for _, sl in ipairs({ ns.PetAuraBar.timerSizeSlider, ns.PetAuraBar.timerRedSlider }) do
-            local val = (sl.key == "timerTextScale") and math.floor(T.Scale() * 100 + 0.5) or T.RedBelow()
-            sl:ClearAllPoints()
-            sl:SetPoint("TOPLEFT", scrollChild, "TOPLEFT", 6, -(ctx.y + 14))
-            sl:SetWidth(math.max(120, ctx.rowWidth - 70))
-            sl:SetValue(val)
-            sl.label:SetText(sl.labelFmt:format(val))
-            sl:Show()
-            ctx.y = ctx.y + sliderHeight + ROW_PADDING
+        AddChoice("Style", AB.Style(), { { "icons", "Icons" }, { "bars", "Bars" } },
+            function(v) ns.profile.petAuraStyle = v end)
+        if AB.Style() == "bars" then
+            AddChoice("Grow", AB.BarGrow(), { { "DOWN", "Down" }, { "UP", "Up" } },
+                function(v) ns.profile.petAuraBarGrow = v end)
+        else
+            AddChoice("Grow", AB.Grow(), { { "RIGHT", "Right" }, { "LEFT", "Left" }, { "CENTER", "Out from Center" } },
+                function(v) ns.profile.petAuraGrow = v end)
         end
-        AddToggle("Enlarge When Red", "timerEnlargeRed", function() T.Refresh() end)
-        ctx.AddLine(L["Set Turn Red At to 0 to keep the text white."], 0.7, 0.7, 0.7)
-    end
-
-    ctx.AddLine(" ", 1, 1, 1)
-    ctx.AddLine(L["Minimap"], 1, 0.82, 0)
-    AddToggle("Show Minimap Icon", "showMinimapIcon", function() ns.UpdateMinimapIconShown() end)
-
-    ctx.AddLine(" ", 1, 1, 1)
-    ctx.AddLine(L["Rare Spawn Tracking"], 1, 0.82, 0)
-    AddToggle("Show World Map Icon While Tracking", "showWorldMapRarePin", function() ns.UpdateRarePin() end)
-    AddToggle("Show Minimap Icon While Tracking", "showMinimapRarePin", function() ns.UpdateRarePin() end)
-    AddToggle("Multi-Tracking", "multiTrackingEnabled", function(enabled)
-        -- Turning it off mid-session doesn't leave several rares
-        -- tracked in a mode that no longer allows it - trim down to
-        -- just the most recently tracked one, same rule SetTrackedRare
-        -- enforces whenever it adds a new rare while this is off.
-        if not enabled and #ns.trackedRares > 1 then
-            ns.trackedRares = { ns.trackedRares[#ns.trackedRares] }
-            SaveTrackedRaresToProfile()
-            ns.UpdateRarePin()
-        end
-    end, "can break immersion")
-
-    ctx.AddLine(" ", 1, 1, 1)
-    ctx.AddLine(L["Rare Alerts"], 1, 0.82, 0)
-    AddToggle("Alert When a Tameable Rare Is Nearby", "rareAlertEnabled")
-    if ns.profile.rareAlertEnabled ~= false then
-        AddToggle("Play Sound", "rareAlertSoundEnabled")
-        if ns.profile.rareAlertSoundEnabled ~= false then
-            local Alert = ns.RareAlert
-            local items = {}
-            for _, snd in ipairs(Alert.SOUNDS) do
-                items[#items + 1] = { text = L[snd.name], value = snd.name }
+        do
+            local sliderHeight = 44
+            local sliders = { AB.sizeSlider }
+            if AB.Style() == "bars" then sliders[2] = AB.widthSlider end
+            for _, sl in ipairs(sliders) do
+                local val = (sl == AB.sizeSlider) and AB.Size() or AB.Width()
+                sl:ClearAllPoints()
+                sl:SetPoint("TOPLEFT", scrollChild, "TOPLEFT", 6, -(ctx.y + 14))
+                sl:SetWidth(math.max(120, ctx.rowWidth - 70))
+                sl:SetValue(val)
+                sl.label:SetText(sl.labelFmt:format(val))
+                sl:Show()
+                ctx.y = ctx.y + sliderHeight + ROW_PADDING
             end
-            local shared = Alert.SharedSounds()
-            if #shared > 0 then
-                items[#items + 1] = { text = L["From other addons:"], header = true }
-                for _, name in ipairs(shared) do
-                    items[#items + 1] = { text = name, value = Alert.LSM_PREFIX .. name }
+        end
+        ctx.AddLine(L["Shows your pet's buffs and debuffs. Drag it to move it while it's unlocked."], 0.7, 0.7, 0.7)
+        ctx.AddLine(L["Debuff borders:"] .. " |cff3399ff" .. L["Magic"] .. "|r, |cff9900ff" .. L["Curse"] .. "|r, |cffb89928" .. L["Disease"] .. "|r, |cff009900" .. L["Poison"] .. "|r, |cffcc0000" .. L["Bleed / Physical"] .. "|r", 0.7, 0.7, 0.7)
+
+    elseif tab == "timers" then
+        ctx.AddLine(" ", 1, 1, 1)
+        ctx.AddLine(L["Timers"], 1, 0.82, 0)
+        do
+            local T = ns.Timer
+            local function AddStyle(label, key)
+                local game = T.UseGame(key)
+                local text = L["%s: %s"]:format(L[label], game and L["Game Timer"] or L["PetSmart Timer"])
+                ctx.AddLine(text .. "  |cff999999(" .. L["click to change"] .. ")|r", 0.6, 0.8, 1, function()
+                    ns.profile[key] = game and "petsmart" or "game"
+                    T.Refresh()
+                    ns.RefreshAbilitiesPanel()
+                end)
+            end
+            AddStyle("Feed Icon Timer", "eatTimerStyle")
+            AddStyle("Pet Buff Bar Timer", "petAuraTimerStyle")
+            ctx.AddLine(L["Game Timer lets cooldown text addons (tullaCTC, OmniCC) style it. PetSmart Timer can't be changed by them and uses the settings below."], 0.7, 0.7, 0.7)
+            local sliderHeight = 44
+            for _, sl in ipairs({ ns.PetAuraBar.timerSizeSlider, ns.PetAuraBar.timerRedSlider }) do
+                local val = (sl.key == "timerTextScale") and math.floor(T.Scale() * 100 + 0.5) or T.RedBelow()
+                sl:ClearAllPoints()
+                sl:SetPoint("TOPLEFT", scrollChild, "TOPLEFT", 6, -(ctx.y + 14))
+                sl:SetWidth(math.max(120, ctx.rowWidth - 70))
+                sl:SetValue(val)
+                sl.label:SetText(sl.labelFmt:format(val))
+                sl:Show()
+                ctx.y = ctx.y + sliderHeight + ROW_PADDING
+            end
+            AddToggle("Enlarge When Red", "timerEnlargeRed", function() T.Refresh() end)
+            ctx.AddLine(L["Set Turn Red At to 0 to keep the text white."], 0.7, 0.7, 0.7)
+        end
+
+    elseif tab == "rares" then
+        ctx.AddLine(" ", 1, 1, 1)
+        ctx.AddLine(L["Rare Spawn Tracking"], 1, 0.82, 0)
+        AddToggle("Show World Map Icon While Tracking", "showWorldMapRarePin", function() ns.UpdateRarePin() end)
+        AddToggle("Show Minimap Icon While Tracking", "showMinimapRarePin", function() ns.UpdateRarePin() end)
+        AddToggle("Multi-Tracking", "multiTrackingEnabled", function(enabled)
+            -- Turning it off mid-session doesn't leave several rares
+            -- tracked in a mode that no longer allows it - trim down to
+            -- just the most recently tracked one, same rule SetTrackedRare
+            -- enforces whenever it adds a new rare while this is off.
+            if not enabled and #ns.trackedRares > 1 then
+                ns.trackedRares = { ns.trackedRares[#ns.trackedRares] }
+                SaveTrackedRaresToProfile()
+                ns.UpdateRarePin()
+            end
+        end, "can break immersion")
+
+        ctx.AddLine(" ", 1, 1, 1)
+        ctx.AddLine(L["Rare Alerts"], 1, 0.82, 0)
+        AddToggle("Alert When a Tameable Rare Is Nearby", "rareAlertEnabled")
+        if ns.profile.rareAlertEnabled ~= false then
+            AddToggle("Play Sound", "rareAlertSoundEnabled")
+            if ns.profile.rareAlertSoundEnabled ~= false then
+                local Alert = ns.RareAlert
+                local items = {}
+                for _, snd in ipairs(Alert.SOUNDS) do
+                    items[#items + 1] = { text = L[snd.name], value = snd.name }
                 end
-            end
-            soundDropdown:SetLabel(L["Sound:"])
-            -- Stays open after a pick so sounds can be tried one after another.
-            soundDropdown:SetItems(items, Alert.SoundKey(), function(key)
-                ns.profile.rareAlertSound = key
-                Alert.PlaySound(key)
-                soundDropdown:SetItems(items, key, soundDropdown.onSelect, true)
-            end, true)
-            PlaceDropdown(ctx, soundDropdown)
-        end
-        AddToggle("Background Scan", "rareAlertBackgroundScan", function() ns.RareAlert.BuildZoneList() end, "finds rares before they're on screen")
-        if ns.profile.rareAlertBackgroundScan ~= false then
-            AddToggle("Hide \"Blocked From an Action\" Message", "rareAlertHideBlocked")
-        end
-        AddToggle("Flash Screen Edges", "rareAlertFlash")
-        if ns.profile.rareAlertFlash ~= false then
-            local Alert = ns.RareAlert
-            local current, cr, cg, cb = Alert.FlashColor()
-            local items = {}
-            for _, c in ipairs(Alert.FLASH_COLORS) do
-                items[#items + 1] = { text = L[c.name], value = c.name, color = c.color }
-            end
-            items[#items + 1] = { text = L["Custom..."], value = "Custom",
-                color = current == "Custom" and { cr, cg, cb } or { 1, 1, 1 } }
-            colorDropdown:SetLabel(L["Color:"])
-            colorDropdown:SetItems(items, current, function(value)
-                if value == "Custom" then
-                    PickCustomFlashColor(ns.profile.rareAlertFlashColor)
-                    return
+                local shared = Alert.SharedSounds()
+                if #shared > 0 then
+                    items[#items + 1] = { text = L["From other addons:"], header = true }
+                    for _, name in ipairs(shared) do
+                        items[#items + 1] = { text = name, value = Alert.LSM_PREFIX .. name }
+                    end
                 end
-                ns.profile.rareAlertFlashColor = value
-                Alert.Flash()
-                ns.RefreshAbilitiesPanel()
-            end)
-            PlaceDropdown(ctx, colorDropdown)
+                soundDropdown:SetLabel(L["Sound:"])
+                -- Stays open after a pick so sounds can be tried one after another.
+                soundDropdown:SetItems(items, Alert.SoundKey(), function(key)
+                    ns.profile.rareAlertSound = key
+                    Alert.PlaySound(key)
+                    soundDropdown:SetItems(items, key, soundDropdown.onSelect, true)
+                end, true)
+                PlaceDropdown(ctx, soundDropdown)
+            end
+            AddToggle("Background Scan", "rareAlertBackgroundScan", function() ns.RareAlert.BuildZoneList() end, "finds rares before they're on screen")
+            if ns.profile.rareAlertBackgroundScan ~= false then
+                AddToggle("Hide \"Blocked From an Action\" Message", "rareAlertHideBlocked")
+            end
+            AddToggle("Flash Screen Edges", "rareAlertFlash")
+            if ns.profile.rareAlertFlash ~= false then
+                local Alert = ns.RareAlert
+                local current, cr, cg, cb = Alert.FlashColor()
+                local items = {}
+                for _, c in ipairs(Alert.FLASH_COLORS) do
+                    items[#items + 1] = { text = L[c.name], value = c.name, color = c.color }
+                end
+                items[#items + 1] = { text = L["Custom..."], value = "Custom",
+                    color = current == "Custom" and { cr, cg, cb } or { 1, 1, 1 } }
+                colorDropdown:SetLabel(L["Color:"])
+                colorDropdown:SetItems(items, current, function(value)
+                    if value == "Custom" then
+                        PickCustomFlashColor(ns.profile.rareAlertFlashColor)
+                        return
+                    end
+                    ns.profile.rareAlertFlashColor = value
+                    Alert.Flash()
+                    ns.RefreshAbilitiesPanel()
+                end)
+                PlaceDropdown(ctx, colorDropdown)
+            end
+            AddToggle("Show Popup", "rareAlertPopup")
+            ctx.AddLine("    " .. L["Test Alert"], 0.6, 0.8, 1, function() ns.RareAlert.Test() end)
+            ctx.AddLine(L["Enemy nameplates (V) let rares be spotted from further away."], 0.6, 0.6, 0.6)
+            if ns.profile.rareAlertBackgroundScan ~= false then
+                ctx.AddLine(L["Background Scan tries to target each rare in your zone; the game blocks it, but only when that rare is close by, which is how it's found. Your target never changes."], 0.6, 0.6, 0.6)
+            end
         end
-        AddToggle("Show Popup", "rareAlertPopup")
-        ctx.AddLine("    " .. L["Test Alert"], 0.6, 0.8, 1, function() ns.RareAlert.Test() end)
-        ctx.AddLine(L["Enemy nameplates (V) let rares be spotted from further away."], 0.6, 0.6, 0.6)
-        if ns.profile.rareAlertBackgroundScan ~= false then
-            ctx.AddLine(L["Background Scan tries to target each rare in your zone; the game blocks it, but only when that rare is close by, which is how it's found. Your target never changes."], 0.6, 0.6, 0.6)
-        end
+
     end
-
-    ctx.AddLine(" ", 1, 1, 1)
-    ctx.AddLine(L["Compendium Panel"], 1, 0.82, 0)
-    AddToggle("Lock Panel (Move/Resize)", "abilitiesPanelLocked", function() UpdateAbilitiesPanelLockState() end)
-
-    ctx.AddLine(" ", 1, 1, 1)
-    ctx.AddLine(" ", 1, 1, 1)
-    ctx.AddLine("PetSmart v" .. ns.VERSION .. " (" .. ns.CLIENT_NAME .. ")", 0.6, 0.6, 0.6)
-    ctx.AddLine(L["Author: %s"]:format("Yellmourn"), 0.6, 0.6, 0.6)
-    ctx.AddLine(L["Credit: %s"]:format("wowhead.com, wow-petopia.com"), 0.6, 0.6, 0.6)
-    ctx.AddLine(L["Special thanks to Nosferatu."], 0.6, 0.6, 0.6)
-    ctx.AddLine(" ", 1, 1, 1)
-    ctx.AddLine(L["Dedicated to my first WoW pets, Muddles and Puddles, and to Full Murloc of Zul'jin."], 1, 0.82, 0)
 end
 
 ns.Pages.profiles = function(ctx)
