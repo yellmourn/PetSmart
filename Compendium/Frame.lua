@@ -47,6 +47,7 @@ local LAYOUT = {
     BACK_TEXTURE = "Interface\\AddOns\\PetSmart\\Media\\UI-Elements\\BackButton",
     BACK_SIZE = 26,
     CLOSE_TEXTURE = "Interface\\AddOns\\PetSmart\\Media\\UI-Elements\\CloseButton",
+    CLOSE_PUSHED_TEXTURE = "Interface\\AddOns\\PetSmart\\Media\\UI-Elements\\CloseButtonPushed",
     CLOSE_SIZE = 20, -- about the size of Blizzard's own window close buttons
     BACK_ROW_GAP = 0, -- pet Learned/Unlearned lists: gap between the "Unlearned" link and the back icon below it
     -- Track/Untrack toggle: a trail of paw prints. Gold with a faint glow
@@ -158,14 +159,8 @@ do
     closeBtn:SetPoint("TOPRIGHT", logoBar, "TOPRIGHT", -5, -5)
     closeBtn:SetFrameLevel(frameBorder:GetFrameLevel() + 5)
     closeBtn:SetNormalTexture(LAYOUT.CLOSE_TEXTURE)
-    closeBtn:SetPushedTexture(LAYOUT.CLOSE_TEXTURE)
-    local pushed = closeBtn:GetPushedTexture()
-    if pushed then
-        -- Nudge it down-right a pixel while held, like a pressed button.
-        pushed:ClearAllPoints()
-        pushed:SetPoint("TOPLEFT", 1, -1)
-        pushed:SetPoint("BOTTOMRIGHT", 1, -1)
-    end
+    -- Its own pressed-in art while held down.
+    closeBtn:SetPushedTexture(LAYOUT.CLOSE_PUSHED_TEXTURE)
     local glow = closeBtn:CreateTexture(nil, "HIGHLIGHT")
     glow:SetAllPoints()
     glow:SetTexture(LAYOUT.CLOSE_TEXTURE)
