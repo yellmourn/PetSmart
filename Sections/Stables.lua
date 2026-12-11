@@ -69,38 +69,30 @@ end
 function Stables.ReadStable()
     local s = Stables.Store()
     if not s then return end
-    local total = (type(NUM_PET_STABLE_SLOTS) == "number" and NUM_PET_STABLE_SLOTS) or 2
-    local purchased = total
-    if GetNumStableSlots then
-        local ok, n = pcall(GetNumStableSlots)
-        if ok and type(Plain(n)) == "number" then purchased = n end
-    end
-    if purchased > total then total = purchased end
-    -- Clients number the stable differently (some list the current pet at
-    -- 0, some also at 1), so read a little past the end and drop the entry
-    -- that is the pet you have out; what's left are the stabled pets.
-    local current
-    if UnitExists("pet") then
-        local name = Plain(UnitName("pet"))
-        local family = Plain(UnitCreatureFamily and UnitCreatureFamily("pet"))
-        if name then current = { name = name, family = family } end
-    end
-    -- No pet out: the game may still list the last one as "current" at 0.
-    if not current then current = ReadSlot(0) end
-    local stabled, skipped = {}, false
-    for i = 1, total + 1 do
-        local pet = ReadSlot(i)
-        if pet then
-            if not skipped and current and pet.name == current.name then
-                skipped = true
-            else
-                stabled[#stabled + 1] = pet
-            end
+    local stabled, total, purchased = {}, 2, nil
+    if GetStablePetInfo and type(NUM_PET_STABLE_SLOTS) == "number" then
+        -- Older stable (Classic Era / TBC): 0 = current pet, 1..N = stable slots.
+        total = NUM_PET_STABLE_SLOTS
+        if GetNumStableSlots then
+            local ok, n = pcall(GetNumStableSlots)
+            if ok and type(Plain(n)) == "number" then purchased = n end
         end
+        if purchased and purchased > total then total = purchased end
+        for i = 1, total do stabled[i] = ReadSlot(i) or false end
+    else
+        -- WoW Forever: 1 = current pet (listed even while it's dismissed),
+        -- 2 onward = the stable slots. The game doesn't say how many there
+        -- are, so show at least two and more if more are filled.
+        local last = 0
+        for i = 2, 21 do
+            local pet = ReadSlot(i)
+            stabled[i - 1] = pet or false
+            if pet then last = i - 1 end
+        end
+        total = math.max(2, last)
+        for i = total + 1, 20 do stabled[i] = nil end
     end
-    local slots = {}
-    for i = 1, total do slots[i] = stabled[i] or false end
-    s.slots, s.purchased, s.total, s.visited = slots, purchased, total, time()
+    s.slots, s.purchased, s.total, s.visited = stabled, purchased, total, time()
     Stables.Refresh()
 end
 
