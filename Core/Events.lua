@@ -252,6 +252,9 @@ local function SlashHandler(msg)
     elseif DEBUG_COMMANDS and cmd == "eat" then
         -- Troubleshooting the eating timer on the feed icon.
         if ns.EatTimerDebug then ns.EatTimerDebug() end
+    elseif cmd == "stabledebug" then
+        -- Troubleshooting: what the game's stable functions return.
+        if ns.Stables then ns.Stables.Debug() end
     elseif DEBUG_COMMANDS and cmd == "lore" then
         -- Troubleshooting: the Beast Lore lines saved this session.
         if ns.BeastLore then ns.BeastLore.Debug() end

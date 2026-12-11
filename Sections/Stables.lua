@@ -79,18 +79,19 @@ function Stables.ReadStable()
     -- Clients number the stable differently (some list the current pet at
     -- 0, some also at 1), so read a little past the end and drop the entry
     -- that is the pet you have out; what's left are the stabled pets.
-    local current = ReadSlot(0)
-    if not current and UnitExists("pet") then
+    local current
+    if UnitExists("pet") then
         local name = Plain(UnitName("pet"))
         local family = Plain(UnitCreatureFamily and UnitCreatureFamily("pet"))
         if name then current = { name = name, family = family } end
     end
+    -- No pet out: the game may still list the last one as "current" at 0.
+    if not current then current = ReadSlot(0) end
     local stabled, skipped = {}, false
     for i = 1, total + 1 do
         local pet = ReadSlot(i)
         if pet then
-            if not skipped and current and pet.name == current.name
-                and (not current.family or pet.family == current.family) then
+            if not skipped and current and pet.name == current.name then
                 skipped = true
             else
                 stabled[#stabled + 1] = pet
@@ -101,6 +102,17 @@ function Stables.ReadStable()
     for i = 1, total do slots[i] = stabled[i] or false end
     s.slots, s.purchased, s.total, s.visited = slots, purchased, total, time()
     Stables.Refresh()
+end
+
+-- /petsmart stable (debug): what the game's stable functions return.
+function Stables.Debug()
+    local function P(...) print("|cff33ff99PetSmart Stable:|r", ...) end
+    P("NUM_PET_STABLE_SLOTS", tostring(NUM_PET_STABLE_SLOTS), "GetNumStableSlots", GetNumStableSlots and tostring((select(2, pcall(GetNumStableSlots)))) or "n/a")
+    P("pet out:", tostring(UnitExists("pet") and UnitName("pet")))
+    for i = 0, 5 do
+        local r = ReadSlot(i)
+        P(i, r and (tostring(r.name) .. " / " .. tostring(r.family) .. " / " .. tostring(r.level)) or "-")
+    end
 end
 
 -- The pet you have out can't also be in the stable: if the saved list still
@@ -114,7 +126,7 @@ function Stables.DropActiveFromSlots()
     if not name then return end
     for i = 1, (s.total or 0) do
         local slot = s.slots[i]
-        if slot and slot.name == name and (not family or slot.family == family) then
+        if slot and slot.name == name then
             s.slots[i] = false
             Stables.Refresh()
             return
@@ -387,8 +399,22 @@ local function Items(s)
         return slot and s.pets[PetKey(slot.name, slot.family)] or nil
     end
     local total = s.total or ((type(NUM_PET_STABLE_SLOTS) == "number" and NUM_PET_STABLE_SLOTS) or 2)
-    for i = 1, total do
+    -- The pet you have out is never shown as stabled, whatever the saved
+    -- list says; the stabled pets fill the first slots.
+    local activeName = UnitExists("pet") and Plain(UnitName("pet")) or nil
+    local pets, skipped = {}, false
+    for i = 1, total + 1 do
         local slot = s.slots[i]
+        if slot then
+            if not skipped and activeName and slot.name == activeName then
+                skipped = true
+            else
+                pets[#pets + 1] = slot
+            end
+        end
+    end
+    for i = 1, total do
+        local slot = pets[i]
         local state = "empty"
         if slot then state = "pet"
         elseif s.purchased and i > s.purchased then state = "locked" end
