@@ -4,7 +4,7 @@
 ## Category: Smart Addons
 ## X-Category: Smart Addons
 ## Author: Yellmourn
-## Version: 1.60.1t
+## Version: 1.60.1u
 ## IconTexture: Interface\AddOns\PetSmart\Media\UI-Elements\AddonIcon
 ## SavedVariables: PetSmartDB
 

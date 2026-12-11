@@ -1,5 +1,16 @@
 # PetSmart Changelog
 
+## v1.60.1u
+
+### All versions
+- **Tame tooltips:** tameable beasts show "(Tameable)" beside their family, plus the abilities they teach (yellow = new to you, green = known). Can be turned off in Options.
+- **Beast Lore notes:** what Beast Lore reveals on a creature is saved and shown on its Compendium page.
+- **New Stables section:** see your stabled pets, with each pet's level, loyalty, experience, stats and learned/unlearned abilities (recorded while the pet is out).
+- **New Pet Buff Bar:** a movable bar showing your pet's buffs and debuffs (debuffs coloured by type), with icon or bar styles, grow direction, size and an optional header.
+- **Timers:** choose the game's cooldown timer (works with tullaCTC/OmniCC) or PetSmart's own for the feed icon and buff bar, with text size, turn-red time and tenths under 10 seconds.
+- **Options** are now split into tabs.
+- Special thanks updated.
+
 ## v1.60.1t
 
 ### All versions
