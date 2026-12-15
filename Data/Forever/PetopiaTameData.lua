@@ -66,6 +66,7 @@ ns.PETOPIA_TAME_MOBS = {
             {"Tarantula","Spider","15-16","Redridge Mountains"},
             {"Oasis Snapjaw","Turtle","15-16","The Barrens"},
             {"Daggerfang","Crocolisk","15","Loch Modan"},
+            {"Kackle","Crocolisk","15-16","Loch Modan"},
         },
         [3] = {
             {"Bloodsnout Worg","Wolf","16-17","Silverpine Forest"},
@@ -758,6 +759,7 @@ ns.PETOPIA_TAME_MOBS = {
         },
         [2] = {
             {"Barbed Crustacean","Crab","25-26","Blackfathom Deeps (Dungeon)"},
+            {"Carrodin","Bird of Prey","25","Wetlands"},
             {"Enraged Reef Crawler","Crab","30-32","Desolace"},
         },
         [3] = {
