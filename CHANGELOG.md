@@ -1,5 +1,10 @@
 # PetSmart Changelog
 
+## v1.60.1v
+
+### WoW: Forever pet updates
+- **Kackle** knows Bite 2 and **Carrodin** knows Mine! 2 (both added to the ability teacher lists).
+
 ## v1.60.1u
 
 ### All versions
