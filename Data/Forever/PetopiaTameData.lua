@@ -431,7 +431,6 @@ ns.PETOPIA_TAME_MOBS = {
             {"Winterspring Owl","Bird of Prey","54-56","Winterspring"},
             {"Zaricotl","Carrion Bird","55-56","Badlands"},
             {"Plaguewing Vulture","Carrion Bird","56-58","Western Plaguelands"},
-            {"Winterspring Screecher","Bird of Prey","57-59","Winterspring"},
             {"Vale Screamer","Wind Serpent","60","Feralas"},
         },
     },

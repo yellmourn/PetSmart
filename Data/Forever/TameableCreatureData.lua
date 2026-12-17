@@ -130,7 +130,7 @@ ns.TAMEABLE_CREATURES = {
         { name = "Winterspring Owl", level = "54-56", zone = "Winterspring", npc = 7455, knows = "Dive 3, Mine! 4" },
         { name = "Tainted Hyjal Owl", level = "55", zone = "Mount Hyjal", npc = 261914 },
         { name = "Hyjal Owl", level = "56-57", zone = "Mount Hyjal", npc = 249053, knows = "Mine! 5" },
-        { name = "Winterspring Screecher", level = "57-59", zone = "Winterspring", npc = 7456, knows = "Claw 8, Dive 3, Mine! 5" },
+        { name = "Winterspring Screecher", level = "57-59", zone = "Winterspring", npc = 7456, knows = "Claw 8, Mine! 5" },
     },
     ["Boar"] = { -- 36 creatures
         { name = "Mottled Boar", level = "1-2", zone = "Durotar", npc = 3098, knows = "Charge 1" },
