@@ -329,6 +329,7 @@ ns.PETOPIA_TAME_MOBS = {
             {"Young Stranglethorn Tiger","Cat","30-31","Stranglethorn Vale"},
             {"Greater Kraul Bat","Bat","32","Razorfen Kraul (Dungeon)"},
             {"Panther","Cat","32-33","Stranglethorn Vale"},
+            {"Blind Hunter","Bat","32","Razorfen Kraul (Dungeon)"},
         },
         [4] = {
             {"Savannah Patriarch","Cat","15-16","The Barrens"},
@@ -404,6 +405,7 @@ ns.PETOPIA_TAME_MOBS = {
             {"Kraul Bat","Bat","30-31","Razorfen Kraul (Dungeon)"},
             {"Young Mesa Buzzard","Carrion Bird","31-32","Arathi Highlands"},
             {"Greater Kraul Bat","Bat","32","Razorfen Kraul (Dungeon)"},
+            {"Blind Hunter","Bat","32","Razorfen Kraul (Dungeon)"},
             {"Mesa Buzzard","Carrion Bird","34-35","Arathi Highlands"},
             {"Wayward Buzzard","Carrion Bird","35-37","Badlands"},
             {"Dread Flyer","Carrion Bird","36-37","Desolace"},
@@ -580,8 +582,15 @@ ns.PETOPIA_TAME_MOBS = {
             {"Jungle Stalker","Raptor","40-41","Stranglethorn Vale"},
             {"Bloodfen Lashtail","Raptor","40-41","Dustwallow Marsh"},
         },
+        [4] = {
+            {"Ravasaur Matriarch","Raptor","59-60","The Shaper's Terrace (Dungeon)"},
+            {"Ironhide Ravasaur","Raptor","59-60","The Shaper's Terrace (Dungeon)"},
+        },
         [5] = {
             {"Venomhide Ravasaur","Raptor","50-51","Un'Goro Crater"},
+            {"Ravasaur Stalker","Raptor","58-60","The Shaper's Terrace (Dungeon)"},
+            {"Ravasaur Juvenile","Raptor","59-60","The Shaper's Terrace (Dungeon)"},
+            {"Ravasaur Hunter","Raptor","60-61","The Shaper's Terrace (Dungeon)"},
         },
     },
 
@@ -626,6 +635,7 @@ ns.PETOPIA_TAME_MOBS = {
         [1] = {
             {"Ressan the Needler","Bat","11-12","Tirisfal Glades"},
             {"Foothills Duskbat","Bat","12-13","Silverpine Forest"},
+            {"Blood Seeker","Bat","23-24","Shadowfang Keep (Dungeon)"},
         },
         [2] = {
             {"Bloodwing Bat","Bat","24-26","Hillsbrad Foothills"},
@@ -692,6 +702,7 @@ ns.PETOPIA_TAME_MOBS = {
         [3] = {
             {"Un'Goro Thunderer","Gorilla","52-53","Un'Goro Crater"},
             {"U'cha","Gorilla","55","Un'Goro Crater"},
+            {"Eastgrotto Dweller","Gorilla","60","The Shaper's Terrace (Dungeon)"},
         },
     },
 
@@ -743,6 +754,7 @@ ns.PETOPIA_TAME_MOBS = {
             {"Winterspring Owl","Bird of Prey","54-56","Winterspring"},
         },
         [5] = {
+            {"Tainted Hyjal Owl","Bird of Prey","55","Mount Hyjal"},
             {"Hyjal Owl","Bird of Prey","56-57","Mount Hyjal"},
             {"Winterspring Screecher","Bird of Prey","57-59","Winterspring"},
         },
@@ -862,6 +874,7 @@ ns.PETOPIA_TAME_MOBS = {
             {"Darkmist Recluse","Spider","36-37","Dustwallow Marsh"},
             {"Darkfang Venomspitter","Spider","37-38","Dustwallow Marsh"},
             {"Venomweb Spitter","Spider","37-38","Riverglades"},
+            {"Darkmist Lurker","Spider","37-38","Dustwallow Marsh"},
             {"Darkmist Silkspinner","Spider","38-39","Dustwallow Marsh"},
             {"Giant Darkfang Spider","Spider","40-41","Dustwallow Marsh"},
         },

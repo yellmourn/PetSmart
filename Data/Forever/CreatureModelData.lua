@@ -46,7 +46,6 @@ ns.CREATURE_IDS = {
     ["Bristleback Battleboar"]        = 2954,
     ["Broken Tooth"]                  = 2850,
     ["Broodling"]                     = 250625,
-    ["Broodmother Valraxx"]           = 264082,
     ["Broodwidow"]                    = 250619,
     ["Carrion Vulture"]               = 1809,
     ["Carrodin"]                      = 211965,
