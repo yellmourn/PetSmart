@@ -1,5 +1,12 @@
 # PetSmart Changelog
 
+## v1.60.1w
+
+### WoW: Forever pet updates
+- **Removed Broodmother Valraxx** - she is no longer tameable.
+- **New known abilities:** Darkmist Lurker (Web 3), Tainted Hyjal Owl (Mine! 5), Blind Hunter (Cower 3, Dive 1), Blood Seeker (Sonic Blast 1), and the Shaper's Terrace ravasaurs (Savage Rend 4/5) and Eastgrotto Dweller (Thunderstomp 3).
+- **Winterspring Screecher** no longer lists Dive 3.
+
 ## v1.60.1v
 
 ### WoW: Forever pet updates
